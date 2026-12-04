@@ -11,6 +11,10 @@
    "hmda_stats.json",
    "housing.json",
    "schools.json"
+  ],
+  "2026-12": [
+   "housing.json",
+   "schools.json"
   ]
  }
 }
