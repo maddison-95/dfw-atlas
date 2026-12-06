@@ -1,254 +1,2078 @@
 area,neighborhood,action,city,old_sqmi,new_sqmi,pct_removed,note
-dallas,Downtown,clipped to city,Dallas,0.4,0.4,0,
-dallas,Arts District,clipped to city,Dallas,0.35,0.35,0,
-dallas,West End,clipped to city,Dallas,0.74,0.74,0,
-dallas,Deep Ellum,clipped to city,Dallas,0.45,0.45,0,
-dallas,The Cedars,clipped to city,Dallas,1.53,1.53,0,
-dallas,Farmers Market,clipped to city,Dallas,0.48,0.48,0,
-dallas,Design District,clipped to city,Dallas,0.96,0.96,0,
-dallas,Victory Park,clipped to city,Dallas,0.62,0.62,0,
-dallas,Uptown,clipped to city,Dallas,0.39,0.39,0,
-dallas,State-Thomas,clipped to city,Dallas,0.41,0.41,0,
-dallas,Oak Lawn,clipped to city,Dallas,1.24,1.13,9,
-dallas,Turtle Creek,clipped to city,Dallas,0.41,0.41,0,
-dallas,Knox-Henderson,clipped to city,Dallas,0.86,0.7,19,trimmed at city line
-dallas,Cityplace / West Village,clipped to city,Dallas,0.94,0.94,0,
-dallas,Bryan Place,clipped to city,Dallas,0.51,0.51,0,
-dallas,Baylor District,clipped to city,Dallas,0.24,0.24,0,
-dallas,Old East Dallas,clipped to city,Dallas,0.48,0.48,0,
-dallas,Swiss Avenue,clipped to city,Dallas,0.13,0.13,0,
-dallas,Munger Place,clipped to city,Dallas,0.37,0.37,0,
-dallas,Junius Heights,clipped to city,Dallas,0.62,0.62,0,
-dallas,Peak's Suburban,clipped to city,Dallas,0.29,0.29,0,
-dallas,Lower Greenville,clipped to city,Dallas,0.3,0.3,0,
-dallas,Lowest Greenville,clipped to city,Dallas,0.38,0.38,0,
-dallas,Vickery Place,clipped to city,Dallas,0.54,0.46,14,
-dallas,Belmont,clipped to city,Dallas,0.73,0.73,0,
-dallas,M Streets,clipped to city,Dallas,0.8,0.7,13,
-dallas,Lakewood,clipped to city,Dallas,2.58,2.58,0,
-dallas,Lakewood Heights,clipped to city,Dallas,0.6,0.6,0,
-dallas,Hollywood / Santa Monica,clipped to city,Dallas,0.75,0.75,0,
-dallas,Lake Park Estates,clipped to city,Dallas,0.74,0.74,0,
-dallas,Forest Hills,clipped to city,Dallas,1.05,1.05,0,
-dallas,Little Forest Hills,clipped to city,Dallas,0.24,0.24,0,
-dallas,Casa Linda,clipped to city,Dallas,2.3,2.3,0,
-dallas,Casa View,clipped to city,Dallas,7.52,7.45,1,
-dallas,Lochwood,clipped to city,Dallas,3.31,3.29,0,
-dallas,Old Lake Highlands,clipped to city,Dallas,1.16,1.16,0,
-dallas,Wilshire Heights,clipped to city,Dallas,0.58,0.58,0,
-dallas,Ridgewood Park,clipped to city,Dallas,1.39,1.39,0,
-dallas,University Meadows,clipped to city,Dallas,1.13,1.09,3,
-dallas,Buckner Terrace,clipped to city,Dallas,6.99,6.94,1,
-dallas,Lake Highlands,clipped to city,Dallas,5.04,5.03,0,
-dallas,L Streets,clipped to city,Dallas,1.96,1.96,0,
-dallas,Highland Meadows,clipped to city,Dallas,2.02,2.02,0,
-dallas,Hamilton Park,clipped to city,Dallas,5.15,5.12,1,
-dallas,Merriman Park,clipped to city,Dallas,2.96,2.96,0,
-dallas,Vickery Meadow,clipped to city,Dallas,2.61,2.6,0,
-dallas,Highland Park,town limits,Highland Park,1.67,2.24,,exact legal town boundary
-dallas,University Park,town limits,University Park,2.06,3.68,,exact legal town boundary
-dallas,Preston Hollow,clipped to city,Dallas,5.99,5.99,0,
-dallas,Preston Center,dropped,,1.34,0,100,not a neighborhood (shopping district)
-dallas,Bluffview,clipped to city,Dallas,1.48,1.48,0,
-dallas,Devonshire,clipped to city,Dallas,0.96,0.49,49,trimmed at city line
-dallas,Greenway Parks,clipped to city,Dallas,1.27,0.85,33,trimmed at city line
-dallas,Melshire Estates,clipped to city,Dallas,4.41,4.41,0,
-dallas,Northwood Hills,clipped to city,Dallas,3.68,3.68,0,
-dallas,Valley View / Midtown,clipped to city,Dallas,3.84,2.04,47,trimmed at city line
-dallas,Preston Highlands,clipped to city,Dallas,1.64,1.43,13,
-dallas,Prestonwood,clipped to city,Dallas,2.66,2.58,3,
-dallas,Bent Tree,clipped to city,Dallas,1.57,1.57,1,
-dallas,Far North Dallas,clipped to city,Dallas,12.0,11.9,1,
-dallas,Hillcrest Forest,clipped to city,Dallas,2.02,2.02,0,
-dallas,Love Field,clipped to city,Dallas,3.66,3.66,0,
-dallas,Elm Thicket-Northpark,clipped to city,Dallas,1.31,1.31,0,
-dallas,Arlington Park,clipped to city,Dallas,1.5,1.32,12,
-dallas,Medical District,clipped to city,Dallas,3.81,3.81,0,
-dallas,Midway Hollow,clipped to city,Dallas,3.01,3.01,0,
-dallas,Northaven Park,clipped to city,Dallas,2.73,2.73,0,
-dallas,Sparkman Club Estates,clipped to city,Dallas,2.6,1.84,29,trimmed at city line
-dallas,Bachman Lake,clipped to city,Dallas,2.8,2.8,0,
-dallas,Letot,clipped to city,Dallas,6.34,6.33,0,
-dallas,Webb Chapel,clipped to city,Dallas,3.9,3.9,0,
-dallas,Trinity Groves,clipped to city,Dallas,1.14,1.14,0,
-dallas,La Bajada,clipped to city,Dallas,1.04,1.04,0,
-dallas,Los Altos,clipped to city,Dallas,2.17,2.17,0,
-dallas,Ledbetter Gardens,clipped to city,Dallas,4.66,4.64,0,
-dallas,Westmoreland Heights,clipped to city,Dallas,1.47,1.47,0,
-dallas,Eagle Ford,clipped to city,Dallas,3.43,3.43,0,
-dallas,Western Heights,clipped to city,Dallas,1.68,1.68,0,
-dallas,Arcadia Park,clipped to city,Dallas,5.71,5.24,8,
-dallas,Cockrell Hill,town limits,Cockrell Hill,1.82,0.58,,exact legal town boundary
-dallas,Bishop Arts,clipped to city,Dallas,0.83,0.83,0,
-dallas,Kidd Springs,clipped to city,Dallas,1.15,1.15,0,
-dallas,Kessler Park,clipped to city,Dallas,0.49,0.49,0,
-dallas,Stevens Park,clipped to city,Dallas,0.49,0.49,0,
-dallas,Winnetka Heights,clipped to city,Dallas,0.52,0.52,0,
-dallas,L.O. Daniel,clipped to city,Dallas,2.53,2.53,0,
-dallas,Lake Cliff,clipped to city,Dallas,1.3,1.3,0,
-dallas,Elmwood,clipped to city,Dallas,1.22,1.22,0,
-dallas,Wynnewood,clipped to city,Dallas,1.67,1.67,0,
-dallas,Kiest Park,clipped to city,Dallas,4.47,4.47,0,
-dallas,Cedar Crest,clipped to city,Dallas,2.59,2.59,0,
-dallas,South Oak Cliff,clipped to city,Dallas,2.99,2.99,0,
-dallas,Glen Oaks,clipped to city,Dallas,2.43,2.43,0,
-dallas,Red Bird,clipped to city,Dallas,13.19,13.11,1,
-dallas,Wolf Creek,clipped to city,Dallas,8.0,8.0,0,
-dallas,Mountain Creek,clipped to city,Dallas,10.96,10.95,0,
-dallas,Singing Hills,clipped to city,Dallas,9.13,8.26,10,
-dallas,Highland Hills,clipped to city,Dallas,18.08,17.62,3,
-dallas,Fair Park,clipped to city,Dallas,0.84,0.84,0,
-dallas,South Boulevard-Park Row,clipped to city,Dallas,0.81,0.81,0,
-dallas,Wheatley Place,clipped to city,Dallas,0.89,0.89,0,
-dallas,Queen City,clipped to city,Dallas,1.74,1.74,0,
-dallas,Mill City,clipped to city,Dallas,1.68,1.68,0,
-dallas,Dolphin Heights,clipped to city,Dallas,2.02,2.02,0,
-dallas,Owenwood,clipped to city,Dallas,1.89,1.89,0,
-dallas,Bonton,clipped to city,Dallas,3.09,3.09,0,
-dallas,Joppa,clipped to city,Dallas,6.93,6.62,5,
-dallas,Urbandale-Parkdale,clipped to city,Dallas,3.7,3.7,0,
-dallas,Piedmont,clipped to city,Dallas,4.97,4.97,0,
-dallas,Pleasant Grove,clipped to city,Dallas,15.85,15.32,3,
-dallas,Pemberton Hill,clipped to city,Dallas,4.24,4.24,0,
-dallas,Riverway Estates-Bruton Terrace,clipped to city,Dallas,2.98,2.98,0,
-dallas,Kleberg-Rylie,clipped to city,Dallas,16.74,15.38,8,
-richplano,Canyon Creek,clipped to city,Richardson,5.96,4.53,24,trimmed at city line
-richplano,Prairie Creek,clipped to city,Richardson,1.77,1.77,0,
-richplano,The Reservation,clipped to city,Richardson,5.85,5.85,0,
-richplano,Richardson Heights,clipped to city,Richardson,3.79,3.49,8,
-richplano,Breckinridge,clipped to city,Richardson,3.76,3.01,20,trimmed at city line
-richplano,CityLine,clipped to city,Richardson,3.31,2.81,15,trimmed at city line
-richplano,Cottonwood Heights,clipped to city,Richardson,2.49,2.49,0,
-richplano,Duck Creek,clipped to city,Richardson,2.24,2.24,0,
-richplano,Willow Bend,clipped to city,Plano,4.38,4.27,3,
-richplano,Kings Ridge,clipped to city,Plano,1.05,1.05,0,
-richplano,Normandy Estates,clipped to city,Plano,1.69,1.56,8,
-richplano,Avignon Windhaven,clipped to city,Plano,2.23,2.23,0,
-richplano,Deerfield,clipped to city,Plano,3.76,3.76,0,
-richplano,Preston Meadow,clipped to city,Plano,3.79,3.79,0,
-richplano,Legacy West,clipped to city,Plano,4.5,4.39,2,
-richplano,Whiffletree,clipped to city,Plano,3.51,3.51,0,
-richplano,Hunters Glen,clipped to city,Plano,7.6,7.6,0,
-richplano,Old Town Plano,clipped to city,Plano,7.74,7.74,0,
-richplano,Russell Creek,clipped to city,Plano,5.51,5.51,0,
-richplano,Chase Oaks,clipped to city,Plano,3.0,2.99,0,
-richplano,Ridgeview Ranch,clipped to city,Plano,6.85,6.84,0,
-richplano,Los Rios,clipped to city,Plano,6.32,6.0,5,
-richplano,Plano East,clipped to city,Plano,4.6,4.59,0,
-richplano,Murphy,town limits,Murphy,8.46,5.68,,exact legal town boundary
-frisco,Starwood,clipped to city,Frisco,3.78,3.78,0,
-frisco,Stonebriar,clipped to city,Frisco,2.51,2.51,0,
-frisco,Chapel Creek,clipped to city,Frisco,3.56,3.42,4,
-frisco,The Trails,clipped to city,Frisco,3.18,3.18,0,
-frisco,Plantation Resort,clipped to city,Frisco,10.25,10.25,0,
-frisco,Frisco Square,clipped to city,Frisco,2.49,2.49,0,
-frisco,Shaddock Creek,clipped to city,Frisco,3.34,3.1,7,
-frisco,Lone Star Ranch,clipped to city,Frisco,5.09,5.09,0,MIS-DRAWN or ANNEXED SINCE: mostly outside its city polygon -- left unclipped; check on the map
-frisco,Phillips Creek Ranch,clipped to city,Frisco,6.86,3.77,45,trimmed at city line
-frisco,Newman Village,clipped to city,Frisco,3.29,3.29,0,
-frisco,Richwoods,clipped to city,Frisco,2.83,2.83,0,
-frisco,Hollyhock,clipped to city,Frisco,3.82,3.82,0,
-frisco,Edgestone at Legacy,clipped to city,Frisco,3.21,3.21,0,
-frisco,Fields / PGA Frisco,clipped to city,Frisco,6.87,5.79,16,trimmed at city line
-frisco,Grayhawk,clipped to city,Frisco,6.52,6.52,0,
-frisco,Christie Ranch,clipped to city,Frisco,4.64,4.02,13,
-frisco,Whitley Place,clipped to city,Prosper,3.03,1.6,47,trimmed at city line
-frisco,Downtown Prosper,clipped to city,Prosper,1.63,1.63,0,
-frisco,Star Trail,clipped to city,Prosper,3.9,3.47,11,
-frisco,Windsong Ranch,clipped to city,Prosper,6.26,4.19,33,trimmed at city line
-frisco,Lakes of Prosper,clipped to city,Prosper,3.19,2.84,11,
-frisco,Gentle Creek,clipped to city,Prosper,9.5,7.76,18,trimmed at city line
-frisco,Light Farms,clipped to city,Celina,8.17,4.12,50,trimmed at city line
-frisco,Mustang Lakes,clipped to city,Celina,6.58,3.21,51,trimmed at city line
-frisco,Cambridge Crossing,clipped to city,Celina,4.2,4.2,0,MIS-DRAWN or ANNEXED SINCE: mostly outside its city polygon -- left unclipped; check on the map
-frisco,Downtown Celina,clipped to city,Celina,9.69,5.97,38,trimmed at city line
-frisco,Sutton Fields,clipped to city,Celina,4.45,4.45,0,MIS-DRAWN or ANNEXED SINCE: mostly outside its city polygon -- left unclipped; check on the map
-mckinney,Stonebridge Ranch,clipped to city,McKinney,12.89,11.95,7,
-mckinney,Craig Ranch,clipped to city,McKinney,3.83,3.61,6,
-mckinney,Adriatica,clipped to city,McKinney,3.75,3.75,0,
-mckinney,Tucker Hill,clipped to city,McKinney,11.36,5.36,53,trimmed at city line
-mckinney,Trinity Falls,clipped to city,McKinney,20.36,20.36,0,MIS-DRAWN or ANNEXED SINCE: mostly outside its city polygon -- left unclipped; check on the map
-mckinney,Historic McKinney,clipped to city,McKinney,8.79,8.79,0,
-mckinney,Eldorado,clipped to city,McKinney,6.88,6.88,0,
-mckinney,Auburn Hills,clipped to city,McKinney,7.59,7.04,7,
-mckinney,Kings Lake,clipped to city,McKinney,5.05,5.05,0,MIS-DRAWN or ANNEXED SINCE: mostly outside its city polygon -- left unclipped; check on the map
-mckinney,McKinney East,clipped to city,McKinney,22.95,22.95,0,MIS-DRAWN or ANNEXED SINCE: mostly outside its city polygon -- left unclipped; check on the map
-mckinney,Twin Creeks,clipped to city,Allen,8.53,8.44,1,
-mckinney,Montgomery Farm / Watters Creek,clipped to city,Allen,4.9,4.85,1,
-mckinney,Starcreek,clipped to city,Allen,3.38,2.88,15,
-mckinney,Waterford Parks,clipped to city,Allen,7.34,4.78,35,trimmed at city line
-mckinney,Downtown Allen,clipped to city,Allen,2.05,2.05,0,
-mckinney,Heritage Ranch,clipped to city,Fairview,7.93,5.75,28,trimmed at city line
-mckinney,Lucas,town limits,Lucas,16.6,15.67,,exact legal town boundary
-mckinney,Parker,town limits,Parker,8.36,8.51,,exact legal town boundary
-rockwall,The Harbor,clipped to city,Rockwall,2.96,1.71,42,trimmed at city line
-rockwall,Chandlers Landing,clipped to city,Rockwall,1.28,1.28,0,MIS-DRAWN or ANNEXED SINCE: mostly outside its city polygon -- left unclipped; check on the map
-rockwall,The Shores,clipped to city,Rockwall,6.23,6.23,0,MIS-DRAWN or ANNEXED SINCE: mostly outside its city polygon -- left unclipped; check on the map
-rockwall,Downtown Rockwall,clipped to city,Rockwall,4.02,3.81,5,
-rockwall,Stone Creek,clipped to city,Rockwall,4.47,3.43,23,trimmed at city line
-rockwall,Breezy Hill,clipped to city,Rockwall,6.52,4.93,24,trimmed at city line
-rockwall,Saddlebrook,clipped to city,Rockwall,3.61,3.59,1,
-rockwall,Hickory Hills,clipped to city,Rockwall,3.46,3.24,6,
-rockwall,Heath Golf & Yacht Club,clipped to city,Heath,3.42,2.73,20,trimmed at city line
-rockwall,Buffalo Creek,clipped to city,Heath,3.42,3.38,1,
-rockwall,Sonoma Verde,clipped to city,McLendon-Chisholm,16.88,8.69,49,trimmed at city line
-rockwall,Woodcreek,clipped to city,Fate,3.61,3.21,11,
-rockwall,Chamberlain Crossing,clipped to city,Fate,10.05,10.05,0,MIS-DRAWN or ANNEXED SINCE: mostly outside its city polygon -- left unclipped; check on the map
-rockwall,Sapphire Bay,clipped to city,Rowlett,1.72,1.72,0,MIS-DRAWN or ANNEXED SINCE: mostly outside its city polygon -- left unclipped; check on the map
-rockwall,Dalrock lakefront,clipped to city,Rowlett,3.12,2.41,23,trimmed at city line
-rockwall,Waterview,clipped to city,Rowlett,5.11,3.05,40,trimmed at city line
-rockwall,Lakeview Pointe,clipped to city,Rowlett,6.63,6.63,0,MIS-DRAWN or ANNEXED SINCE: mostly outside its city polygon -- left unclipped; check on the map
-rockwall,Downtown Rowlett,clipped to city,Rowlett,3.41,3.0,12,
-rockwall,Downtown Sachse,clipped to city,Sachse,3.99,3.55,11,
-rockwall,Woodbridge,clipped to city,Sachse,10.55,4.29,59,trimmed at city line
-rockwall,Stoney Creek,clipped to city,Sunnyvale,4.74,4.12,13,
-rockwall,Long Creek,clipped to city,Sunnyvale,4.9,2.8,43,trimmed at city line
-rockwall,Firewheel,clipped to city,Garland,8.25,7.76,6,
-rockwall,Firewheel Town Center,clipped to city,Garland,1.37,1.37,0,
-rockwall,East Garland / Duck Creek,clipped to city,Garland,13.22,11.72,11,
-rockwall,Inspiration,unchanged,,11.73,11.73,0,spans several towns / no city polygon
-rockwall,Bozman Farm,clipped to city,Wylie,8.41,8.41,0,MIS-DRAWN or ANNEXED SINCE: mostly outside its city polygon -- left unclipped; check on the map
-rockwall,Downtown Wylie,clipped to city,Wylie,3.49,3.47,1,
-rockwall,Wylie lakeside,clipped to city,Wylie,2.97,2.34,21,trimmed at city line
-southlake,Timarron,clipped to city,Southlake,1.17,1.14,3,
-southlake,Town Square,clipped to city,Southlake,1.18,1.18,0,
-southlake,Carillon,clipped to city,Southlake,1.46,1.42,3,
-southlake,Estes Park,clipped to city,Southlake,1.56,1.56,0,
-southlake,Clariden Ranch,clipped to city,Southlake,1.79,1.7,5,
-southlake,Shady Oaks,clipped to city,Southlake,4.24,4.03,5,
-southlake,Monticello,clipped to city,Southlake,1.53,1.41,8,
-southlake,Southridge Lakes,clipped to city,Southlake,1.32,1.32,0,
-southlake,Coventry Manor,clipped to city,Southlake,1.87,1.72,8,
-southlake,Bob Jones / North Southlake,clipped to city,Southlake,2.33,1.81,22,trimmed at city line
-southlake,Kimball / East Southlake,clipped to city,Southlake,1.11,1.11,0,
-westlake-colleyville,Vaquero,clipped to city,Westlake,2.34,2.04,13,
-westlake-colleyville,Glenwyck Farms,clipped to city,Westlake,5.29,5.29,0,MIS-DRAWN or ANNEXED SINCE: mostly outside its city polygon -- left unclipped; check on the map
-westlake-colleyville,Entrada,clipped to city,Westlake,1.59,1.59,0,MIS-DRAWN or ANNEXED SINCE: mostly outside its city polygon -- left unclipped; check on the map
-westlake-colleyville,Trophy Club,town limits,Trophy Club,6.21,3.97,,exact legal town boundary
-westlake-colleyville,Roanoke,town limits,Roanoke,8.41,6.67,,exact legal town boundary
-westlake-colleyville,Colleyville Town Center,clipped to city,Colleyville,2.03,2.03,0,
-westlake-colleyville,Ross Downs,clipped to city,Colleyville,2.68,2.65,1,
-westlake-colleyville,Whittier Heights,clipped to city,Colleyville,3.92,3.92,0,
-westlake-colleyville,Pool Road Estates,clipped to city,Colleyville,2.21,2.18,1,
-westlake-colleyville,Montclair Parc,clipped to city,Colleyville,1.6,1.45,9,
-corridor,Las Colinas,clipped to city,Irving,3.22,3.18,1,
-corridor,Hackberry Creek,clipped to city,Irving,0.95,0.95,0,
-corridor,Cottonwood Valley,clipped to city,Irving,0.99,0.99,0,
-corridor,Old Town Coppell,clipped to city,Coppell,1.21,1.05,13,
-corridor,Riverchase,clipped to city,Coppell,1.6,1.6,0,
-corridor,Panther Creek,clipped to city,Coppell,1.42,1.41,0,
-corridor,Historic Downtown Grapevine,clipped to city,Grapevine,1.34,1.34,0,
-corridor,Hidden Creek,clipped to city,Grapevine,1.58,1.55,2,
-corridor,Silver Lake Estates,clipped to city,Grapevine,1.07,1.07,0,
-corridor,Flower Mound,town limits,Flower Mound,2.95,44.4,,exact legal town boundary
-corridor,Canyon Falls,unchanged,,1.86,1.86,0,spans several towns / no city polygon
-corridor,Highland Village,town limits,Highland Village,2.68,6.51,,exact legal town boundary
-corridor,Double Oak,town limits,Double Oak,2.19,2.47,,exact legal town boundary
-corridor,Bartonville,town limits,Bartonville,2.67,6.53,,exact legal town boundary
-corridor,Argyle,town limits,Argyle,3.17,11.46,,exact legal town boundary
-corridor,Northlake / Justin,town limits,Northlake|Justin,3.47,19.34,,exact legal town boundary
-corridor,Copper Canyon,town limits,Copper Canyon,1.74,4.53,,exact legal town boundary
-rockwall,Sunnyvale acreage,town remainder,Sunnyvale,,9.81,,town limits minus its named neighborhoods
-rockwall,Heath acreage,town remainder,Heath,,6.07,,town limits minus its named neighborhoods
-mckinney,Fairview acreage,town remainder,Fairview,,3.14,,town limits minus its named neighborhoods
-frisco,Celina acreage,town remainder,Celina,,13.46,,town limits minus its named neighborhoods
+,Las Colinas,snapped to lots,Irving,3.18,3.35,,"1,381 lots"
+,Waterview,snapped to lots,Rowlett,3.0,3.06,,"3,254 lots"
+,Dalrock lakefront,snapped to lots,Rowlett,2.4,2.8,,"3,583 lots"
+,Canyon Creek,snapped to lots,Richardson,4.53,4.27,,"3,961 lots"
+,The Reservation,snapped to lots,Richardson,5.85,5.72,,"8,638 lots"
+,Woodbridge,snapped to lots,Sachse,4.26,4.01,,"3,599 lots"
+,Bozman Farm,snapped to lots,Wylie,8.41,5.63,,"4,347 lots"
+,Downtown Rockwall,snapped to lots,Rockwall,3.81,3.67,,"4,670 lots"
+,Far North Dallas,snapped to lots,Dallas,11.9,11.85,,"15,946 lots"
+,Bent Tree,snapped to lots,Dallas,1.57,1.55,,"1,039 lots"
+,Preston Meadow,snapped to lots,Plano,3.79,3.56,,"2,745 lots"
+,Hunters Glen,snapped to lots,Plano,7.6,7.49,,"10,066 lots"
+,Panther Creek,snapped to lots,Coppell,1.41,1.58,,"2,337 lots"
+,Riverchase,snapped to lots,Coppell,1.56,1.82,,"2,136 lots"
+,Old Town Coppell,snapped to lots,Coppell,1.05,1.31,,"1,344 lots"
+,Cottonwood Heights,snapped to lots,Richardson,2.49,2.42,,"1,614 lots"
+,Breckinridge,snapped to lots,Richardson,3.01,2.75,,"2,873 lots"
+,Prairie Creek,snapped to lots,Richardson,1.77,1.7,,"2,193 lots"
+,CityLine,snapped to lots,Richardson,2.81,2.62,,"1,403 lots"
+,Downtown Sachse,snapped to lots,Sachse,3.54,3.68,,"5,341 lots"
+,Downtown Wylie,snapped to lots,Wylie,3.46,4.11,,"3,641 lots"
+,Frisco Square,snapped to lots,Frisco,2.49,2.44,,"2,316 lots"
+,Historic McKinney,snapped to lots,McKinney,8.79,9.4,,"7,926 lots"
+,Firewheel,snapped to lots,Garland,7.76,7.81,,"10,518 lots"
+,Avignon Windhaven,snapped to lots,Plano,2.23,2.24,,"2,272 lots"
+,Firewheel Town Center,snapped to lots,Garland,1.37,1.55,,"1,519 lots"
+,Twin Creeks,snapped to lots,Allen,8.44,8.37,,"10,609 lots"
+,Prestonwood,snapped to lots,Dallas,2.57,2.58,,"3,080 lots"
+,Hillcrest Forest,snapped to lots,Dallas,2.02,2.02,,"2,496 lots"
+,Richardson Heights,snapped to lots,Richardson,3.49,3.51,,"5,048 lots"
+,Duck Creek,snapped to lots,Richardson,2.24,2.25,,"3,149 lots"
+,Sonoma Verde,snapped to lots,McLendon-Chisholm,8.58,10.05,,"1,259 lots"
+,Knox-Henderson,snapped to lots,Dallas,0.7,0.7,,"1,350 lots"
+,Kimball / East Southlake,snapped to lots,Southlake,1.11,0.96,,686 lots
+,Preston Highlands,snapped to lots,Dallas,1.43,1.44,,"1,235 lots"
+,Lakeview Pointe,snapped to lots,Rowlett,6.63,6.16,,"8,721 lots"
+,Valley View / Midtown,snapped to lots,Dallas,2.04,1.83,,"1,009 lots"
+,Northwood Hills,snapped to lots,Dallas,3.68,3.3,,"2,986 lots"
+,Hackberry Creek,snapped to lots,Irving,0.95,1.01,,958 lots
+,Preston Hollow,snapped to lots,Dallas,6.93,6.83,,"6,343 lots"
+,Elmwood,snapped to lots,Dallas,1.22,1.34,,"2,498 lots"
+,Wynnewood,snapped to lots,Dallas,1.67,1.48,,"3,013 lots"
+,Kiest Park,snapped to lots,Dallas,4.47,4.67,,"5,870 lots"
+,Glen Oaks,snapped to lots,Dallas,2.43,2.21,,"2,680 lots"
+,Cedar Crest,snapped to lots,Dallas,2.59,2.97,,"4,424 lots"
+,South Oak Cliff,snapped to lots,Dallas,2.99,3.04,,"6,407 lots"
+,Hamilton Park,snapped to lots,Dallas,5.12,5.06,,"4,835 lots"
+,Lake Highlands,snapped to lots,Dallas,5.03,4.79,,"4,581 lots"
+,Pool Road Estates,snapped to lots,Colleyville,2.18,2.32,,"2,127 lots"
+,Melshire Estates,snapped to lots,Dallas,4.41,4.41,,"4,684 lots"
+,Whittier Heights,snapped to lots,Colleyville,3.92,4.08,,"3,831 lots"
+,Eldorado,snapped to lots,McKinney,6.88,6.45,,"7,826 lots"
+,Glenwyck Farms,snapped to lots,Westlake,5.29,2.32,,"1,098 lots"
+,Sparkman Club Estates,snapped to lots,Dallas,1.84,1.97,,"2,892 lots"
+,East Garland / Duck Creek,snapped to lots,Garland,11.65,12.16,,"17,506 lots"
+,Sunnyvale acreage,snapped to lots,Sunnyvale,9.83,9.24,,"2,300 lots"
+,Wilshire Heights,snapped to lots,Dallas,0.58,0.62,,"1,190 lots"
+,Lakewood,snapped to lots,Dallas,2.58,2.5,,"3,458 lots"
+,Lake Park Estates,snapped to lots,Dallas,0.74,0.81,,997 lots
+,Lakewood Heights,snapped to lots,Dallas,0.6,0.64,,"1,429 lots"
+,Lowest Greenville,snapped to lots,Dallas,0.38,0.42,,"1,028 lots"
+,Belmont,snapped to lots,Dallas,0.73,0.76,,"1,715 lots"
+,Hollywood / Santa Monica,snapped to lots,Dallas,0.75,0.75,,"1,401 lots"
+,Singing Hills,snapped to lots,Dallas,8.25,8.13,,"9,513 lots"
+,Kleberg-Rylie,snapped to lots,Dallas,15.38,15.58,,"7,153 lots"
+,Mountain Creek,snapped to lots,Dallas,10.95,9.27,,"3,079 lots"
+,Riverway Estates-Bruton Terrace,snapped to lots,Dallas,2.98,3.06,,"5,036 lots"
+,Russell Creek,snapped to lots,Plano,5.51,5.36,,"10,086 lots"
+,Cottonwood Valley,snapped to lots,Irving,0.92,1.04,,534 lots
+,Wolf Creek,snapped to lots,Dallas,8.0,7.56,,"4,737 lots"
+,Red Bird,snapped to lots,Dallas,13.11,12.6,,"9,074 lots"
+,Vickery Meadow,snapped to lots,Dallas,2.6,2.63,,"1,945 lots"
+,Phillips Creek Ranch,snapped to lots,Frisco,3.77,3.89,,"5,796 lots"
+,Stonebridge Ranch,snapped to lots,McKinney,11.95,11.95,,"19,634 lots"
+,Highland Hills,snapped to lots,Dallas,17.61,17.06,,"13,268 lots"
+,L.O. Daniel,snapped to lots,Dallas,2.53,2.62,,"6,307 lots"
+,Casa View,snapped to lots,Dallas,7.44,7.56,,"12,229 lots"
+,Pleasant Grove,snapped to lots,Dallas,15.32,13.73,,"14,392 lots"
+,Trinity Groves,snapped to lots,Dallas,1.14,1.4,,"2,397 lots"
+,Lake Cliff,snapped to lots,Dallas,1.3,1.34,,"1,937 lots"
+,Kidd Springs,snapped to lots,Dallas,1.15,1.2,,"1,820 lots"
+,Kessler Park,snapped to lots,Dallas,0.49,0.55,,917 lots
+,Bishop Arts,snapped to lots,Dallas,0.83,0.78,,"1,436 lots"
+,Winnetka Heights,snapped to lots,Dallas,0.52,0.55,,"1,284 lots"
+,The Shores,snapped to lots,Rockwall,6.23,1.04,,"1,043 lots"
+,Mill City,snapped to lots,Dallas,1.68,1.56,,"3,249 lots"
+,Urbandale-Parkdale,snapped to lots,Dallas,3.7,3.86,,"1,202 lots"
+,Piedmont,snapped to lots,Dallas,4.97,4.87,,"7,046 lots"
+,Farmers Market,snapped to lots,Dallas,0.48,0.38,,481 lots
+,The Cedars,snapped to lots,Dallas,1.53,1.48,,913 lots
+,South Boulevard-Park Row,snapped to lots,Dallas,0.81,0.8,,"1,369 lots"
+,Wheatley Place,snapped to lots,Dallas,0.89,0.84,,"1,783 lots"
+,Queen City,snapped to lots,Dallas,1.74,1.63,,"2,786 lots"
+,Bonton,snapped to lots,Dallas,3.09,2.85,,"1,362 lots"
+,Los Altos,snapped to lots,Dallas,2.17,2.3,,"2,136 lots"
+,Western Heights,snapped to lots,Dallas,1.68,1.58,,"1,720 lots"
+,Letot,snapped to lots,Dallas,6.33,6.37,,"1,383 lots"
+,Bachman Lake,snapped to lots,Dallas,2.8,3.12,,713 lots
+,Love Field,snapped to lots,Dallas,3.66,3.97,,"1,503 lots"
+,Medical District,snapped to lots,Dallas,3.81,3.29,,"1,563 lots"
+,Ledbetter Gardens,snapped to lots,Dallas,4.64,4.5,,"3,177 lots"
+,Arcadia Park,snapped to lots,Dallas,5.24,4.85,,"5,384 lots"
+,Heath Golf & Yacht Club,snapped to lots,Heath,2.73,2.57,,859 lots
+,Webb Chapel,snapped to lots,Dallas,3.9,3.72,,"4,081 lots"
+,Northaven Park,snapped to lots,Dallas,2.73,2.79,,"3,538 lots"
+,Merriman Park,snapped to lots,Dallas,2.96,2.9,,"2,517 lots"
+,Highland Meadows,snapped to lots,Dallas,2.02,2.1,,"3,340 lots"
+,Carillon,snapped to lots,Southlake,1.42,1.52,,627 lots
+,Downtown Rowlett,snapped to lots,Rowlett,2.99,3.13,,"3,750 lots"
+,Plantation Resort,snapped to lots,Frisco,10.25,10.15,,"15,014 lots"
+,Lochwood,snapped to lots,Dallas,3.29,3.14,,"5,094 lots"
+,Stoney Creek,snapped to lots,Sunnyvale,4.12,4.28,,"1,116 lots"
+,Long Creek,snapped to lots,Sunnyvale,2.8,2.76,,339 lots
+,L Streets,snapped to lots,Dallas,1.96,1.77,,"1,288 lots"
+,Ridgewood Park,snapped to lots,Dallas,1.39,1.36,,"2,341 lots"
+,Old Lake Highlands,snapped to lots,Dallas,1.16,0.53,,703 lots
+,Devonshire,snapped to lots,Dallas,0.49,0.51,,787 lots
+,Kings Lake,snapped to lots,McKinney,5.05,3.06,,"1,990 lots"
+,Midway Hollow,snapped to lots,Dallas,3.01,3.1,,"4,794 lots"
+,Los Rios,snapped to lots,Plano,6.0,5.88,,"6,396 lots"
+,Bluffview,snapped to lots,Dallas,1.48,1.53,,"1,972 lots"
+,Starcreek,snapped to lots,Allen,2.88,2.75,,"3,366 lots"
+,Hollyhock,snapped to lots,Frisco,3.82,3.69,,"5,656 lots"
+,Greenway Parks,snapped to lots,Dallas,0.85,0.85,,"1,548 lots"
+,Casa Linda,snapped to lots,Dallas,2.3,2.13,,"2,935 lots"
+,University Meadows,snapped to lots,Dallas,1.09,1.11,,809 lots
+,M Streets,snapped to lots,Dallas,0.7,0.69,,"1,351 lots"
+,Little Forest Hills,snapped to lots,Dallas,0.24,0.1,,203 lots
+,Elm Thicket-Northpark,snapped to lots,Dallas,1.31,0.68,,955 lots
+,Forest Hills,snapped to lots,Dallas,1.05,1.09,,"1,011 lots"
+,Turtle Creek,snapped to lots,Dallas,0.41,0.41,,404 lots
+,Vickery Place,snapped to lots,Dallas,0.46,0.46,,"1,128 lots"
+,Arlington Park,snapped to lots,Dallas,1.32,1.38,,"1,529 lots"
+,Buckner Terrace,snapped to lots,Dallas,6.93,6.7,,"9,201 lots"
+,Munger Place,snapped to lots,Dallas,0.37,0.39,,706 lots
+,Oak Lawn,snapped to lots,Dallas,1.13,1.21,,"2,201 lots"
+,Cityplace / West Village,snapped to lots,Dallas,0.94,0.89,,"1,277 lots"
+,Uptown,snapped to lots,Dallas,0.39,0.43,,329 lots
+,State-Thomas,snapped to lots,Dallas,0.41,0.35,,602 lots
+,Design District,snapped to lots,Dallas,0.96,0.79,,506 lots
+,Victory Park,snapped to lots,Dallas,0.62,0.55,,439 lots
+,Old East Dallas,snapped to lots,Dallas,0.48,0.51,,912 lots
+,Bryan Place,snapped to lots,Dallas,0.51,0.54,,"1,151 lots"
+,Swiss Avenue,snapped to lots,Dallas,0.13,0.15,,280 lots
+,Junius Heights,snapped to lots,Dallas,0.62,0.6,,"1,614 lots"
+,Peak's Suburban,snapped to lots,Dallas,0.29,0.24,,363 lots
+,Arts District,snapped to lots,Dallas,0.35,0.31,,154 lots
+,Buffalo Creek,snapped to lots,Heath,3.38,3.16,,"1,445 lots"
+,Owenwood,snapped to lots,Dallas,1.89,2.02,,"1,477 lots"
+,La Bajada,snapped to lots,Dallas,1.04,1.29,,355 lots
+,West End,snapped to lots,Dallas,0.74,0.55,,255 lots
+,Eagle Ford,snapped to lots,Dallas,3.43,3.29,,"2,818 lots"
+,Baylor District,snapped to lots,Dallas,0.24,0.23,,226 lots
+,Deep Ellum,snapped to lots,Dallas,0.45,0.38,,478 lots
+,Downtown,snapped to lots,Dallas,0.4,0.42,,369 lots
+,Dolphin Heights,snapped to lots,Dallas,2.02,2.05,,"2,294 lots"
+,Fair Park,snapped to lots,Dallas,0.84,0.87,,831 lots
+,Chamberlain Crossing,snapped to lots,Fate,10.05,4.67,,"2,468 lots"
+,Westmoreland Heights,snapped to lots,Dallas,1.47,1.47,,298 lots
+,Stevens Park,snapped to lots,Dallas,0.49,0.52,,"1,162 lots"
+,Joppa,snapped to lots,Dallas,6.62,8.99,,"1,365 lots"
+,Pemberton Hill,snapped to lots,Dallas,4.24,3.5,,"3,588 lots"
+,Sapphire Bay,snapped to lots,Rowlett,1.72,0.8,,882 lots
+,Inspiration,snapped to lots,,10.88,5.47,,"5,621 lots"
+,Lower Greenville,snapped to lots,Dallas,0.3,0.33,,863 lots
+,Adriatica,snapped to lots,McKinney,3.75,3.88,,"8,307 lots"
+,Heath acreage,snapped to lots,Heath,6.38,5.44,,"2,305 lots"
+,Montgomery Farm / Watters Creek,snapped to lots,Allen,4.85,4.77,,"6,617 lots"
+,Coventry Manor,snapped to lots,Southlake,1.71,1.74,,"1,432 lots"
+,Ross Downs,snapped to lots,Colleyville,2.65,2.8,,"1,921 lots"
+,The Trails,snapped to lots,Frisco,3.18,3.31,,"2,149 lots"
+,Richwoods,snapped to lots,Frisco,2.83,2.94,,"3,113 lots"
+,Ridgeview Ranch,snapped to lots,Plano,6.84,6.44,,"10,893 lots"
+,Grayhawk,snapped to lots,Frisco,6.52,6.23,,"6,108 lots"
+,Starwood,snapped to lots,Frisco,3.78,3.31,,"1,474 lots"
+,Chase Oaks,snapped to lots,Plano,2.99,3.03,,"4,659 lots"
+,Kings Ridge,snapped to lots,Plano,1.05,0.94,,"1,109 lots"
+,Light Farms,snapped to lots,Celina,4.1,3.94,,"2,374 lots"
+,Auburn Hills,snapped to lots,McKinney,7.03,7.12,,"8,709 lots"
+,Trinity Falls,snapped to lots,McKinney,20.36,7.63,,"4,237 lots"
+,McKinney East,snapped to lots,McKinney,22.95,3.67,,587 lots
+,Old Town Plano,snapped to lots,Plano,7.74,7.7,,"9,157 lots"
+,Downtown Celina,snapped to lots,Celina,5.92,6.5,,"2,785 lots"
+,Whiffletree,snapped to lots,Plano,3.51,3.48,,"6,105 lots"
+,Waterford Parks,snapped to lots,Allen,4.78,4.87,,"9,198 lots"
+,Heritage Ranch,snapped to lots,Fairview,5.74,6.12,,"2,841 lots"
+,Edgestone at Legacy,snapped to lots,Frisco,3.21,2.88,,"1,666 lots"
+,Gentle Creek,snapped to lots,Prosper,7.76,8.02,,"5,532 lots"
+,Craig Ranch,snapped to lots,McKinney,3.61,3.49,,"5,231 lots"
+,Stonebriar,snapped to lots,Frisco,2.51,2.62,,"2,074 lots"
+,Christie Ranch,snapped to lots,Frisco,4.02,4.1,,"6,353 lots"
+,Plano East,snapped to lots,Plano,4.59,4.06,,"2,812 lots"
+,Celina acreage,snapped to lots,Celina,31.5,30.06,,"7,461 lots"
+,Downtown Prosper,snapped to lots,Prosper,1.63,1.36,,769 lots
+,Downtown Allen,snapped to lots,Allen,2.05,1.85,,"2,015 lots"
+,Tucker Hill,snapped to lots,McKinney,5.35,5.09,,"1,778 lots"
+,Deerfield,snapped to lots,Plano,3.76,3.64,,"5,122 lots"
+,Mustang Lakes,snapped to lots,Celina,3.2,2.87,,"3,903 lots"
+,Fairview acreage,snapped to lots,Fairview,3.16,2.7,,"1,384 lots"
+,Wylie lakeside,snapped to lots,Wylie,2.32,2.71,,584 lots
+,Whitley Place,snapped to lots,Prosper,1.6,1.85,,996 lots
+,Normandy Estates,snapped to lots,Plano,1.56,1.56,,"1,381 lots"
+,Lakes of Prosper,snapped to lots,Prosper,2.84,2.85,,"1,699 lots"
+,Legacy West,snapped to lots,Plano,4.39,3.99,,"1,376 lots"
+,Chapel Creek,snapped to lots,Frisco,3.42,3.13,,"3,381 lots"
+,Willow Bend,snapped to lots,Plano,4.27,4.19,,"3,232 lots"
+,Newman Village,snapped to lots,Frisco,3.29,3.0,,"2,936 lots"
+,Fields / PGA Frisco,snapped to lots,Frisco,5.79,6.44,,195 lots
+,Star Trail,snapped to lots,Prosper,3.47,3.36,,"2,069 lots"
+,Sutton Fields,snapped to lots,Celina,3.11,2.62,,33 lots
+,Windsong Ranch,snapped to lots,Prosper,4.19,4.52,,"4,015 lots"
+,Shaddock Creek,snapped to lots,Frisco,3.1,3.12,,"4,915 lots"
+,Cambridge Crossing,snapped to lots,Celina,4.2,1.21,,340 lots
+,Lone Star Ranch,snapped to lots,Frisco,5.09,1.09,,"1,894 lots"
+,Bob Jones / North Southlake,snapped to lots,Southlake,1.81,1.93,,603 lots
+,Vaquero,snapped to lots,Westlake,2.04,1.97,,87 lots
+,Colleyville Town Center,snapped to lots,Colleyville,2.03,2.06,,"2,493 lots"
+,Historic Downtown Grapevine,snapped to lots,Grapevine,1.34,1.54,,"1,822 lots"
+,Shady Oaks,snapped to lots,Southlake,4.03,4.03,,"3,229 lots"
+,Silver Lake Estates,snapped to lots,Grapevine,1.07,1.34,,549 lots
+,Southridge Lakes,snapped to lots,Southlake,1.32,1.32,,815 lots
+,Hidden Creek,snapped to lots,Grapevine,1.55,1.36,,78 lots
+,Timarron,snapped to lots,Southlake,1.14,1.26,,773 lots
+,Montclair Parc,snapped to lots,Colleyville,1.45,1.37,,"1,510 lots"
+,Clariden Ranch,snapped to lots,Southlake,1.7,1.7,,830 lots
+,Town Square,snapped to lots,Southlake,1.18,1.0,,"1,117 lots"
+,Monticello,snapped to lots,Southlake,1.41,1.62,,"1,431 lots"
+,Entrada,snapped to lots,Westlake,0.45,0.58,,425 lots
+,Estes Park,snapped to lots,Southlake,1.56,1.3,,"1,111 lots"
+,Stone Creek,snapped to lots,Rockwall,3.42,3.55,,"3,362 lots"
+,Hickory Hills,snapped to lots,Rockwall,3.24,3.61,,"2,822 lots"
+,Woodcreek,snapped to lots,Fate,3.21,3.54,,"5,506 lots"
+,The Harbor,snapped to lots,Rockwall,1.7,1.4,,"1,729 lots"
+,Chandlers Landing,snapped to lots,Rockwall,1.28,0.9,,"1,709 lots"
+,Saddlebrook,snapped to lots,Rockwall,3.59,3.08,,"2,041 lots"
+,Breezy Hill,snapped to lots,Rockwall,4.93,4.95,,"1,574 lots"
+rockwall,Williamsburg,added from plat,Fate,,0.67,,"1,609 lots, no named neighborhood claimed them"
+rockwall,Woodbridge,added from plat,Wylie,,0.46,,"1,249 lots, no named neighborhood claimed them"
+rockwall,Sonoma Verde,added from plat,McLendon-Chisholm,,0.67,,"1,125 lots, no named neighborhood claimed them"
+corridor,Personal Property Tangible Commercial,added from plat,Grapevine,,7.62,,"1,024 lots, no named neighborhood claimed them"
+mckinney,Willow Wood,added from plat,McKinney,,0.44,,"1,005 lots, no named neighborhood claimed them"
+frisco,Hollyhock,added from plat,Frisco,,0.25,,"501 lots, no named neighborhood claimed them"
+rockwall,Lakeside Estates,added from plat,Wylie,,0.16,,"469 lots, no named neighborhood claimed them"
+corridor,Winding Creek Estates Addn,added from plat,Grapevine,,0.16,,"436 lots, no named neighborhood claimed them"
+rockwall,Chamberlain Crossing,added from plat,Fate,,0.16,,"434 lots, no named neighborhood claimed them"
+corridor,Countryside Estates Addn,added from plat,Grapevine,,0.16,,"416 lots, no named neighborhood claimed them"
+richplano,Fairfield Of Plano,added from plat,Plano,,0.15,,"409 lots, no named neighborhood claimed them"
+frisco,Estates At Rockhill,added from plat,Frisco,,0.18,,"398 lots, no named neighborhood claimed them"
+corridor,Shadow Glen Addn,added from plat,Grapevine,,0.15,,"380 lots, no named neighborhood claimed them"
+frisco,Hazelwood Addn,added from plat,Frisco,,0.23,,"345 lots, no named neighborhood claimed them"
+rockwall,Edgewater,added from plat,Fate,,0.14,,"344 lots, no named neighborhood claimed them"
+rockwall,Dominion Of Pleasant Valley,added from plat,Wylie,,0.14,,"338 lots, no named neighborhood claimed them"
+rockwall,The Reserve At Chamberlain Crossing,added from plat,Fate,,0.15,,"327 lots, no named neighborhood claimed them"
+corridor,Glade Crossing 1A & 1B,added from plat,Grapevine,,0.12,,"312 lots, no named neighborhood claimed them"
+rockwall,Lakeshore Park Estates,added from plat,Rowlett,,0.11,,"307 lots, no named neighborhood claimed them"
+mckinney,Stacy Ridge Estates,added from plat,Allen,,0.2,,"284 lots, no named neighborhood claimed them"
+frisco,Lakes At Legacy,added from plat,Prosper,,0.14,,"280 lots, no named neighborhood claimed them"
+richplano,Carrington Estates,added from plat,Richardson,,0.14,,"276 lots, no named neighborhood claimed them"
+richplano,Dallas North Estates Ninth Installment Cpl,added from plat,Plano,,0.13,,"270 lots, no named neighborhood claimed them"
+mckinney,Morgan Crossing,added from plat,Allen,,0.13,,"269 lots, no named neighborhood claimed them"
+richplano,Wyndsor Estates,added from plat,Richardson,,0.14,,"263 lots, no named neighborhood claimed them"
+richplano,Parkway Heights,added from plat,Plano,,0.1,,"263 lots, no named neighborhood claimed them"
+rockwall,Bayview Estates,added from plat,Rowlett,,0.13,,"247 lots, no named neighborhood claimed them"
+rockwall,Southbrook,added from plat,Wylie,,0.11,,"245 lots, no named neighborhood claimed them"
+frisco,Dove Creek Cfr,added from plat,Frisco,,0.2,,"244 lots, no named neighborhood claimed them"
+frisco,Avondale,added from plat,Frisco,,0.12,,"241 lots, no named neighborhood claimed them"
+corridor,Coppell Greens,added from plat,Coppell,,0.1,,"235 lots, no named neighborhood claimed them"
+rockwall,Spring Meadow,added from plat,Fate,,0.1,,"229 lots, no named neighborhood claimed them"
+corridor,Woods Addition The Gpv,added from plat,Grapevine,,0.1,,"226 lots, no named neighborhood claimed them"
+rockwall,Twin Lakes,added from plat,Wylie,,0.12,,"223 lots, no named neighborhood claimed them"
+rockwall,Woodbridge Townhomes,added from plat,Wylie,,0.03,,"223 lots, no named neighborhood claimed them"
+rockwall,Sleepy Hollow,added from plat,Fate,,0.3,,"221 lots, no named neighborhood claimed them"
+corridor,Oak Creek Estates,added from plat,Grapevine,,0.1,,"217 lots, no named neighborhood claimed them"
+corridor,Town Park Addn,added from plat,Grapevine,,0.07,,"212 lots, no named neighborhood claimed them"
+frisco,Preston Hills Addn,added from plat,Frisco,,0.13,,"210 lots, no named neighborhood claimed them"
+dallas,Fruitdale,added from plat,Dallas,,0.25,,"206 lots, no named neighborhood claimed them"
+richplano,Hudson Heights,added from plat,Plano,,0.08,,"206 lots, no named neighborhood claimed them"
+rockwall,Woodbridge Villas,added from plat,Wylie,,0.04,,"206 lots, no named neighborhood claimed them"
+corridor,Parra Linda Estates,added from plat,Grapevine,,0.08,,"206 lots, no named neighborhood claimed them"
+rockwall,Heritage On The Lake,added from plat,Rowlett,,0.12,,"206 lots, no named neighborhood claimed them"
+corridor,Placid-Peninsula Addn,added from plat,Grapevine,,0.14,,"203 lots, no named neighborhood claimed them"
+corridor,Creekwood West Addn,added from plat,Grapevine,,0.11,,"203 lots, no named neighborhood claimed them"
+corridor,Oak Creek Est Grapevine,added from plat,Grapevine,,0.09,,"202 lots, no named neighborhood claimed them"
+rockwall,Woodlake,added from plat,Rowlett,,0.08,,"196 lots, no named neighborhood claimed them"
+richplano,Woodlands Of Plano Cpl,added from plat,Plano,,0.09,,"193 lots, no named neighborhood claimed them"
+rockwall,Northview Village,added from plat,Fate,,0.19,,"193 lots, no named neighborhood claimed them"
+rockwall,Highland Meadows 2,added from plat,Rowlett,,0.08,,"191 lots, no named neighborhood claimed them"
+rockwall,Emerald Vista,added from plat,Wylie,,0.08,,"178 lots, no named neighborhood claimed them"
+rockwall,Mccreary Estates No 1 Cwy,added from plat,Wylie,,0.08,,"177 lots, no named neighborhood claimed them"
+frisco,Hollyhock Phases 1B & 1C,added from plat,Frisco,,0.08,,"176 lots, no named neighborhood claimed them"
+corridor,Trail Lake,added from plat,Grapevine,,0.08,,"176 lots, no named neighborhood claimed them"
+corridor,Grapevine Lake Estates,added from plat,Grapevine,,0.11,,"173 lots, no named neighborhood claimed them"
+corridor,Western Oaks Estates,added from plat,Grapevine,,0.09,,"172 lots, no named neighborhood claimed them"
+rockwall,Graham Estates,added from plat,Rowlett,,0.07,,"172 lots, no named neighborhood claimed them"
+rockwall,Highland Meadows 1,added from plat,Rowlett,,0.06,,"168 lots, no named neighborhood claimed them"
+rockwall,Spring Meadows,added from plat,Fate,,0.05,,"166 lots, no named neighborhood claimed them"
+corridor,Silver Lake Estates Addn,added from plat,Grapevine,,0.14,,"165 lots, no named neighborhood claimed them"
+rockwall,Highland Meadows North 2,added from plat,Rowlett,,0.06,,"165 lots, no named neighborhood claimed them"
+rockwall,Highland Meadows North 1,added from plat,Rowlett,,0.07,,"163 lots, no named neighborhood claimed them"
+corridor,La Paloma Estates Addn,added from plat,Grapevine,,0.06,,"160 lots, no named neighborhood claimed them"
+corridor,Lakeside Estates Two,added from plat,Grapevine,,0.06,,"158 lots, no named neighborhood claimed them"
+corridor,Park Place-Grapevine,added from plat,Grapevine,,0.07,,"155 lots, no named neighborhood claimed them"
+richplano,Pitman Creek Estates No 1 Cpl,added from plat,Plano,,0.09,,"151 lots, no named neighborhood claimed them"
+corridor,Villas At Lake Vista,added from plat,Coppell,,0.03,,"150 lots, no named neighborhood claimed them"
+frisco,Somerset Park,added from plat,Frisco,,0.06,,"150 lots, no named neighborhood claimed them"
+corridor,Glade Landing Addn,added from plat,Grapevine,,0.06,,"150 lots, no named neighborhood claimed them"
+corridor,Sunshine Harbor Addn,added from plat,Grapevine,,0.05,,"149 lots, no named neighborhood claimed them"
+corridor,Dove Landing Addn,added from plat,Grapevine,,0.04,,"147 lots, no named neighborhood claimed them"
+rockwall,Stone Ranch Cwy,added from plat,Wylie,,0.06,,"142 lots, no named neighborhood claimed them"
+corridor,Saybrooke,added from plat,Grapevine,,0.05,,"142 lots, no named neighborhood claimed them"
+mckinney,Country Brook Estates,added from plat,Allen,,0.1,,"141 lots, no named neighborhood claimed them"
+rockwall,Riding Club Estates,added from plat,Fate,,0.15,,"141 lots, no named neighborhood claimed them"
+rockwall,Lakeside Village Estates,added from plat,Rowlett,,0.08,,"140 lots, no named neighborhood claimed them"
+corridor,Western Oaks Grapevine,added from plat,Grapevine,,0.07,,"138 lots, no named neighborhood claimed them"
+frisco,Bretton Woods,added from plat,Frisco,,0.13,,"136 lots, no named neighborhood claimed them"
+richplano,Dallas North Estates Eighth Installment Cpl,added from plat,Plano,,0.07,,"136 lots, no named neighborhood claimed them"
+richplano,Heritage Creekside Homes West Cpl,added from plat,Plano,,0.02,,"136 lots, no named neighborhood claimed them"
+frisco,Glen View,added from plat,Frisco,,0.09,,"135 lots, no named neighborhood claimed them"
+frisco,Preserve At Doe Creek,added from plat,Prosper,,0.07,,"134 lots, no named neighborhood claimed them"
+corridor,Parkwood Addition-Grapevine,added from plat,Grapevine,,0.06,,"134 lots, no named neighborhood claimed them"
+rockwall,Parkside,added from plat,Wylie,,0.05,,"133 lots, no named neighborhood claimed them"
+richplano,Plano Gateway,added from plat,Plano,,0.01,,"133 lots, no named neighborhood claimed them"
+corridor,Brookhollow Estates,added from plat,Grapevine,,0.06,,"132 lots, no named neighborhood claimed them"
+corridor,Austin Oaks Addition-Grapevine,added from plat,Grapevine,,0.06,,"130 lots, no named neighborhood claimed them"
+richplano,Heritage Creekside Homes,added from plat,Plano,,0.02,,"128 lots, no named neighborhood claimed them"
+corridor,Dove Crossing,added from plat,Grapevine,,0.03,,"125 lots, no named neighborhood claimed them"
+corridor,Stone Gate,added from plat,Grapevine,,0.05,,"124 lots, no named neighborhood claimed them"
+corridor,Countryside East Addn,added from plat,Grapevine,,0.05,,"121 lots, no named neighborhood claimed them"
+richplano,Breckinridge Farms Crc,added from plat,Richardson,,0.05,,"119 lots, no named neighborhood claimed them"
+corridor,Hidden Lake Estates Addn,added from plat,Grapevine,,0.06,,"118 lots, no named neighborhood claimed them"
+mckinney,Parkside Village Cal,added from plat,Allen,,0.04,,"115 lots, no named neighborhood claimed them"
+corridor,Villas At Silver Lake Estates,added from plat,Grapevine,,0.04,,"115 lots, no named neighborhood claimed them"
+rockwall,Point Royal,added from plat,Rowlett,,0.08,,"113 lots, no named neighborhood claimed them"
+corridor,Valley Ranch,added from plat,Irving,,0.07,,"112 lots, no named neighborhood claimed them"
+richplano,Heritage Ridge Estates Cpl,added from plat,Plano,,0.05,,"112 lots, no named neighborhood claimed them"
+corridor,Stonewood Gpv,added from plat,Grapevine,,0.08,,"111 lots, no named neighborhood claimed them"
+corridor,Glade Crossing 2A & 2B,added from plat,Grapevine,,0.04,,"110 lots, no named neighborhood claimed them"
+corridor,Ridgecrest Addition-Grapevine,added from plat,Grapevine,,0.05,,"110 lots, no named neighborhood claimed them"
+rockwall,Emerson Farms,added from plat,Rockwall,,0.22,,"110 lots, no named neighborhood claimed them"
+richplano,Pitman Creek Estates No 2 Cpl,added from plat,Plano,,0.07,,"109 lots, no named neighborhood claimed them"
+southlake,Dove Estate,added from plat,Southlake,,0.05,,"107 lots, no named neighborhood claimed them"
+richplano,Moroney Farms,added from plat,Richardson,,0.05,,"105 lots, no named neighborhood claimed them"
+frisco,The Trails,added from plat,Frisco,,0.05,,"105 lots, no named neighborhood claimed them"
+corridor,Kimberly Estates,added from plat,Grapevine,,0.04,,"105 lots, no named neighborhood claimed them"
+rockwall,Spinnaker Cove,added from plat,Rowlett,,0.04,,"103 lots, no named neighborhood claimed them"
+corridor,Timberline South Addn,added from plat,Grapevine,,0.05,,"103 lots, no named neighborhood claimed them"
+corridor,Stone Bridge Oaks,added from plat,Grapevine,,0.04,,"100 lots, no named neighborhood claimed them"
+corridor,Hunters Ridge Addition-Gpv,added from plat,Grapevine,,0.03,,"99 lots, no named neighborhood claimed them"
+corridor,Woodland Hills Grapevine,added from plat,Grapevine,,0.05,,"98 lots, no named neighborhood claimed them"
+rockwall,Manors At Woodbridge Cwy,added from plat,Wylie,,0.02,,"96 lots, no named neighborhood claimed them"
+frisco,Rhea Mills Estates Cpr,added from plat,Prosper,,0.19,,"94 lots, no named neighborhood claimed them"
+corridor,Creekwood Estates Addn,added from plat,Grapevine,,0.04,,"92 lots, no named neighborhood claimed them"
+richplano,Wyndsor Estates No Iii Crc,added from plat,Richardson,,0.05,,"91 lots, no named neighborhood claimed them"
+corridor,Yorkshire Meadows,added from plat,Grapevine,,0.04,,"88 lots, no named neighborhood claimed them"
+corridor,Glade Crossing Iii,added from plat,Grapevine,,0.04,,"88 lots, no named neighborhood claimed them"
+corridor,Lucas W C Addn,added from plat,Grapevine,,0.08,,"87 lots, no named neighborhood claimed them"
+rockwall,Covington Estates,added from plat,Wylie,,0.04,,"86 lots, no named neighborhood claimed them"
+corridor,Dove Creek,added from plat,Grapevine,,0.05,,"86 lots, no named neighborhood claimed them"
+corridor,Carriage Glen Addn,added from plat,Grapevine,,0.05,,"86 lots, no named neighborhood claimed them"
+richplano,Mackenzie Meadows,added from plat,Richardson,,0.03,,"85 lots, no named neighborhood claimed them"
+rockwall,Stone Ranch,added from plat,Wylie,,0.03,,"84 lots, no named neighborhood claimed them"
+corridor,Bellaire Addition-Grapevine,added from plat,Grapevine,,0.04,,"84 lots, no named neighborhood claimed them"
+corridor,Autumn Hills-Grapevine,added from plat,Grapevine,,0.03,,"83 lots, no named neighborhood claimed them"
+corridor,Lakeview Estates - Gv,added from plat,Grapevine,,0.04,,"82 lots, no named neighborhood claimed them"
+rockwall,Melody Ranch,added from plat,Fate,,0.08,,"82 lots, no named neighborhood claimed them"
+rockwall,Westwind Meadows No 3 Cwy,added from plat,Wylie,,0.03,,"81 lots, no named neighborhood claimed them"
+richplano,Wyndsor Estates No Ii Crc,added from plat,Richardson,,0.04,,"79 lots, no named neighborhood claimed them"
+mckinney,Serenity Cmc,added from plat,McKinney,,0.1,,"79 lots, no named neighborhood claimed them"
+richplano,Knights Bridge Estates Crc,added from plat,Richardson,,0.04,,"78 lots, no named neighborhood claimed them"
+corridor,Silver Lake Addn,added from plat,Grapevine,,0.03,,"78 lots, no named neighborhood claimed them"
+corridor,Shorecrest,added from plat,Grapevine,,0.04,,"77 lots, no named neighborhood claimed them"
+corridor,Reserve At Bear Creek The,added from plat,Grapevine,,0.02,,"76 lots, no named neighborhood claimed them"
+rockwall,Southview Village,added from plat,Fate,,0.09,,"75 lots, no named neighborhood claimed them"
+frisco,Greens At Legacy Cpr,added from plat,Prosper,,0.03,,"73 lots, no named neighborhood claimed them"
+corridor,Timberline Estates Grapevine,added from plat,Grapevine,,0.03,,"73 lots, no named neighborhood claimed them"
+richplano,Malibu Estates Cpl,added from plat,Plano,,0.03,,"72 lots, no named neighborhood claimed them"
+richplano,Dallas North Estates Seventh Installment Cpl,added from plat,Plano,,0.04,,"71 lots, no named neighborhood claimed them"
+corridor,Lake Pointe,added from plat,Grapevine,,0.06,,"71 lots, no named neighborhood claimed them"
+corridor,Hollows Northlake Woodlands,added from plat,Coppell,,0.05,,"70 lots, no named neighborhood claimed them"
+corridor,Leonard Archibald F Survey Abstract 946,added from plat,Grapevine,,0.12,,"70 lots, no named neighborhood claimed them"
+corridor,High Country Addn,added from plat,Grapevine,,0.04,,"70 lots, no named neighborhood claimed them"
+corridor,Glade Hill,added from plat,Grapevine,,0.02,,"70 lots, no named neighborhood claimed them"
+richplano,Ingram Terrace Crc,added from plat,Richardson,,0.01,,"69 lots, no named neighborhood claimed them"
+mckinney,Country Lane Villas,added from plat,McKinney,,0.03,,"69 lots, no named neighborhood claimed them"
+rockwall,Leisure Land,added from plat,Fate,,0.27,,"69 lots, no named neighborhood claimed them"
+richplano,Dallas North Estates Sixth Installment Cpl,added from plat,Plano,,0.04,,"68 lots, no named neighborhood claimed them"
+corridor,Glade Crossing Iv,added from plat,Grapevine,,0.06,,"68 lots, no named neighborhood claimed them"
+corridor,Ridgecrest 6,added from plat,Irving,,0.03,,"67 lots, no named neighborhood claimed them"
+rockwall,Kingsbridge Cwy,added from plat,Wylie,,0.07,,"67 lots, no named neighborhood claimed them"
+rockwall,Westwind Meadows No 2 Cwy,added from plat,Wylie,,0.03,,"67 lots, no named neighborhood claimed them"
+corridor,Lakeside Estates Three,added from plat,Grapevine,,0.03,,"66 lots, no named neighborhood claimed them"
+mckinney,Ridgecrest,added from plat,McKinney,,0.02,,"65 lots, no named neighborhood claimed them"
+corridor,Silvercrest I,added from plat,Grapevine,,0.03,,"65 lots, no named neighborhood claimed them"
+richplano,Wynwood Villas Cpl,added from plat,Plano,,0.01,,"64 lots, no named neighborhood claimed them"
+corridor,Marina Del Rey Townhouse Addn,added from plat,Grapevine,,0.01,,"64 lots, no named neighborhood claimed them"
+corridor,Tiffany Forest Addn,added from plat,Grapevine,,0.03,,"64 lots, no named neighborhood claimed them"
+corridor,Banyan Place,added from plat,Grapevine,,0.02,,"64 lots, no named neighborhood claimed them"
+corridor,Canterbury Village,added from plat,Grapevine,,0.06,,"64 lots, no named neighborhood claimed them"
+dallas,Roosevelt Manor 1St,added from plat,Dallas,,0.02,,"62 lots, no named neighborhood claimed them"
+rockwall,Carrington Farms Addn,added from plat,Fate,,0.11,,"62 lots, no named neighborhood claimed them"
+richplano,Knights Bridge Estates,added from plat,Richardson,,0.03,,"61 lots, no named neighborhood claimed them"
+frisco,Villas Of Doe Creek,added from plat,Frisco,,0.01,,"61 lots, no named neighborhood claimed them"
+corridor,Dove Meadows,added from plat,Grapevine,,0.02,,"61 lots, no named neighborhood claimed them"
+corridor,Heatherwilde,added from plat,Grapevine,,0.03,,"61 lots, no named neighborhood claimed them"
+richplano,Hills Of Breckinridge Crc,added from plat,Richardson,,0.05,,"60 lots, no named neighborhood claimed them"
+corridor,South Shore,added from plat,Grapevine,,0.03,,"60 lots, no named neighborhood claimed them"
+corridor,Meadows Addition The-Grpvine,added from plat,Grapevine,,0.02,,"60 lots, no named neighborhood claimed them"
+rockwall,Monterra,added from plat,Fate,,0.02,,"60 lots, no named neighborhood claimed them"
+corridor,Harwell Addition-Grapevine,added from plat,Grapevine,,0.03,,"59 lots, no named neighborhood claimed them"
+corridor,Westhaven,added from plat,Coppell,,0.02,,"58 lots, no named neighborhood claimed them"
+corridor,Ridgecrest Manor,added from plat,Irving,,0.02,,"57 lots, no named neighborhood claimed them"
+corridor,Bear Run,added from plat,Grapevine,,0.11,,"57 lots, no named neighborhood claimed them"
+rockwall,Sapphire Bay,added from plat,Rowlett,,0.15,,"56 lots, no named neighborhood claimed them"
+richplano,Preston Meadow North,added from plat,Plano,,0.02,,"56 lots, no named neighborhood claimed them"
+corridor,Forest Lake Addn-Grapevine,added from plat,Grapevine,,0.02,,"56 lots, no named neighborhood claimed them"
+corridor,Harbor Lakes,added from plat,Irving,,0.03,,"55 lots, no named neighborhood claimed them"
+richplano,Wyndsor Court Crc,added from plat,Richardson,,0.02,,"55 lots, no named neighborhood claimed them"
+mckinney,Abs A0287 F T Daffau Survey,added from plat,McKinney,,0.81,,"55 lots, no named neighborhood claimed them"
+richplano,Cantera Crc,added from plat,Richardson,,0.05,,"55 lots, no named neighborhood claimed them"
+southlake,Harbor Oaks,added from plat,Southlake,,0.21,,"55 lots, no named neighborhood claimed them"
+rockwall,Discovery Lakes,added from plat,Rockwall,,0.05,,"55 lots, no named neighborhood claimed them"
+corridor,Espanita,added from plat,Irving,,0.02,,"54 lots, no named neighborhood claimed them"
+frisco,Christie Farms,added from plat,Prosper,,0.1,,"54 lots, no named neighborhood claimed them"
+corridor,Belfort Addn,added from plat,Grapevine,,0.03,,"54 lots, no named neighborhood claimed them"
+rockwall,The Shores,added from plat,Rockwall,,0.03,,"54 lots, no named neighborhood claimed them"
+richplano,Country Place - Plano,added from plat,Plano,,0.02,,"53 lots, no named neighborhood claimed them"
+frisco,Panther Creek Estates,added from plat,Frisco,,0.02,,"53 lots, no named neighborhood claimed them"
+corridor,Shady Brook Addn - Grapevine,added from plat,Grapevine,,0.02,,"53 lots, no named neighborhood claimed them"
+rockwall,Greens,added from plat,Garland,,0.04,,"52 lots, no named neighborhood claimed them"
+richplano,Breckinridge Park Estates,added from plat,Richardson,,0.02,,"52 lots, no named neighborhood claimed them"
+corridor,Greenbriar Est Addition-Grpvne,added from plat,Grapevine,,0.04,,"52 lots, no named neighborhood claimed them"
+corridor,Lakeside Estates Four Addn,added from plat,Grapevine,,0.02,,"52 lots, no named neighborhood claimed them"
+corridor,Vineyard Creek Estates,added from plat,Grapevine,,0.03,,"51 lots, no named neighborhood claimed them"
+frisco,Newman Village,added from plat,Frisco,,0.02,,"50 lots, no named neighborhood claimed them"
+rockwall,Hills At Firewheel No 3 Cga,added from plat,Garland,,0.02,,"49 lots, no named neighborhood claimed them"
+frisco,Queens Gate,added from plat,Frisco,,0.01,,"49 lots, no named neighborhood claimed them"
+corridor,Arbormont Estates,added from plat,Grapevine,,0.02,,"49 lots, no named neighborhood claimed them"
+corridor,Plymouth Park North 5,added from plat,Irving,,0.02,,"48 lots, no named neighborhood claimed them"
+richplano,Wyndsor Estates No Iv Crc,added from plat,Richardson,,0.03,,"48 lots, no named neighborhood claimed them"
+corridor,Cannon Homestead Addn,added from plat,Grapevine,,0.03,,"48 lots, no named neighborhood claimed them"
+dallas,Brook Hollow Industrial Dist 5,added from plat,Dallas,,0.09,,"47 lots, no named neighborhood claimed them"
+rockwall,Ranch Park Village,added from plat,Sachse,,0.01,,"47 lots, no named neighborhood claimed them"
+southlake,Personal Property Tangible Commercial,added from plat,Southlake,,0.16,,"47 lots, no named neighborhood claimed them"
+rockwall,Chandlers Landing 18,added from plat,Rockwall,,0.02,,"47 lots, no named neighborhood claimed them"
+rockwall,Regency Business Park,added from plat,Wylie,,0.06,,"46 lots, no named neighborhood claimed them"
+corridor,Westover Addn,added from plat,Grapevine,,0.02,,"46 lots, no named neighborhood claimed them"
+corridor,Stone Gate Three Addn,added from plat,Grapevine,,0.02,,"46 lots, no named neighborhood claimed them"
+dallas,Industrial,added from plat,Dallas,,0.02,,"45 lots, no named neighborhood claimed them"
+rockwall,Meadowlark Estates 2,added from plat,Garland,,0.03,,"45 lots, no named neighborhood claimed them"
+richplano,Breckinridge Park Estates No 1 Crc,added from plat,Richardson,,0.02,,"45 lots, no named neighborhood claimed them"
+rockwall,Cypress Cove,added from plat,Rowlett,,0.01,,"45 lots, no named neighborhood claimed them"
+mckinney,Starcreek,added from plat,Allen,,0.02,,"44 lots, no named neighborhood claimed them"
+corridor,Druid Hills Addn,added from plat,Grapevine,,0.08,,"44 lots, no named neighborhood claimed them"
+corridor,Westwood Park 1,added from plat,Irving,,0.02,,"43 lots, no named neighborhood claimed them"
+corridor,Sandalwood 2 2Nd,added from plat,Irving,,0.02,,"43 lots, no named neighborhood claimed them"
+richplano,Medina Villas Cpl,added from plat,Plano,,0.01,,"43 lots, no named neighborhood claimed them"
+frisco,Amberwood Farms,added from plat,Prosper,,0.28,,"43 lots, no named neighborhood claimed them"
+frisco,Red Bud Estates Cfr,added from plat,Frisco,,0.07,,"43 lots, no named neighborhood claimed them"
+frisco,Red Bud Estates,added from plat,Frisco,,0.08,,"43 lots, no named neighborhood claimed them"
+frisco,Parks At Legacy,added from plat,Prosper,,0.02,,"43 lots, no named neighborhood claimed them"
+corridor,Woodland Estates Addn,added from plat,Grapevine,,0.04,,"43 lots, no named neighborhood claimed them"
+corridor,Park Central Garden Homes,added from plat,Grapevine,,0.01,,"43 lots, no named neighborhood claimed them"
+corridor,Townhomes Of Westgate,added from plat,Grapevine,,0.01,,"43 lots, no named neighborhood claimed them"
+southlake,Childress John Heirs Survey Abstract 254,added from plat,Southlake,,0.15,,"43 lots, no named neighborhood claimed them"
+corridor,Windmill Estates Addn Gpv,added from plat,Grapevine,,0.03,,"43 lots, no named neighborhood claimed them"
+corridor,Courtney Square Addn,added from plat,Grapevine,,0.01,,"42 lots, no named neighborhood claimed them"
+corridor,Allen William Y Survey Abstract 34,added from plat,Grapevine,,0.21,,"42 lots, no named neighborhood claimed them"
+westlake-colleyville,Knolls At Solana,added from plat,Westlake,,0.05,,"42 lots, no named neighborhood claimed them"
+rockwall,Chantilly Bay,added from plat,Rowlett,,0.03,,"42 lots, no named neighborhood claimed them"
+dallas,Highland Meadows,added from plat,Dallas,,0.02,,"41 lots, no named neighborhood claimed them"
+corridor,Lake Gardens 1St,added from plat,Irving,,0.02,,"41 lots, no named neighborhood claimed them"
+frisco,Greens At Legacy,added from plat,Prosper,,0.01,,"41 lots, no named neighborhood claimed them"
+corridor,Meadow Park Addition-Grapevine,added from plat,Grapevine,,0.01,,"41 lots, no named neighborhood claimed them"
+westlake-colleyville,Terra Bella,added from plat,Westlake,,0.08,,"41 lots, no named neighborhood claimed them"
+rockwall,Falcon Ridge Addn,added from plat,Rowlett,,0.02,,"41 lots, no named neighborhood claimed them"
+corridor,Kinwest,added from plat,Irving,,0.05,,"40 lots, no named neighborhood claimed them"
+corridor,Freeway Park 3,added from plat,Irving,,0.02,,"40 lots, no named neighborhood claimed them"
+rockwall,Cimarron Estates,added from plat,Wylie,,0.01,,"40 lots, no named neighborhood claimed them"
+frisco,Preston Oaks Addn,added from plat,Frisco,,0.01,,"40 lots, no named neighborhood claimed them"
+corridor,Linkside At Grapevine,added from plat,Grapevine,,0.01,,"40 lots, no named neighborhood claimed them"
+rockwall,Wooded Creek Estates,added from plat,Wylie,,0.01,,"39 lots, no named neighborhood claimed them"
+mckinney,Greens Of Mckinney,added from plat,McKinney,,0.01,,"39 lots, no named neighborhood claimed them"
+southlake,Lakewood Ridge Addn,added from plat,Southlake,,0.13,,"39 lots, no named neighborhood claimed them"
+frisco,Villages Of Majestic Gardens,added from plat,Frisco,,0.01,,"39 lots, no named neighborhood claimed them"
+corridor,Lake Forest Addition-Grapevine,added from plat,Grapevine,,0.03,,"39 lots, no named neighborhood claimed them"
+corridor,Shorewood Park Estates Condos,added from plat,Grapevine,,0.01,,"39 lots, no named neighborhood claimed them"
+corridor,Ferguson Place,added from plat,Grapevine,,0.02,,"39 lots, no named neighborhood claimed them"
+corridor,Valley Ranch 5 11Th Silverton Vlg,added from plat,Irving,,0.01,,"38 lots, no named neighborhood claimed them"
+corridor,Plymouth Park 5,added from plat,Irving,,0.04,,"38 lots, no named neighborhood claimed them"
+dallas,Brook Hollow Industrial Dist 3,added from plat,Dallas,,0.1,,"38 lots, no named neighborhood claimed them"
+mckinney,Belmont Cal,added from plat,Allen,,0.02,,"38 lots, no named neighborhood claimed them"
+corridor,Hyland Greens Addn,added from plat,Grapevine,,0.02,,"38 lots, no named neighborhood claimed them"
+corridor,Villages Of Coppell,added from plat,Coppell,,0.01,,"37 lots, no named neighborhood claimed them"
+corridor,Hackberry Creek Village,added from plat,Irving,,0.1,,"37 lots, no named neighborhood claimed them"
+corridor,Lee Estates,added from plat,Irving,,0.02,,"37 lots, no named neighborhood claimed them"
+richplano,Heritage Creekside West,added from plat,Plano,,0.0,,"37 lots, no named neighborhood claimed them"
+frisco,Brookside,added from plat,Frisco,,0.01,,"37 lots, no named neighborhood claimed them"
+corridor,Eastwoods,added from plat,Grapevine,,0.01,,"37 lots, no named neighborhood claimed them"
+corridor,Rolling Green,added from plat,Irving,,0.01,,"36 lots, no named neighborhood claimed them"
+mckinney,Brookhollow Cal,added from plat,Allen,,0.01,,"36 lots, no named neighborhood claimed them"
+mckinney,Watters Branch Cmc,added from plat,McKinney,,0.01,,"36 lots, no named neighborhood claimed them"
+corridor,Glade Lane,added from plat,Grapevine,,0.01,,"36 lots, no named neighborhood claimed them"
+corridor,Glade Woods,added from plat,Grapevine,,0.02,,"36 lots, no named neighborhood claimed them"
+rockwall,A0080 W W Ford,added from plat,Rockwall,,0.69,,"35 lots, no named neighborhood claimed them"
+corridor,Plymouth Park North 2,added from plat,Irving,,0.02,,"34 lots, no named neighborhood claimed them"
+dallas,Floral Farms,added from plat,Dallas,,0.02,,"34 lots, no named neighborhood claimed them"
+mckinney,Quail Run,added from plat,Allen,,0.01,,"34 lots, no named neighborhood claimed them"
+mckinney,Live Oak Village,added from plat,McKinney,,0.01,,"34 lots, no named neighborhood claimed them"
+richplano,Grand Estates Of Breckinridge,added from plat,Plano,,0.01,,"34 lots, no named neighborhood claimed them"
+frisco,Quail Meadow Village,added from plat,Frisco,,0.01,,"34 lots, no named neighborhood claimed them"
+westlake-colleyville,Huff William Survey Abstract 648,added from plat,Westlake,,1.26,,"34 lots, no named neighborhood claimed them"
+corridor,Glade Meadows,added from plat,Grapevine,,0.01,,"34 lots, no named neighborhood claimed them"
+westlake-colleyville,Personal Property Tangible Commercial,added from plat,Westlake,,0.12,,"34 lots, no named neighborhood claimed them"
+rockwall,Kingsley Road Pecan,added from plat,Garland,,0.02,,"33 lots, no named neighborhood claimed them"
+corridor,Plymouth Park North 3,added from plat,Irving,,0.02,,"33 lots, no named neighborhood claimed them"
+dallas,Elam,added from plat,Dallas,,0.02,,"33 lots, no named neighborhood claimed them"
+richplano,River Bend 1 Cpl,added from plat,Plano,,0.01,,"33 lots, no named neighborhood claimed them"
+corridor,Timbercreek Village,added from plat,Grapevine,,0.01,,"33 lots, no named neighborhood claimed them"
+corridor,Timberline East Addn,added from plat,Grapevine,,0.01,,"33 lots, no named neighborhood claimed them"
+corridor,Hackberry Creek Estates,added from plat,Irving,,0.12,,"32 lots, no named neighborhood claimed them"
+corridor,Orig Town Irving,added from plat,Irving,,0.01,,"32 lots, no named neighborhood claimed them"
+richplano,Homestead,added from plat,Plano,,0.01,,"32 lots, no named neighborhood claimed them"
+richplano,Redhill Springs Cpl,added from plat,Plano,,0.0,,"32 lots, no named neighborhood claimed them"
+mckinney,Willow Brook,added from plat,McKinney,,0.01,,"32 lots, no named neighborhood claimed them"
+mckinney,Stacy Estates Cal,added from plat,Allen,,0.02,,"32 lots, no named neighborhood claimed them"
+richplano,Parker Road Ests West No 1-E Cpl,added from plat,Plano,,0.01,,"32 lots, no named neighborhood claimed them"
+frisco,Collin Green Cpr,added from plat,Prosper,,0.06,,"32 lots, no named neighborhood claimed them"
+corridor,Lake Crest Estates Addn-Gpv,added from plat,Grapevine,,0.02,,"32 lots, no named neighborhood claimed them"
+corridor,Quail Valley Estates,added from plat,Irving,,0.01,,"31 lots, no named neighborhood claimed them"
+mckinney,Mhoa Airport Condominium Hangars Cmc,added from plat,McKinney,,0.01,,"31 lots, no named neighborhood claimed them"
+frisco,Starwood,added from plat,Frisco,,0.02,,"31 lots, no named neighborhood claimed them"
+frisco,Griffin Parc,added from plat,Frisco,,0.02,,"31 lots, no named neighborhood claimed them"
+corridor,Oakwood Meadows Addn,added from plat,Grapevine,,0.01,,"31 lots, no named neighborhood claimed them"
+corridor,Silverlake Estates Addn,added from plat,Grapevine,,0.01,,"31 lots, no named neighborhood claimed them"
+corridor,Plymouth Park 3,added from plat,Irving,,0.01,,"30 lots, no named neighborhood claimed them"
+frisco,Lakes Of La Cima,added from plat,Prosper,,0.02,,"30 lots, no named neighborhood claimed them"
+rockwall,Pointe North Addn,added from plat,Wylie,,0.01,,"30 lots, no named neighborhood claimed them"
+corridor,Woodcrest Estates Addn,added from plat,Grapevine,,0.02,,"30 lots, no named neighborhood claimed them"
+westlake-colleyville,Shadowood Trail Condominiums,added from plat,Colleyville,,0.0,,"30 lots, no named neighborhood claimed them"
+corridor,Windsor Forest Addn,added from plat,Grapevine,,0.02,,"30 lots, no named neighborhood claimed them"
+corridor,High Point Farms Addn,added from plat,Grapevine,,0.03,,"30 lots, no named neighborhood claimed them"
+rockwall,A0120 R Irvine,added from plat,Fate,,0.25,,"30 lots, no named neighborhood claimed them"
+rockwall,Garvon Jupiter Industrial Park,added from plat,Garland,,0.03,,"29 lots, no named neighborhood claimed them"
+corridor,Revere Place 1,added from plat,Irving,,0.01,,"29 lots, no named neighborhood claimed them"
+dallas,L H Bomars,added from plat,Dallas,,0.08,,"29 lots, no named neighborhood claimed them"
+mckinney,Abs A0691 G B Pilant Survey Sheet 1,added from plat,McKinney,,0.88,,"29 lots, no named neighborhood claimed them"
+richplano,Audubon Place Cpl,added from plat,Plano,,0.01,,"29 lots, no named neighborhood claimed them"
+mckinney,Suncreek I,added from plat,Allen,,0.01,,"29 lots, no named neighborhood claimed them"
+richplano,Crystal Creek Cpl,added from plat,Plano,,0.01,,"29 lots, no named neighborhood claimed them"
+corridor,O Dell Subdivision Unrecorded,added from plat,Grapevine,,0.03,,"29 lots, no named neighborhood claimed them"
+corridor,Vineyard Addition The,added from plat,Grapevine,,0.02,,"29 lots, no named neighborhood claimed them"
+rockwall,Fate O T Rcisd,added from plat,Fate,,0.02,,"29 lots, no named neighborhood claimed them"
+rockwall,Rolling Hills,added from plat,Fate,,0.08,,"29 lots, no named neighborhood claimed them"
+corridor,Storyglen North,added from plat,Irving,,0.01,,"28 lots, no named neighborhood claimed them"
+corridor,Oak Park 3,added from plat,Irving,,0.01,,"28 lots, no named neighborhood claimed them"
+dallas,Close In,added from plat,Dallas,,0.01,,"28 lots, no named neighborhood claimed them"
+dallas,Dallas Park,added from plat,Dallas,,0.01,,"28 lots, no named neighborhood claimed them"
+mckinney,Eldorado Heights C1,added from plat,McKinney,,0.01,,"28 lots, no named neighborhood claimed them"
+richplano,Kings Ridge Addn,added from plat,Plano,,0.02,,"28 lots, no named neighborhood claimed them"
+corridor,Hampton Road Addn,added from plat,Grapevine,,0.01,,"28 lots, no named neighborhood claimed them"
+corridor,Hood Ridge Estates,added from plat,Grapevine,,0.01,,"28 lots, no named neighborhood claimed them"
+corridor,Johnson B B Survey Abstract 869,added from plat,Grapevine,,0.1,,"28 lots, no named neighborhood claimed them"
+corridor,Seven Oaks,added from plat,Irving,,0.01,,"27 lots, no named neighborhood claimed them"
+richplano,Town West Three Cpl,added from plat,Plano,,0.01,,"27 lots, no named neighborhood claimed them"
+mckinney,Abs A0517 R H Locke Survey Sheet 3,added from plat,McKinney,,0.73,,"27 lots, no named neighborhood claimed them"
+frisco,Russwood,added from plat,Frisco,,0.06,,"27 lots, no named neighborhood claimed them"
+corridor,Kelley Addn,added from plat,Grapevine,,0.03,,"27 lots, no named neighborhood claimed them"
+corridor,Crestwood Hollow,added from plat,Grapevine,,0.01,,"27 lots, no named neighborhood claimed them"
+rockwall,Southbay Estates,added from plat,Rowlett,,0.02,,"27 lots, no named neighborhood claimed them"
+corridor,Woodridge,added from plat,Coppell,,0.02,,"26 lots, no named neighborhood claimed them"
+corridor,Northwest Park 4Th,added from plat,Irving,,0.01,,"26 lots, no named neighborhood claimed them"
+corridor,Plymouth Park 4,added from plat,Irving,,0.01,,"26 lots, no named neighborhood claimed them"
+corridor,Browns 3Rd,added from plat,Irving,,0.02,,"26 lots, no named neighborhood claimed them"
+dallas,Mount Auburn,added from plat,Dallas,,0.01,,"26 lots, no named neighborhood claimed them"
+corridor,Sandalwood 2,added from plat,Irving,,0.01,,"26 lots, no named neighborhood claimed them"
+corridor,Meadows,added from plat,Irving,,0.01,,"26 lots, no named neighborhood claimed them"
+dallas,Skyline Heights,added from plat,Dallas,,0.01,,"26 lots, no named neighborhood claimed them"
+corridor,Bridges At Las Colinas,added from plat,Irving,,0.03,,"26 lots, no named neighborhood claimed them"
+richplano,Crestwood Addition Cpl,added from plat,Plano,,0.01,,"26 lots, no named neighborhood claimed them"
+mckinney,Mayfair Addn,added from plat,McKinney,,0.01,,"26 lots, no named neighborhood claimed them"
+rockwall,Abs A0835 W M Sachse Survey,added from plat,Wylie,,0.09,,"26 lots, no named neighborhood claimed them"
+richplano,Grand Estates Of Breckinridge Richardson Crc,added from plat,Richardson,,0.01,,"26 lots, no named neighborhood claimed them"
+frisco,North Lake Company Addn,added from plat,Prosper,,0.02,,"26 lots, no named neighborhood claimed them"
+frisco,Highland Ridge,added from plat,Frisco,,0.01,,"26 lots, no named neighborhood claimed them"
+frisco,Four Corners Shopping Center,added from plat,Frisco,,0.14,,"26 lots, no named neighborhood claimed them"
+rockwall,Woodbridge,added from plat,Sachse,,0.02,,"25 lots, no named neighborhood claimed them"
+rockwall,Kingsley Rd Properties Ind Dist 2,added from plat,Garland,,0.03,,"25 lots, no named neighborhood claimed them"
+corridor,Westwood Park 2Nd,added from plat,Irving,,0.01,,"25 lots, no named neighborhood claimed them"
+dallas,Westridge Park,added from plat,Dallas,,0.01,,"25 lots, no named neighborhood claimed them"
+corridor,Parkside East,added from plat,Irving,,0.04,,"25 lots, no named neighborhood claimed them"
+mckinney,Morgan Crossing,added from plat,Parker,,0.01,,"25 lots, no named neighborhood claimed them"
+mckinney,Cascades,added from plat,McKinney,,0.01,,"25 lots, no named neighborhood claimed them"
+rockwall,Abs A0660 R D Newman Survey,added from plat,Wylie,,0.26,,"25 lots, no named neighborhood claimed them"
+frisco,Meadow Creek,added from plat,Frisco,,0.01,,"25 lots, no named neighborhood claimed them"
+corridor,Metroplace Addition 2Nd Instl,added from plat,Grapevine,,0.1,,"25 lots, no named neighborhood claimed them"
+southlake,Timarron Addn-Bryson Square,added from plat,Southlake,,0.01,,"25 lots, no named neighborhood claimed them"
+westlake-colleyville,Oak Alley,added from plat,Colleyville,,0.04,,"25 lots, no named neighborhood claimed them"
+corridor,Ridgecrest 5,added from plat,Irving,,0.01,,"24 lots, no named neighborhood claimed them"
+corridor,Sherwood Forest 1,added from plat,Irving,,0.01,,"24 lots, no named neighborhood claimed them"
+rockwall,Sunset Landing Bayside North,added from plat,Rowlett,,0.01,,"24 lots, no named neighborhood claimed them"
+frisco,Frisco Highlands Office Park Condos Cfr,added from plat,Frisco,,0.0,,"24 lots, no named neighborhood claimed them"
+mckinney,Abs A0874 Rufus Sewell Survey,added from plat,McKinney,,0.39,,"24 lots, no named neighborhood claimed them"
+corridor,Wildwood Terrace Addn,added from plat,Grapevine,,0.0,,"24 lots, no named neighborhood claimed them"
+corridor,Walker Farms Addn,added from plat,Grapevine,,0.02,,"24 lots, no named neighborhood claimed them"
+corridor,Grapevine Springs,added from plat,Grapevine,,0.02,,"24 lots, no named neighborhood claimed them"
+rockwall,Spinnaker Cove 2,added from plat,Rowlett,,0.01,,"24 lots, no named neighborhood claimed them"
+rockwall,Lakewood Est,added from plat,Rowlett,,0.02,,"24 lots, no named neighborhood claimed them"
+rockwall,Fate O T Rwisd,added from plat,Fate,,0.02,,"24 lots, no named neighborhood claimed them"
+dallas,Forester J R,added from plat,Dallas,,0.01,,"23 lots, no named neighborhood claimed them"
+corridor,Jesse Moon Abst 879 Pg 285,added from plat,Irving,,0.01,,"23 lots, no named neighborhood claimed them"
+corridor,Countryside Manor,added from plat,Irving,,0.01,,"23 lots, no named neighborhood claimed them"
+corridor,Rolling Ridge 2,added from plat,Irving,,0.01,,"23 lots, no named neighborhood claimed them"
+corridor,Texana,added from plat,Irving,,0.01,,"23 lots, no named neighborhood claimed them"
+dallas,Brook Hollow Industrial Dist 2,added from plat,Dallas,,0.03,,"23 lots, no named neighborhood claimed them"
+corridor,West Irving,added from plat,Irving,,0.02,,"23 lots, no named neighborhood claimed them"
+dallas,Vickery Place,added from plat,Dallas,,0.01,,"23 lots, no named neighborhood claimed them"
+rockwall,Riverset,added from plat,Garland,,0.02,,"23 lots, no named neighborhood claimed them"
+mckinney,Walden Park Estates Cal,added from plat,Allen,,0.01,,"23 lots, no named neighborhood claimed them"
+mckinney,Mallard Lakes At Mckinney,added from plat,McKinney,,0.02,,"23 lots, no named neighborhood claimed them"
+richplano,Spring Creek Parkway Estates West No 7 I-N Cpl,added from plat,Plano,,0.01,,"23 lots, no named neighborhood claimed them"
+richplano,Heritage Creekside Homes East Cpl,added from plat,Plano,,0.01,,"23 lots, no named neighborhood claimed them"
+westlake-colleyville,Villas At Oak Pointe The,added from plat,Colleyville,,0.02,,"23 lots, no named neighborhood claimed them"
+corridor,Heritage Cove,added from plat,Grapevine,,0.01,,"23 lots, no named neighborhood claimed them"
+corridor,Wood Creek Estates Addn,added from plat,Grapevine,,0.01,,"23 lots, no named neighborhood claimed them"
+corridor,Grapevine Mills Addn,added from plat,Grapevine,,0.26,,"23 lots, no named neighborhood claimed them"
+corridor,Tillery Commons,added from plat,Grapevine,,0.01,,"23 lots, no named neighborhood claimed them"
+rockwall,Marela Estates,added from plat,Fate,,0.04,,"23 lots, no named neighborhood claimed them"
+corridor,Riverside Village,added from plat,Irving,,0.02,,"22 lots, no named neighborhood claimed them"
+corridor,Anna Schulz Unrec,added from plat,Irving,,0.01,,"22 lots, no named neighborhood claimed them"
+corridor,Western Terrace,added from plat,Irving,,0.01,,"22 lots, no named neighborhood claimed them"
+corridor,Howard U Freeman 5,added from plat,Irving,,0.01,,"22 lots, no named neighborhood claimed them"
+corridor,Meyer,added from plat,Irving,,0.02,,"22 lots, no named neighborhood claimed them"
+corridor,Kensington Estates,added from plat,Irving,,0.01,,"22 lots, no named neighborhood claimed them"
+rockwall,Williams Estates 3 3Rd,added from plat,Garland,,0.01,,"22 lots, no named neighborhood claimed them"
+richplano,Heatherwood Addn,added from plat,Plano,,0.0,,"22 lots, no named neighborhood claimed them"
+rockwall,Abs A0267 E C Davidson Survey,added from plat,Wylie,,0.07,,"22 lots, no named neighborhood claimed them"
+richplano,Parker Road Ests West No 1-W Cpl,added from plat,Plano,,0.01,,"22 lots, no named neighborhood claimed them"
+rockwall,Retreat At Firewheel Cga,added from plat,Garland,,0.01,,"22 lots, no named neighborhood claimed them"
+rockwall,Oaks At Stoney Creek No 1 Cga,added from plat,Garland,,0.01,,"22 lots, no named neighborhood claimed them"
+mckinney,Fountain Park First,added from plat,Allen,,0.01,,"22 lots, no named neighborhood claimed them"
+richplano,Meadows Fourth,added from plat,Plano,,0.01,,"22 lots, no named neighborhood claimed them"
+mckinney,Wilmeth Ridge South Cmc,added from plat,McKinney,,0.01,,"22 lots, no named neighborhood claimed them"
+frisco,Starwood Village,added from plat,Frisco,,0.01,,"22 lots, no named neighborhood claimed them"
+frisco,Frisco Lakes By Del Webb Village 7,added from plat,Frisco,,0.01,,"22 lots, no named neighborhood claimed them"
+dallas,Mrs W S Chambers,added from plat,Dallas,,0.0,,"21 lots, no named neighborhood claimed them"
+dallas,Community Place,added from plat,Dallas,,0.01,,"21 lots, no named neighborhood claimed them"
+corridor,Country Club Estates 3,added from plat,Irving,,0.01,,"21 lots, no named neighborhood claimed them"
+dallas,Peaks Suburban,added from plat,Dallas,,0.01,,"21 lots, no named neighborhood claimed them"
+corridor,Sandalwood,added from plat,Irving,,0.01,,"21 lots, no named neighborhood claimed them"
+dallas,Victory Gardens No 2,added from plat,Dallas,,0.01,,"21 lots, no named neighborhood claimed them"
+rockwall,Aria,added from plat,Sachse,,0.01,,"21 lots, no named neighborhood claimed them"
+richplano,Prairie Creek Meadows Addition Crc,added from plat,Richardson,,0.01,,"21 lots, no named neighborhood claimed them"
+mckinney,Mckinney Ranch Townhomes Addition Cmc,added from plat,McKinney,,0.0,,"21 lots, no named neighborhood claimed them"
+mckinney,Steeplechase Addition Cal,added from plat,Allen,,0.01,,"21 lots, no named neighborhood claimed them"
+southlake,A0030A I G Belcher,added from plat,Southlake,,0.03,,"21 lots, no named neighborhood claimed them"
+corridor,Heritage Oaks Addition-Grpvn,added from plat,Grapevine,,0.01,,"21 lots, no named neighborhood claimed them"
+southlake,Childress John 254 Addn,added from plat,Southlake,,0.04,,"21 lots, no named neighborhood claimed them"
+corridor,Oak Hill,added from plat,Grapevine,,0.01,,"21 lots, no named neighborhood claimed them"
+rockwall,A0042 J R Briscoe,added from plat,Fate,,0.24,,"21 lots, no named neighborhood claimed them"
+dallas,West We Go,added from plat,Dallas,,0.0,,"20 lots, no named neighborhood claimed them"
+corridor,Plymouth Park North 1,added from plat,Irving,,0.01,,"20 lots, no named neighborhood claimed them"
+corridor,Sherwood Forest 2,added from plat,Irving,,0.01,,"20 lots, no named neighborhood claimed them"
+corridor,Mayflower 2,added from plat,Irving,,0.01,,"20 lots, no named neighborhood claimed them"
+dallas,Valley Park,added from plat,Dallas,,0.01,,"20 lots, no named neighborhood claimed them"
+richplano,Cypress Point Cpl,added from plat,Plano,,0.02,,"20 lots, no named neighborhood claimed them"
+frisco,A0793A J Morton,added from plat,Prosper,,0.37,,"20 lots, no named neighborhood claimed them"
+southlake,Indian Creek Estates,added from plat,Southlake,,0.04,,"20 lots, no named neighborhood claimed them"
+corridor,North Side Addition Gpv,added from plat,Grapevine,,0.01,,"20 lots, no named neighborhood claimed them"
+westlake-colleyville,Tanglewood Addition-Colleyvlle,added from plat,Colleyville,,0.04,,"20 lots, no named neighborhood claimed them"
+corridor,Bradford Wm Survey Abstract 131,added from plat,Grapevine,,0.46,,"20 lots, no named neighborhood claimed them"
+corridor,Crystal Butte Addn,added from plat,Grapevine,,0.02,,"20 lots, no named neighborhood claimed them"
+corridor,Lakeside Estates V Addn,added from plat,Grapevine,,0.01,,"20 lots, no named neighborhood claimed them"
+westlake-colleyville,Madison Place Addn,added from plat,Colleyville,,0.01,,"20 lots, no named neighborhood claimed them"
+corridor,Trailwood Mhp,added from plat,Grapevine,,0.08,,"20 lots, no named neighborhood claimed them"
+rockwall,Mallard Reserve,added from plat,Rowlett,,0.01,,"20 lots, no named neighborhood claimed them"
+richplano,Springpark North 6,added from plat,Richardson,,0.0,,"19 lots, no named neighborhood claimed them"
+rockwall,Hills At Firewheel 3,added from plat,Garland,,0.0,,"19 lots, no named neighborhood claimed them"
+rockwall,Oaks At Stoney Creek 1,added from plat,Garland,,0.0,,"19 lots, no named neighborhood claimed them"
+corridor,Northlake Woodlands East 10,added from plat,Coppell,,0.0,,"19 lots, no named neighborhood claimed them"
+corridor,Hills Of Valley Ranch,added from plat,Irving,,0.0,,"19 lots, no named neighborhood claimed them"
+dallas,Bretton Woods,added from plat,Dallas,,0.03,,"19 lots, no named neighborhood claimed them"
+corridor,La Villita,added from plat,Irving,,0.08,,"19 lots, no named neighborhood claimed them"
+corridor,Cottonwood Valley,added from plat,Irving,,0.06,,"19 lots, no named neighborhood claimed them"
+corridor,Ferguson & Porter,added from plat,Irving,,0.01,,"19 lots, no named neighborhood claimed them"
+richplano,Russell Creek,added from plat,Plano,,0.01,,"19 lots, no named neighborhood claimed them"
+richplano,Turnpike Commons Cpl,added from plat,Plano,,0.12,,"19 lots, no named neighborhood claimed them"
+mckinney,Lake Forest,added from plat,McKinney,,0.0,,"19 lots, no named neighborhood claimed them"
+richplano,Willow Bend North Cpl,added from plat,Plano,,0.01,,"19 lots, no named neighborhood claimed them"
+richplano,Ridgewood Second,added from plat,Plano,,0.01,,"19 lots, no named neighborhood claimed them"
+westlake-colleyville,Granada,added from plat,Westlake,,0.03,,"19 lots, no named neighborhood claimed them"
+corridor,Park Hill Ests Addn,added from plat,Grapevine,,0.01,,"19 lots, no named neighborhood claimed them"
+corridor,Pecan Gap,added from plat,Grapevine,,0.01,,"19 lots, no named neighborhood claimed them"
+corridor,Meritage Addn,added from plat,Grapevine,,0.01,,"19 lots, no named neighborhood claimed them"
+rockwall,Highland Meadows 2 Crw,added from plat,Rockwall,,0.01,,"19 lots, no named neighborhood claimed them"
+rockwall,Maytona Ranch Est,added from plat,Rockwall,,0.02,,"19 lots, no named neighborhood claimed them"
+dallas,Dewberrys,added from plat,Dallas,,0.0,,"18 lots, no named neighborhood claimed them"
+corridor,Jesse Moon Abst 879 Pg 290,added from plat,Irving,,0.01,,"18 lots, no named neighborhood claimed them"
+corridor,Highland Estates,added from plat,Irving,,0.01,,"18 lots, no named neighborhood claimed them"
+corridor,Pioneer Valley Estates,added from plat,Irving,,0.01,,"18 lots, no named neighborhood claimed them"
+dallas,Mercantile Ind Dist,added from plat,Dallas,,0.04,,"18 lots, no named neighborhood claimed them"
+corridor,South Meadows,added from plat,Irving,,0.01,,"18 lots, no named neighborhood claimed them"
+dallas,Cedar Crest Business Center,added from plat,Dallas,,0.01,,"18 lots, no named neighborhood claimed them"
+mckinney,Nature Place Addition Cmc,added from plat,McKinney,,0.01,,"18 lots, no named neighborhood claimed them"
+richplano,Springpark North No 6 Crc,added from plat,Richardson,,0.0,,"18 lots, no named neighborhood claimed them"
+rockwall,Woodbridge Crossing Addition Cwy,added from plat,Wylie,,0.1,,"18 lots, no named neighborhood claimed them"
+mckinney,Wynngate,added from plat,McKinney,,0.0,,"18 lots, no named neighborhood claimed them"
+richplano,Fountain Ridge,added from plat,Plano,,0.01,,"18 lots, no named neighborhood claimed them"
+mckinney,Abs A0541 J H Long Survey,added from plat,McKinney,,0.19,,"18 lots, no named neighborhood claimed them"
+richplano,Estates At Wooded Cove,added from plat,Plano,,0.01,,"18 lots, no named neighborhood claimed them"
+richplano,West Plano Estates,added from plat,Plano,,0.01,,"18 lots, no named neighborhood claimed them"
+frisco,Windrose At Phillips Creek Ranch,added from plat,Frisco,,0.01,,"18 lots, no named neighborhood claimed them"
+frisco,Frisco Crossing,added from plat,Frisco,,0.05,,"18 lots, no named neighborhood claimed them"
+corridor,Manor Oaks Addn,added from plat,Grapevine,,0.02,,"18 lots, no named neighborhood claimed them"
+corridor,Knight G B Survey Abstract 898,added from plat,Grapevine,,0.09,,"18 lots, no named neighborhood claimed them"
+corridor,Fay Jonathan B Survey Abstract 530,added from plat,Grapevine,,0.55,,"18 lots, no named neighborhood claimed them"
+corridor,Peach Street Addn,added from plat,Grapevine,,0.0,,"18 lots, no named neighborhood claimed them"
+westlake-colleyville,Clairemont Addn,added from plat,Colleyville,,0.02,,"18 lots, no named neighborhood claimed them"
+corridor,Grapevine Station,added from plat,Grapevine,,0.05,,"18 lots, no named neighborhood claimed them"
+rockwall,Skillman Forest Park 5,added from plat,Garland,,0.01,,"17 lots, no named neighborhood claimed them"
+corridor,Northgate,added from plat,Irving,,0.01,,"17 lots, no named neighborhood claimed them"
+corridor,Country Club Estates 4Th,added from plat,Irving,,0.01,,"17 lots, no named neighborhood claimed them"
+corridor,Plymouth Park North 4Th Incr,added from plat,Irving,,0.01,,"17 lots, no named neighborhood claimed them"
+corridor,Brownwood Park,added from plat,Irving,,0.01,,"17 lots, no named neighborhood claimed them"
+corridor,S P Montgomery Abst 889 Pg 470,added from plat,Irving,,0.02,,"17 lots, no named neighborhood claimed them"
+corridor,Sherwood Forest 3,added from plat,Irving,,0.01,,"17 lots, no named neighborhood claimed them"
+dallas,Christian Heights,added from plat,Dallas,,0.02,,"17 lots, no named neighborhood claimed them"
+rockwall,Woodbridge Centre,added from plat,Wylie,,0.05,,"17 lots, no named neighborhood claimed them"
+richplano,Abs A0332 M R Foster Survey,added from plat,Richardson,,0.31,,"17 lots, no named neighborhood claimed them"
+frisco,Twin Creeks Ranch,added from plat,Prosper,,0.03,,"17 lots, no named neighborhood claimed them"
+corridor,Johnson Meadow,added from plat,Grapevine,,0.01,,"17 lots, no named neighborhood claimed them"
+corridor,Crossroads Of Dfw Addition The,added from plat,Grapevine,,0.03,,"17 lots, no named neighborhood claimed them"
+corridor,Towne Center Addition 2,added from plat,Grapevine,,0.09,,"17 lots, no named neighborhood claimed them"
+corridor,Baylor Med Ctr-Grapevine Condo,added from plat,Grapevine,,0.04,,"17 lots, no named neighborhood claimed them"
+corridor,Mustang Court Office Condo,added from plat,Grapevine,,0.0,,"17 lots, no named neighborhood claimed them"
+rockwall,High Meadows,added from plat,Garland,,0.01,,"16 lots, no named neighborhood claimed them"
+corridor,Walnut Hill Bus Pk,added from plat,Irving,,0.1,,"16 lots, no named neighborhood claimed them"
+corridor,Ridgecrest 8,added from plat,Irving,,0.0,,"16 lots, no named neighborhood claimed them"
+corridor,Freeway Park West,added from plat,Irving,,0.01,,"16 lots, no named neighborhood claimed them"
+corridor,Oakwood,added from plat,Irving,,0.01,,"16 lots, no named neighborhood claimed them"
+corridor,Idus Ash 3,added from plat,Irving,,0.01,,"16 lots, no named neighborhood claimed them"
+dallas,Hollywood,added from plat,Dallas,,0.01,,"16 lots, no named neighborhood claimed them"
+corridor,Meadows 3 3Rd,added from plat,Irving,,0.01,,"16 lots, no named neighborhood claimed them"
+dallas,Homestead Gardens,added from plat,Dallas,,0.0,,"16 lots, no named neighborhood claimed them"
+dallas,Tipton Annex 2,added from plat,Dallas,,0.0,,"16 lots, no named neighborhood claimed them"
+dallas,El Hogar Mexicana,added from plat,Dallas,,0.0,,"16 lots, no named neighborhood claimed them"
+dallas,West Ridge Park,added from plat,Dallas,,0.01,,"16 lots, no named neighborhood claimed them"
+dallas,Buckner Park,added from plat,Dallas,,0.01,,"16 lots, no named neighborhood claimed them"
+corridor,North Hills Estates,added from plat,Irving,,0.03,,"16 lots, no named neighborhood claimed them"
+richplano,Glenhollow Estates Cpl,added from plat,Plano,,0.01,,"16 lots, no named neighborhood claimed them"
+rockwall,Hooper Business Park Cwy,added from plat,Wylie,,0.03,,"16 lots, no named neighborhood claimed them"
+rockwall,Abs A0660 R D Newman Survey,added from plat,Sachse,,0.13,,"16 lots, no named neighborhood claimed them"
+frisco,Legacy Gardens,added from plat,Prosper,,0.01,,"16 lots, no named neighborhood claimed them"
+richplano,Avignon Windhaven,added from plat,Plano,,0.01,,"16 lots, no named neighborhood claimed them"
+richplano,Dallas North Estates 10Th Installment Cpl,added from plat,Plano,,0.01,,"16 lots, no named neighborhood claimed them"
+corridor,Wildwood Park Addn,added from plat,Grapevine,,0.01,,"16 lots, no named neighborhood claimed them"
+corridor,Bbb & C Ry Survey Abstract 205,added from plat,Grapevine,,0.12,,"16 lots, no named neighborhood claimed them"
+corridor,Glade Tree Estates,added from plat,Grapevine,,0.01,,"16 lots, no named neighborhood claimed them"
+corridor,Steiger Estate Addition The,added from plat,Grapevine,,0.01,,"16 lots, no named neighborhood claimed them"
+corridor,Tanglewood Estates Addn-Grpvne,added from plat,Grapevine,,0.01,,"16 lots, no named neighborhood claimed them"
+rockwall,Springpark Central 1,added from plat,Garland,,0.02,,"15 lots, no named neighborhood claimed them"
+corridor,William M Moon Abst 878 Pg 270,added from plat,Irving,,0.01,,"15 lots, no named neighborhood claimed them"
+dallas,Brook Hollow,added from plat,Dallas,,0.04,,"15 lots, no named neighborhood claimed them"
+corridor,Carpenter Road Estates,added from plat,Irving,,0.01,,"15 lots, no named neighborhood claimed them"
+corridor,Starlite No 11 2Nd,added from plat,Irving,,0.0,,"15 lots, no named neighborhood claimed them"
+corridor,Fairlane Park,added from plat,Irving,,0.01,,"15 lots, no named neighborhood claimed them"
+corridor,Meadowbrook Estates 2,added from plat,Irving,,0.01,,"15 lots, no named neighborhood claimed them"
+corridor,Pilgrim Park,added from plat,Irving,,0.01,,"15 lots, no named neighborhood claimed them"
+corridor,Irving Heights,added from plat,Irving,,0.01,,"15 lots, no named neighborhood claimed them"
+corridor,Lone Star Heights,added from plat,Irving,,0.01,,"15 lots, no named neighborhood claimed them"
+corridor,Hawkins,added from plat,Irving,,0.01,,"15 lots, no named neighborhood claimed them"
+corridor,Meadows 3 1St,added from plat,Irving,,0.01,,"15 lots, no named neighborhood claimed them"
+corridor,Caster Estates 2,added from plat,Irving,,0.01,,"15 lots, no named neighborhood claimed them"
+dallas,Roosevelt Manor 2Nd,added from plat,Dallas,,0.0,,"15 lots, no named neighborhood claimed them"
+dallas,Pleasant View,added from plat,Dallas,,0.0,,"15 lots, no named neighborhood claimed them"
+dallas,Cadillac Place,added from plat,Dallas,,0.01,,"15 lots, no named neighborhood claimed them"
+dallas,Meadow Gardens,added from plat,Dallas,,0.0,,"15 lots, no named neighborhood claimed them"
+dallas,Belmont Suburban,added from plat,Dallas,,0.01,,"15 lots, no named neighborhood claimed them"
+richplano,Enclave At Willow Bend,added from plat,Plano,,0.02,,"15 lots, no named neighborhood claimed them"
+richplano,Parker Road Estates West No 2W Second,added from plat,Plano,,0.0,,"15 lots, no named neighborhood claimed them"
+richplano,Hunters Glen North Cpl,added from plat,Plano,,0.0,,"15 lots, no named neighborhood claimed them"
+richplano,Plano Gateway Office Park Condominiums Cpl,added from plat,Plano,,0.0,,"15 lots, no named neighborhood claimed them"
+frisco,Phillips Creek Ranch,added from plat,Frisco,,0.01,,"15 lots, no named neighborhood claimed them"
+corridor,Byrd Isian Survey Abstract 120,added from plat,Grapevine,,0.4,,"15 lots, no named neighborhood claimed them"
+corridor,Windsor Forest East,added from plat,Grapevine,,0.01,,"15 lots, no named neighborhood claimed them"
+corridor,High Oaks Estates Addn-Grpvine,added from plat,Grapevine,,0.01,,"15 lots, no named neighborhood claimed them"
+rockwall,Lake Side Estates,added from plat,Rowlett,,0.01,,"15 lots, no named neighborhood claimed them"
+rockwall,Abs A0179 J S Price,added from plat,Fate,,0.19,,"15 lots, no named neighborhood claimed them"
+rockwall,Alliance Addn,added from plat,Rockwall,,0.03,,"15 lots, no named neighborhood claimed them"
+rockwall,Homestead,added from plat,Rockwall,,0.08,,"15 lots, no named neighborhood claimed them"
+rockwall,Somerset Park,added from plat,Rockwall,,0.01,,"15 lots, no named neighborhood claimed them"
+rockwall,A0159 J B Merchant,added from plat,Fate,,0.13,,"15 lots, no named neighborhood claimed them"
+rockwall,Reason Crist Abst 225 Pg 585,added from plat,Rowlett,,0.35,,"14 lots, no named neighborhood claimed them"
+dallas,Winnetka Heights,added from plat,Dallas,,0.01,,"14 lots, no named neighborhood claimed them"
+corridor,Irving City-Main Branch 7 5018 Mi Of Corridor,added from plat,Irving,,0.14,,"14 lots, no named neighborhood claimed them"
+corridor,University Hills 4Th,added from plat,Irving,,0.02,,"14 lots, no named neighborhood claimed them"
+corridor,Greenview Hills,added from plat,Irving,,0.01,,"14 lots, no named neighborhood claimed them"
+corridor,Westwood Park 3,added from plat,Irving,,0.01,,"14 lots, no named neighborhood claimed them"
+corridor,Daywood East,added from plat,Irving,,0.01,,"14 lots, no named neighborhood claimed them"
+dallas,Josephine Court Phases 1 & 2,added from plat,Dallas,,0.0,,"14 lots, no named neighborhood claimed them"
+corridor,Mayflower 3,added from plat,Irving,,0.01,,"14 lots, no named neighborhood claimed them"
+corridor,Lone Star Heights Annex,added from plat,Irving,,0.01,,"14 lots, no named neighborhood claimed them"
+corridor,Green Meadows,added from plat,Irving,,0.01,,"14 lots, no named neighborhood claimed them"
+corridor,Freeman Samuel Survey Abstract 526,added from plat,Grapevine,,0.4,,"14 lots, no named neighborhood claimed them"
+corridor,Labrador Bay Est,added from plat,Grapevine,,0.02,,"14 lots, no named neighborhood claimed them"
+rockwall,A0129 Johnson,added from plat,Fate,,0.07,,"14 lots, no named neighborhood claimed them"
+rockwall,A0022 J H Bailey,added from plat,Rockwall,,0.47,,"14 lots, no named neighborhood claimed them"
+rockwall,Williams Estates,added from plat,Rowlett,,0.01,,"14 lots, no named neighborhood claimed them"
+rockwall,Fate Village,added from plat,Fate,,0.07,,"14 lots, no named neighborhood claimed them"
+rockwall,Springpark Central 2,added from plat,Garland,,0.01,,"13 lots, no named neighborhood claimed them"
+rockwall,Two Worlds Apollo 1,added from plat,Garland,,0.01,,"13 lots, no named neighborhood claimed them"
+corridor,Townhouses Of Coppell,added from plat,Coppell,,0.01,,"13 lots, no named neighborhood claimed them"
+corridor,Emerald Valley,added from plat,Irving,,0.0,,"13 lots, no named neighborhood claimed them"
+rockwall,Skillman Forest Park 3,added from plat,Garland,,0.01,,"13 lots, no named neighborhood claimed them"
+corridor,Las Colinas,added from plat,Irving,,0.05,,"13 lots, no named neighborhood claimed them"
+dallas,High Meadows,added from plat,Dallas,,0.01,,"13 lots, no named neighborhood claimed them"
+corridor,Kings Country 1St,added from plat,Irving,,0.01,,"13 lots, no named neighborhood claimed them"
+dallas,Caruth Hills 1,added from plat,Dallas,,0.01,,"13 lots, no named neighborhood claimed them"
+corridor,Blaylock 3,added from plat,Irving,,0.01,,"13 lots, no named neighborhood claimed them"
+corridor,Country Club Estates 2,added from plat,Irving,,0.0,,"13 lots, no named neighborhood claimed them"
+corridor,Ridgecrest Park 2,added from plat,Irving,,0.01,,"13 lots, no named neighborhood claimed them"
+dallas,Mount Vernon Heights 2,added from plat,Dallas,,0.0,,"13 lots, no named neighborhood claimed them"
+corridor,Jackson Terrace 3,added from plat,Irving,,0.0,,"13 lots, no named neighborhood claimed them"
+corridor,Jackson Terrace 5,added from plat,Irving,,0.01,,"13 lots, no named neighborhood claimed them"
+corridor,Western Hills 3,added from plat,Irving,,0.0,,"13 lots, no named neighborhood claimed them"
+dallas,Trinity Valley,added from plat,Dallas,,0.01,,"13 lots, no named neighborhood claimed them"
+corridor,Retreat,added from plat,Irving,,0.01,,"13 lots, no named neighborhood claimed them"
+dallas,Homestead Manor Annex,added from plat,Dallas,,0.0,,"13 lots, no named neighborhood claimed them"
+dallas,Beverly Hill Annex,added from plat,Dallas,,0.01,,"13 lots, no named neighborhood claimed them"
+frisco,Villages Of Hillcrest Cfr,added from plat,Frisco,,0.0,,"13 lots, no named neighborhood claimed them"
+richplano,Cimarron,added from plat,Plano,,0.0,,"13 lots, no named neighborhood claimed them"
+frisco,Heritage Business Park Condominiums Cfr,added from plat,Frisco,,0.0,,"13 lots, no named neighborhood claimed them"
+corridor,Chancellor G B Survey Abstract 390,added from plat,Grapevine,,0.2,,"13 lots, no named neighborhood claimed them"
+corridor,Whitman John L Survey Abstract 1593,added from plat,Grapevine,,0.33,,"13 lots, no named neighborhood claimed them"
+corridor,Grapevine Industrial Park,added from plat,Grapevine,,0.04,,"13 lots, no named neighborhood claimed them"
+westlake-colleyville,Kingston Addn,added from plat,Colleyville,,0.01,,"13 lots, no named neighborhood claimed them"
+corridor,Lakeside Estates Addn-Grapevne,added from plat,Grapevine,,0.01,,"13 lots, no named neighborhood claimed them"
+corridor,Shoreview Estates Addn,added from plat,Grapevine,,0.01,,"13 lots, no named neighborhood claimed them"
+corridor,Wildwood Crossing Addn,added from plat,Grapevine,,0.01,,"13 lots, no named neighborhood claimed them"
+rockwall,A0184 G W Redlin,added from plat,Fate,,0.1,,"13 lots, no named neighborhood claimed them"
+rockwall,James M Hamilton Abst 544 Pg 560,added from plat,Rowlett,,0.34,,"12 lots, no named neighborhood claimed them"
+rockwall,Springpark Central 8,added from plat,Garland,,0.01,,"12 lots, no named neighborhood claimed them"
+corridor,William M Moon Abst 878 Pg 275,added from plat,Irving,,0.01,,"12 lots, no named neighborhood claimed them"
+corridor,University Hills 2,added from plat,Irving,,0.04,,"12 lots, no named neighborhood claimed them"
+corridor,Owen 2,added from plat,Irving,,0.01,,"12 lots, no named neighborhood claimed them"
+corridor,Browns 1St,added from plat,Irving,,0.01,,"12 lots, no named neighborhood claimed them"
+dallas,Weisenberger Lucky Seven,added from plat,Dallas,,0.0,,"12 lots, no named neighborhood claimed them"
+dallas,Haynes & Thompson,added from plat,Dallas,,0.0,,"12 lots, no named neighborhood claimed them"
+dallas,Prospect Hill,added from plat,Dallas,,0.0,,"12 lots, no named neighborhood claimed them"
+dallas,Annie Diceman,added from plat,Dallas,,0.01,,"12 lots, no named neighborhood claimed them"
+rockwall,William Crabtree Abst 347 Pg 360,added from plat,Rowlett,,0.01,,"12 lots, no named neighborhood claimed them"
+corridor,Blackberry Farm,added from plat,Coppell,,0.05,,"12 lots, no named neighborhood claimed them"
+frisco,Preston Hickory Office Park Cfr,added from plat,Frisco,,0.0,,"12 lots, no named neighborhood claimed them"
+corridor,Los Robles Estates Addn,added from plat,Grapevine,,0.02,,"12 lots, no named neighborhood claimed them"
+corridor,Lincoln Leonard Survey Abstract 981,added from plat,Grapevine,,0.08,,"12 lots, no named neighborhood claimed them"
+corridor,Mahan Thomas Survey Abstract 1050,added from plat,Grapevine,,0.04,,"12 lots, no named neighborhood claimed them"
+corridor,Dove Pointe,added from plat,Grapevine,,0.01,,"12 lots, no named neighborhood claimed them"
+corridor,Savannah Courts,added from plat,Grapevine,,0.0,,"12 lots, no named neighborhood claimed them"
+rockwall,Luby,added from plat,Fate,,0.05,,"12 lots, no named neighborhood claimed them"
+rockwall,Richlands Plaza,added from plat,Fate,,0.0,,"12 lots, no named neighborhood claimed them"
+rockwall,Springpark Central 5,added from plat,Garland,,0.01,,"11 lots, no named neighborhood claimed them"
+corridor,Commerce Park At Dfw Freeport,added from plat,Irving,,0.0,,"11 lots, no named neighborhood claimed them"
+rockwall,Skillman Forest Park 4,added from plat,Garland,,0.0,,"11 lots, no named neighborhood claimed them"
+dallas,White Rock North,added from plat,Dallas,,0.0,,"11 lots, no named neighborhood claimed them"
+corridor,Green Hills North 2,added from plat,Irving,,0.01,,"11 lots, no named neighborhood claimed them"
+corridor,Jesse Moon Abst 879 Pg 295,added from plat,Irving,,0.02,,"11 lots, no named neighborhood claimed them"
+corridor,Watkins,added from plat,Irving,,0.01,,"11 lots, no named neighborhood claimed them"
+corridor,Sleepy Hollow 2,added from plat,Irving,,0.01,,"11 lots, no named neighborhood claimed them"
+corridor,C E Mclemores 2,added from plat,Irving,,0.01,,"11 lots, no named neighborhood claimed them"
+corridor,Irving Park,added from plat,Irving,,0.01,,"11 lots, no named neighborhood claimed them"
+corridor,Henry Gough Abst 494 Pg 045,added from plat,Irving,,0.01,,"11 lots, no named neighborhood claimed them"
+corridor,Nova,added from plat,Irving,,0.0,,"11 lots, no named neighborhood claimed them"
+dallas,Tipton,added from plat,Dallas,,0.0,,"11 lots, no named neighborhood claimed them"
+dallas,Mac Arthur Heights,added from plat,Dallas,,0.0,,"11 lots, no named neighborhood claimed them"
+rockwall,College Park 2,added from plat,Rowlett,,0.0,,"11 lots, no named neighborhood claimed them"
+rockwall,College Manors,added from plat,Garland,,0.01,,"11 lots, no named neighborhood claimed them"
+rockwall,Garvon Forest Industrial,added from plat,Garland,,0.01,,"11 lots, no named neighborhood claimed them"
+corridor,Heritage Crossing,added from plat,Irving,,0.01,,"11 lots, no named neighborhood claimed them"
+corridor,Delaware Crk Heritage Crossing 2,added from plat,Irving,,0.01,,"11 lots, no named neighborhood claimed them"
+richplano,Kemper Estates Cpl,added from plat,Plano,,0.0,,"11 lots, no named neighborhood claimed them"
+mckinney,Fountain Park Second,added from plat,Allen,,0.0,,"11 lots, no named neighborhood claimed them"
+frisco,Dollar Flowers Addition Cfr,added from plat,Frisco,,0.02,,"11 lots, no named neighborhood claimed them"
+mckinney,Tcc Custer Addition Cal,added from plat,Allen,,0.09,,"11 lots, no named neighborhood claimed them"
+westlake-colleyville,A0393A R Eads,added from plat,Westlake,,0.19,,"11 lots, no named neighborhood claimed them"
+southlake,A1273A H O Throop,added from plat,Southlake,,0.05,,"11 lots, no named neighborhood claimed them"
+corridor,Woodridge,added from plat,Flower Mound,,0.03,,"11 lots, no named neighborhood claimed them"
+corridor,Martin George F Survey Abstract 1003,added from plat,Grapevine,,0.32,,"11 lots, no named neighborhood claimed them"
+corridor,Anderson Andrew W Survey Abstract 26,added from plat,Grapevine,,0.76,,"11 lots, no named neighborhood claimed them"
+corridor,Madison The,added from plat,Grapevine,,0.0,,"11 lots, no named neighborhood claimed them"
+corridor,Baker James M Survey Abstract 167,added from plat,Grapevine,,0.21,,"11 lots, no named neighborhood claimed them"
+corridor,Hayley Addn,added from plat,Grapevine,,0.03,,"11 lots, no named neighborhood claimed them"
+westlake-colleyville,Lakewood Estates,added from plat,Colleyville,,0.0,,"11 lots, no named neighborhood claimed them"
+corridor,Southwest Grapevine Comm Pk Ad,added from plat,Grapevine,,0.09,,"11 lots, no named neighborhood claimed them"
+corridor,Roberts Road Estates,added from plat,Grapevine,,0.01,,"11 lots, no named neighborhood claimed them"
+westlake-colleyville,Personal Property Tangible Commercial,added from plat,Colleyville,,0.01,,"11 lots, no named neighborhood claimed them"
+corridor,Oak Park Villas Condominium,added from plat,Grapevine,,0.0,,"11 lots, no named neighborhood claimed them"
+rockwall,The Meadows,added from plat,Rockwall,,0.0,,"11 lots, no named neighborhood claimed them"
+rockwall,Brown Industrial Park,added from plat,Fate,,0.06,,"11 lots, no named neighborhood claimed them"
+rockwall,Windy Hill Estates,added from plat,Fate,,0.08,,"11 lots, no named neighborhood claimed them"
+corridor,J W Anderson Abst 18 Pg 460,added from plat,Coppell,,0.0,,"10 lots, no named neighborhood claimed them"
+rockwall,Retreat At Firewheel,added from plat,Garland,,0.01,,"10 lots, no named neighborhood claimed them"
+dallas,Marshall Terrace,added from plat,Dallas,,0.03,,"10 lots, no named neighborhood claimed them"
+corridor,Kings Country 2Nd,added from plat,Irving,,0.01,,"10 lots, no named neighborhood claimed them"
+corridor,Village At Macarthur Commons Rep,added from plat,Irving,,0.0,,"10 lots, no named neighborhood claimed them"
+corridor,Ridgecrest 9,added from plat,Irving,,0.0,,"10 lots, no named neighborhood claimed them"
+corridor,Lone Oak Gardens,added from plat,Irving,,0.01,,"10 lots, no named neighborhood claimed them"
+corridor,Sleepy Hollow 1,added from plat,Irving,,0.01,,"10 lots, no named neighborhood claimed them"
+corridor,Marie Romeraux Abst 1231 Pg 365,added from plat,Irving,,0.01,,"10 lots, no named neighborhood claimed them"
+corridor,Herring Brothers 1,added from plat,Irving,,0.01,,"10 lots, no named neighborhood claimed them"
+corridor,T F S Pearson Abst 1134 Pg 430,added from plat,Irving,,0.01,,"10 lots, no named neighborhood claimed them"
+corridor,Oak Park 2,added from plat,Irving,,0.01,,"10 lots, no named neighborhood claimed them"
+corridor,Pioneer Valley Estates 3,added from plat,Irving,,0.0,,"10 lots, no named neighborhood claimed them"
+corridor,Garden Oaks 4,added from plat,Irving,,0.0,,"10 lots, no named neighborhood claimed them"
+corridor,Fairhaven,added from plat,Irving,,0.0,,"10 lots, no named neighborhood claimed them"
+corridor,Mayflower 1,added from plat,Irving,,0.0,,"10 lots, no named neighborhood claimed them"
+corridor,Irving Oaks,added from plat,Irving,,0.0,,"10 lots, no named neighborhood claimed them"
+corridor,Sandy Oaks,added from plat,Irving,,0.0,,"10 lots, no named neighborhood claimed them"
+corridor,Southwest Park Estates,added from plat,Irving,,0.0,,"10 lots, no named neighborhood claimed them"
+dallas,W J Storms,added from plat,Dallas,,0.0,,"10 lots, no named neighborhood claimed them"
+dallas,Bellevue,added from plat,Dallas,,0.0,,"10 lots, no named neighborhood claimed them"
+richplano,Crystal Creek,added from plat,Richardson,,0.0,,"10 lots, no named neighborhood claimed them"
+corridor,Parkside West,added from plat,Irving,,0.02,,"10 lots, no named neighborhood claimed them"
+rockwall,Gramercy Park,added from plat,Garland,,0.01,,"10 lots, no named neighborhood claimed them"
+rockwall,Magnolia Landing,added from plat,Rowlett,,0.01,,"10 lots, no named neighborhood claimed them"
+corridor,Avadene Single Family,added from plat,Irving,,0.01,,"10 lots, no named neighborhood claimed them"
+richplano,Chapel Hill Center A Condominium Community Cpl,added from plat,Plano,,0.0,,"10 lots, no named neighborhood claimed them"
+richplano,Abs A0332 M R Foster Survey,added from plat,Plano,,0.15,,"10 lots, no named neighborhood claimed them"
+mckinney,Abs A0747 W S Richardson Survey,added from plat,McKinney,,0.13,,"10 lots, no named neighborhood claimed them"
+rockwall,Regency Business Park Addn,added from plat,Wylie,,0.02,,"10 lots, no named neighborhood claimed them"
+richplano,Abs A0216 Samuel Klepper Survey,added from plat,Plano,,0.07,,"10 lots, no named neighborhood claimed them"
+rockwall,Abs A0193 Clifton I Survey,added from plat,Wylie,,0.06,,"10 lots, no named neighborhood claimed them"
+frisco,Frisco Crossing Iii,added from plat,Frisco,,0.03,,"10 lots, no named neighborhood claimed them"
+corridor,Dwight J J Survey Abstract 455,added from plat,Grapevine,,0.22,,"10 lots, no named neighborhood claimed them"
+corridor,Heritage Business Park Addn-Gv,added from plat,Grapevine,,0.11,,"10 lots, no named neighborhood claimed them"
+corridor,Oaks Of Lonesome Dove Revised The,added from plat,Grapevine,,0.01,,"10 lots, no named neighborhood claimed them"
+corridor,Marina Del Rey Addn,added from plat,Grapevine,,0.0,,"10 lots, no named neighborhood claimed them"
+westlake-colleyville,Pleasant Oaks Estates Addn,added from plat,Colleyville,,0.03,,"10 lots, no named neighborhood claimed them"
+corridor,Skyline Oaks,added from plat,Grapevine,,0.03,,"10 lots, no named neighborhood claimed them"
+corridor,D F W Ind Park,added from plat,Grapevine,,0.07,,"10 lots, no named neighborhood claimed them"
+southlake,Dominion The-Southlake,added from plat,Southlake,,0.01,,"10 lots, no named neighborhood claimed them"
+corridor,Mulberry Square Addn,added from plat,Grapevine,,0.03,,"10 lots, no named neighborhood claimed them"
+corridor,Birdsong Addn,added from plat,Grapevine,,0.01,,"10 lots, no named neighborhood claimed them"
+corridor,Kimball Hill Addn,added from plat,Grapevine,,0.0,,"10 lots, no named neighborhood claimed them"
+corridor,Dove Park Estates,added from plat,Grapevine,,0.01,,"10 lots, no named neighborhood claimed them"
+rockwall,A0231 A Rodriquez,added from plat,McLendon-Chisholm,,0.62,,"10 lots, no named neighborhood claimed them"
+rockwall,Lake Ray Hubbard Est,added from plat,Rockwall,,0.01,,"10 lots, no named neighborhood claimed them"
+rockwall,A0057 S B Crabtree,added from plat,Fate,,0.1,,"10 lots, no named neighborhood claimed them"
+rockwall,A0178 J Parker,added from plat,Fate,,0.09,,"10 lots, no named neighborhood claimed them"
+rockwall,Springpark Central 4,added from plat,Garland,,0.01,,"9 lots, no named neighborhood claimed them"
+rockwall,Irongate At Firewheel,added from plat,Garland,,0.01,,"9 lots, no named neighborhood claimed them"
+rockwall,North Star West Estates 7Th,added from plat,Garland,,0.0,,"9 lots, no named neighborhood claimed them"
+rockwall,John M Thomas Abst 1478 Pg 460,added from plat,Rowlett,,0.03,,"9 lots, no named neighborhood claimed them"
+corridor,Emerald Valley 1,added from plat,Irving,,0.0,,"9 lots, no named neighborhood claimed them"
+dallas,Graves Heights,added from plat,Dallas,,0.01,,"9 lots, no named neighborhood claimed them"
+dallas,Flanders Heights,added from plat,Dallas,,0.0,,"9 lots, no named neighborhood claimed them"
+rockwall,English Estates,added from plat,Garland,,0.01,,"9 lots, no named neighborhood claimed them"
+rockwall,Claremont Place,added from plat,Garland,,0.0,,"9 lots, no named neighborhood claimed them"
+rockwall,Center Creek Plaza Rep,added from plat,Garland,,0.01,,"9 lots, no named neighborhood claimed them"
+dallas,Cloisters Estates,added from plat,Dallas,,0.02,,"9 lots, no named neighborhood claimed them"
+rockwall,Mckinney & Wms Abst 1036 Pg 580,added from plat,Garland,,0.08,,"9 lots, no named neighborhood claimed them"
+rockwall,Brook 2,added from plat,Garland,,0.02,,"9 lots, no named neighborhood claimed them"
+corridor,Northgate Extension 2,added from plat,Irving,,0.0,,"9 lots, no named neighborhood claimed them"
+corridor,Northgate West 4,added from plat,Irving,,0.02,,"9 lots, no named neighborhood claimed them"
+corridor,Northgate West,added from plat,Irving,,0.0,,"9 lots, no named neighborhood claimed them"
+corridor,Northgate West 3,added from plat,Irving,,0.0,,"9 lots, no named neighborhood claimed them"
+corridor,Rolling Ridge 1,added from plat,Irving,,0.01,,"9 lots, no named neighborhood claimed them"
+corridor,Smith Estates,added from plat,Irving,,0.01,,"9 lots, no named neighborhood claimed them"
+corridor,Spann,added from plat,Irving,,0.01,,"9 lots, no named neighborhood claimed them"
+corridor,Highsaw Place,added from plat,Irving,,0.01,,"9 lots, no named neighborhood claimed them"
+corridor,Newton Martin Abst 900 Pg 580,added from plat,Irving,,0.01,,"9 lots, no named neighborhood claimed them"
+corridor,Mockingbird Hill,added from plat,Irving,,0.01,,"9 lots, no named neighborhood claimed them"
+corridor,Britain Road Estates,added from plat,Irving,,0.0,,"9 lots, no named neighborhood claimed them"
+corridor,Jackson Terrace 2,added from plat,Irving,,0.0,,"9 lots, no named neighborhood claimed them"
+dallas,Munger Place,added from plat,Dallas,,0.01,,"9 lots, no named neighborhood claimed them"
+corridor,Forest Park Estates 3,added from plat,Irving,,0.0,,"9 lots, no named neighborhood claimed them"
+corridor,Highland West Irving,added from plat,Irving,,0.01,,"9 lots, no named neighborhood claimed them"
+corridor,Western Hills 1,added from plat,Irving,,0.0,,"9 lots, no named neighborhood claimed them"
+corridor,Willow Wood South,added from plat,Irving,,0.0,,"9 lots, no named neighborhood claimed them"
+corridor,Hiram Bennett Abst 122 Pg 420,added from plat,Irving,,0.01,,"9 lots, no named neighborhood claimed them"
+corridor,Trinity View Summit,added from plat,Irving,,0.01,,"9 lots, no named neighborhood claimed them"
+corridor,James Mclaughlin Abst 848 Pg 045,added from plat,Irving,,0.02,,"9 lots, no named neighborhood claimed them"
+corridor,Trinity View,added from plat,Irving,,0.01,,"9 lots, no named neighborhood claimed them"
+dallas,Wheeler & Reuss Eagle Ford,added from plat,Dallas,,0.0,,"9 lots, no named neighborhood claimed them"
+dallas,Gray,added from plat,Dallas,,0.01,,"9 lots, no named neighborhood claimed them"
+dallas,Semos,added from plat,Dallas,,0.0,,"9 lots, no named neighborhood claimed them"
+dallas,Bonnie View Gardens 2Nd,added from plat,Dallas,,0.0,,"9 lots, no named neighborhood claimed them"
+dallas,Sunset Hill,added from plat,Dallas,,0.0,,"9 lots, no named neighborhood claimed them"
+rockwall,William Crabtree Abst 347 Pg 605,added from plat,Rowlett,,0.05,,"9 lots, no named neighborhood claimed them"
+rockwall,Bayside West,added from plat,Rowlett,,0.02,,"9 lots, no named neighborhood claimed them"
+rockwall,Merritt Villas,added from plat,Rowlett,,0.0,,"9 lots, no named neighborhood claimed them"
+rockwall,Creek Bend Industrial Park Cwy,added from plat,Wylie,,0.02,,"9 lots, no named neighborhood claimed them"
+rockwall,Abs A0736 Alex Russell Survey Sheet 2,added from plat,Wylie,,0.38,,"9 lots, no named neighborhood claimed them"
+mckinney,Twin Mills Cal,added from plat,Allen,,0.01,,"9 lots, no named neighborhood claimed them"
+rockwall,Abs A0594 L M Marshall Survey,added from plat,Wylie,,0.04,,"9 lots, no named neighborhood claimed them"
+richplano,Abs A0271 Hez Douglas Survey,added from plat,Richardson,,0.06,,"9 lots, no named neighborhood claimed them"
+rockwall,Abs A0849 Moses Sparks Survey,added from plat,Wylie,,0.07,,"9 lots, no named neighborhood claimed them"
+rockwall,Hills Of Breckinridge Crc,added from plat,Garland,,0.0,,"9 lots, no named neighborhood claimed them"
+mckinney,Abs A0068 Joab Butler Survey,added from plat,McKinney,,0.15,,"9 lots, no named neighborhood claimed them"
+richplano,Sabine Park Estates Cpl,added from plat,Plano,,0.0,,"9 lots, no named neighborhood claimed them"
+rockwall,Abs A0438 H J Hardin Survey,added from plat,Wylie,,0.06,,"9 lots, no named neighborhood claimed them"
+rockwall,Century Business Park Cwy,added from plat,Wylie,,0.04,,"9 lots, no named neighborhood claimed them"
+frisco,The Link,added from plat,Frisco,,0.22,,"9 lots, no named neighborhood claimed them"
+frisco,Hollyhock Commerical Addn,added from plat,Frisco,,0.03,,"9 lots, no named neighborhood claimed them"
+corridor,Cate Solomon Survey Abstract 2002,added from plat,Grapevine,,0.02,,"9 lots, no named neighborhood claimed them"
+corridor,Thatcher Woods Addn,added from plat,Grapevine,,0.01,,"9 lots, no named neighborhood claimed them"
+corridor,Stone Industrial Park Addn,added from plat,Grapevine,,0.13,,"9 lots, no named neighborhood claimed them"
+southlake,Brumlow Industrial District,added from plat,Southlake,,0.12,,"9 lots, no named neighborhood claimed them"
+southlake,Woodland Heights Addn,added from plat,Southlake,,0.02,,"9 lots, no named neighborhood claimed them"
+southlake,Carmel Bay,added from plat,Southlake,,0.02,,"9 lots, no named neighborhood claimed them"
+corridor,D F W Business Park Addn,added from plat,Grapevine,,0.02,,"9 lots, no named neighborhood claimed them"
+westlake-colleyville,Monterra Addn,added from plat,Colleyville,,0.01,,"9 lots, no named neighborhood claimed them"
+westlake-colleyville,Carlyle Court Addn,added from plat,Westlake,,0.02,,"9 lots, no named neighborhood claimed them"
+southlake,Conservation The,added from plat,Southlake,,0.02,,"9 lots, no named neighborhood claimed them"
+rockwall,A0208 D Thedford,added from plat,Fate,,0.15,,"9 lots, no named neighborhood claimed them"
+rockwall,Henry H Hall Abst 633 Pg 362,added from plat,Rowlett,,0.01,,"8 lots, no named neighborhood claimed them"
+dallas,Trinity Oaks,added from plat,Dallas,,0.01,,"8 lots, no named neighborhood claimed them"
+rockwall,Hills Of Breckinridge,added from plat,Garland,,0.02,,"8 lots, no named neighborhood claimed them"
+rockwall,James Howard Abst 542 Pg 545,added from plat,Garland,,0.03,,"8 lots, no named neighborhood claimed them"
+rockwall,North Star West Estates 6Th,added from plat,Garland,,0.0,,"8 lots, no named neighborhood claimed them"
+corridor,Northlake Woodlands East,added from plat,Coppell,,0.0,,"8 lots, no named neighborhood claimed them"
+dallas,Prestonwood,added from plat,Dallas,,0.0,,"8 lots, no named neighborhood claimed them"
+corridor,Hemingway Court 1St Amend,added from plat,Irving,,0.0,,"8 lots, no named neighborhood claimed them"
+rockwall,Town North Village,added from plat,Garland,,0.02,,"8 lots, no named neighborhood claimed them"
+rockwall,Skillman Forest Park 6,added from plat,Garland,,0.0,,"8 lots, no named neighborhood claimed them"
+dallas,Miller & Stemmons,added from plat,Dallas,,0.0,,"8 lots, no named neighborhood claimed them"
+dallas,Meadowmere,added from plat,Dallas,,0.0,,"8 lots, no named neighborhood claimed them"
+dallas,Joseph P Lynch,added from plat,Dallas,,0.0,,"8 lots, no named neighborhood claimed them"
+corridor,Harvey H Newton Abst 1075 Pg 835,added from plat,Irving,,0.03,,"8 lots, no named neighborhood claimed them"
+corridor,Hezekiah Lucas Abst 782 Pg 520,added from plat,Irving,,0.04,,"8 lots, no named neighborhood claimed them"
+dallas,Glad,added from plat,Dallas,,0.0,,"8 lots, no named neighborhood claimed them"
+rockwall,Garland West Industrial Park,added from plat,Garland,,0.01,,"8 lots, no named neighborhood claimed them"
+rockwall,Bargers,added from plat,Garland,,0.0,,"8 lots, no named neighborhood claimed them"
+rockwall,Westchester Estates,added from plat,Garland,,0.01,,"8 lots, no named neighborhood claimed them"
+rockwall,Ridgewood Estates 2,added from plat,Garland,,0.0,,"8 lots, no named neighborhood claimed them"
+rockwall,Orchard Hills Estates 7,added from plat,Garland,,0.0,,"8 lots, no named neighborhood claimed them"
+dallas,Sunnybrook Estates,added from plat,Dallas,,0.02,,"8 lots, no named neighborhood claimed them"
+dallas,Lake Highlands,added from plat,Dallas,,0.0,,"8 lots, no named neighborhood claimed them"
+corridor,Hill Estates 1St,added from plat,Irving,,0.0,,"8 lots, no named neighborhood claimed them"
+corridor,On The Hill,added from plat,Irving,,0.0,,"8 lots, no named neighborhood claimed them"
+corridor,Starlite No 8 2Nd,added from plat,Irving,,0.0,,"8 lots, no named neighborhood claimed them"
+corridor,Spann 2,added from plat,Irving,,0.0,,"8 lots, no named neighborhood claimed them"
+corridor,Meadowbrook Estates 6,added from plat,Irving,,0.01,,"8 lots, no named neighborhood claimed them"
+corridor,North Oaks,added from plat,Irving,,0.01,,"8 lots, no named neighborhood claimed them"
+corridor,Blaylock 1,added from plat,Irving,,0.01,,"8 lots, no named neighborhood claimed them"
+corridor,Wedgewood 1,added from plat,Irving,,0.0,,"8 lots, no named neighborhood claimed them"
+corridor,Garden Oaks,added from plat,Irving,,0.0,,"8 lots, no named neighborhood claimed them"
+corridor,Irving Truck Tracts 1,added from plat,Irving,,0.01,,"8 lots, no named neighborhood claimed them"
+corridor,Shady Grove Park,added from plat,Irving,,0.0,,"8 lots, no named neighborhood claimed them"
+corridor,Quail Valley Estates 3,added from plat,Irving,,0.0,,"8 lots, no named neighborhood claimed them"
+corridor,C L Gibbs 1,added from plat,Irving,,0.0,,"8 lots, no named neighborhood claimed them"
+corridor,Balleywood,added from plat,Irving,,0.0,,"8 lots, no named neighborhood claimed them"
+dallas,Burton S,added from plat,Dallas,,0.0,,"8 lots, no named neighborhood claimed them"
+corridor,Sandy Oaks 2,added from plat,Irving,,0.0,,"8 lots, no named neighborhood claimed them"
+corridor,Quail Valley Estates 2,added from plat,Irving,,0.0,,"8 lots, no named neighborhood claimed them"
+corridor,Isreal Jennings Abst 679 Pg 576,added from plat,Irving,,0.01,,"8 lots, no named neighborhood claimed them"
+dallas,Sylvan Eagle,added from plat,Dallas,,0.0,,"8 lots, no named neighborhood claimed them"
+dallas,Bluffdale,added from plat,Dallas,,0.0,,"8 lots, no named neighborhood claimed them"
+dallas,Renner B H,added from plat,Dallas,,0.0,,"8 lots, no named neighborhood claimed them"
+dallas,Ervay Place,added from plat,Dallas,,0.0,,"8 lots, no named neighborhood claimed them"
+rockwall,Waters Edge,added from plat,Rowlett,,0.02,,"8 lots, no named neighborhood claimed them"
+rockwall,Regency Steel Business Campus Cwy,added from plat,Wylie,,0.0,,"8 lots, no named neighborhood claimed them"
+dallas,Bent Tree North Cda,added from plat,Dallas,,0.0,,"8 lots, no named neighborhood claimed them"
+mckinney,Estates Of Heritage Park Cal,added from plat,Allen,,0.0,,"8 lots, no named neighborhood claimed them"
+rockwall,Abs A1022 Madison Walker Survey,added from plat,Wylie,,0.22,,"8 lots, no named neighborhood claimed them"
+richplano,Briarpark Village 7 Cpl,added from plat,Plano,,0.0,,"8 lots, no named neighborhood claimed them"
+mckinney,Abs A0375 B L Ham Survey,added from plat,McKinney,,0.41,,"8 lots, no named neighborhood claimed them"
+richplano,Legacy Hills 4 Cpl,added from plat,Plano,,0.0,,"8 lots, no named neighborhood claimed them"
+mckinney,Country Lane Villas Cmc,added from plat,McKinney,,0.0,,"8 lots, no named neighborhood claimed them"
+richplano,Heritage Creekside Corner Cpl,added from plat,Plano,,0.01,,"8 lots, no named neighborhood claimed them"
+frisco,Three Corners Cfr,added from plat,Frisco,,0.03,,"8 lots, no named neighborhood claimed them"
+mckinney,Abs A0087 W W Butler Survey,added from plat,McKinney,,0.46,,"8 lots, no named neighborhood claimed them"
+southlake,I G Belcher No 30 Addn,added from plat,Southlake,,0.0,,"8 lots, no named neighborhood claimed them"
+corridor,Thompson Alex Survey Abstract 1532,added from plat,Grapevine,,0.16,,"8 lots, no named neighborhood claimed them"
+corridor,Cable Creek Estates,added from plat,Grapevine,,0.0,,"8 lots, no named neighborhood claimed them"
+corridor,Clear Meadow Estates,added from plat,Grapevine,,0.0,,"8 lots, no named neighborhood claimed them"
+corridor,Hood Morgan Survey Abstract 698,added from plat,Grapevine,,0.48,,"8 lots, no named neighborhood claimed them"
+corridor,Harris Andrew S Survey Abstract 707,added from plat,Grapevine,,0.87,,"8 lots, no named neighborhood claimed them"
+corridor,Hope H S Survey Abstract 736,added from plat,Grapevine,,0.19,,"8 lots, no named neighborhood claimed them"
+corridor,Marshall Estates Addn,added from plat,Grapevine,,0.01,,"8 lots, no named neighborhood claimed them"
+westlake-colleyville,Arbor Estates,added from plat,Colleyville,,0.01,,"8 lots, no named neighborhood claimed them"
+corridor,Clearview Park Addn,added from plat,Grapevine,,0.02,,"8 lots, no named neighborhood claimed them"
+corridor,Park & Wall,added from plat,Grapevine,,0.03,,"8 lots, no named neighborhood claimed them"
+corridor,Mahan Place Addn,added from plat,Grapevine,,0.0,,"8 lots, no named neighborhood claimed them"
+corridor,Grapevine Vineyard Addn,added from plat,Grapevine,,0.03,,"8 lots, no named neighborhood claimed them"
+corridor,Castle Court,added from plat,Grapevine,,0.0,,"8 lots, no named neighborhood claimed them"
+corridor,Pecan Ridge Addition - Grapevine,added from plat,Grapevine,,0.0,,"8 lots, no named neighborhood claimed them"
+corridor,Curnes Addn,added from plat,Grapevine,,0.14,,"8 lots, no named neighborhood claimed them"
+rockwall,A0179 J S Price,added from plat,Fate,,0.08,,"8 lots, no named neighborhood claimed them"
+rockwall,A0153 D R Mathews,added from plat,Fate,,0.06,,"8 lots, no named neighborhood claimed them"
+rockwall,A0080 W W Ford,added from plat,McLendon-Chisholm,,0.38,,"8 lots, no named neighborhood claimed them"
+rockwall,Abs A0034 J H Bailey,added from plat,Rockwall,,0.27,,"8 lots, no named neighborhood claimed them"
+rockwall,Abs A0045 J H Bailey,added from plat,Rockwall,,0.11,,"8 lots, no named neighborhood claimed them"
+rockwall,A0163 J Miller,added from plat,Fate,,0.09,,"8 lots, no named neighborhood claimed them"
+rockwall,Foxchase,added from plat,Rockwall,,0.0,,"8 lots, no named neighborhood claimed them"
+rockwall,Lakepoint S C Addn,added from plat,Rowlett,,0.02,,"8 lots, no named neighborhood claimed them"
+dallas,West End,zips re-derived,Dallas,,,,"75202 -> 75202,75207"
+dallas,Deep Ellum,zips re-derived,Dallas,,,,"75226 -> 75226,75204"
+dallas,The Cedars,zips re-derived,Dallas,,,,"75215 -> 75215,75207,75203"
+dallas,Farmers Market,zips re-derived,Dallas,,,,"75201 -> 75201,75215,75226"
+dallas,Design District,zips re-derived,Dallas,,,,"75207 -> 75207,75219"
+dallas,Victory Park,zips re-derived,Dallas,,,,"75219 -> 75207,75201,75219"
+dallas,State-Thomas,zips re-derived,Dallas,,,,"75204 -> 75204,75201"
+dallas,Knox-Henderson,zips re-derived,Dallas,,,,"75205,75206 -> 75205,75206,75204"
+dallas,Cityplace / West Village,zips re-derived,Dallas,,,,"75204 -> 75204,75219"
+dallas,Bryan Place,zips re-derived,Dallas,,,,"75204 -> 75204,75246"
+dallas,Baylor District,zips re-derived,Dallas,,,,"75246 -> 75226,75246"
+dallas,Old East Dallas,zips re-derived,Dallas,,,,"75204,75214,75223 -> 75204,75246"
+dallas,Swiss Avenue,zips re-derived,Dallas,,,,"75214,75204 -> 75246,75226"
+dallas,Munger Place,zips re-derived,Dallas,,,,"75214 -> 75214,75246"
+dallas,Junius Heights,zips re-derived,Dallas,,,,"75214 -> 75223,75214"
+dallas,Peak's Suburban,zips re-derived,Dallas,,,,"75204 -> 75226,75223,75246"
+dallas,Belmont,zips re-derived,Dallas,,,,"75206 -> 75206,75214"
+dallas,Lakewood,zips re-derived,Dallas,,,,"75214 -> 75214,75228"
+dallas,Lakewood Heights,zips re-derived,Dallas,,,,"75214 -> 75214,75206"
+dallas,Hollywood / Santa Monica,zips re-derived,Dallas,,,,"75214 -> 75214,75223"
+dallas,Forest Hills,zips re-derived,Dallas,,,,"75218 -> 75218,75228"
+dallas,Casa Linda,zips re-derived,Dallas,,,,"75218 -> 75218,75228"
+dallas,Casa View,zips re-derived,Dallas,,,,"75228 -> 75228,75218"
+dallas,Lochwood,zips re-derived,Dallas,,,,"75218 -> 75218,75238"
+dallas,Old Lake Highlands,zips re-derived,Dallas,,,,"75218 -> 75214,75218,75231"
+dallas,Ridgewood Park,zips re-derived,Dallas,,,,"75214 -> 75214,75231"
+dallas,University Meadows,zips re-derived,Dallas,,,,"75214 -> 75206,75214"
+dallas,Buckner Terrace,zips re-derived,Dallas,,,,"75228 -> 75227,75228"
+dallas,L Streets,zips re-derived,Dallas,,,,75238 -> 75231
+dallas,Merriman Park,zips re-derived,Dallas,,,,"75231 -> 75231,75243,75230"
+dallas,Vickery Meadow,zips re-derived,Dallas,,,,"75231 -> 75225,75231,75206"
+dallas,Preston Hollow,zips re-derived,Dallas,,,,"75225,75229,75230 -> 75230,75225,75229,75220"
+dallas,Bluffview,zips re-derived,Dallas,,,,"75209 -> 75209,75220"
+dallas,Melshire Estates,zips re-derived,Dallas,,,,"75230 -> 75230,75229,75244"
+dallas,Northwood Hills,zips re-derived,Dallas,,,,"75254,75240 -> 75240,75230,75251"
+dallas,Valley View / Midtown,zips re-derived,Dallas,,,,"75240 -> 75240,75254,75244"
+dallas,Preston Highlands,zips re-derived,Dallas,,,,"75248 -> 75254,75248"
+dallas,Bent Tree,zips re-derived,Dallas,,,,"75248 -> 75248,75252"
+dallas,Far North Dallas,zips re-derived,Dallas,,,,"75287,75252 -> 75287,75252,75248"
+dallas,Hillcrest Forest,zips re-derived,Dallas,,,,"75230,75240 -> 75248,75254,75240"
+dallas,Love Field,zips re-derived,Dallas,,,,"75235 -> 75235,75247"
+dallas,Elm Thicket-Northpark,zips re-derived,Dallas,,,,"75209 -> 75235,75209"
+dallas,Arlington Park,zips re-derived,Dallas,,,,"75235 -> 75235,75209"
+dallas,Medical District,zips re-derived,Dallas,,,,"75235 -> 75235,75247,75207"
+dallas,Sparkman Club Estates,zips re-derived,Dallas,,,,"75229 -> 75244,75229"
+dallas,Bachman Lake,zips re-derived,Dallas,,,,"75220 -> 75220,75247"
+dallas,Webb Chapel,zips re-derived,Dallas,,,,"75220,75229 -> 75229,75220"
+dallas,Trinity Groves,zips re-derived,Dallas,,,,"75212 -> 75212,75208"
+dallas,La Bajada,zips re-derived,Dallas,,,,"75212 -> 75207,75212,75247"
+dallas,Ledbetter Gardens,zips re-derived,Dallas,,,,"75212 -> 75212,75247"
+dallas,Westmoreland Heights,zips re-derived,Dallas,,,,"75212 -> 75212,75211"
+dallas,Eagle Ford,zips re-derived,Dallas,,,,"75212 -> 75212,75211"
+dallas,Western Heights,zips re-derived,Dallas,,,,"75211,75212 -> 75211,75208"
+dallas,Bishop Arts,zips re-derived,Dallas,,,,"75208 -> 75208,75203"
+dallas,L.O. Daniel,zips re-derived,Dallas,,,,"75211 -> 75211,75208"
+dallas,Lake Cliff,zips re-derived,Dallas,,,,"75203 -> 75203,75208"
+dallas,Elmwood,zips re-derived,Dallas,,,,"75224 -> 75224,75208"
+dallas,Wynnewood,zips re-derived,Dallas,,,,"75224 -> 75216,75224"
+dallas,Kiest Park,zips re-derived,Dallas,,,,"75224,75233 -> 75233,75224"
+dallas,Glen Oaks,zips re-derived,Dallas,,,,"75232 -> 75224,75232"
+dallas,Red Bird,zips re-derived,Dallas,,,,"75237 -> 75237,75232,75249"
+dallas,Wolf Creek,zips re-derived,Dallas,,,,"75249 -> 75236,75233"
+dallas,Mountain Creek,zips re-derived,Dallas,,,,"75211,75249 -> 75236,75211,75249"
+dallas,Singing Hills,zips re-derived,Dallas,,,,"75241 -> 75241,75232"
+dallas,Highland Hills,zips re-derived,Dallas,,,,"75241 -> 75241,75216"
+dallas,Fair Park,zips re-derived,Dallas,,,,"75210 -> 75210,75223,75215"
+dallas,Queen City,zips re-derived,Dallas,,,,"75215 -> 75215,75216,75203"
+dallas,Mill City,zips re-derived,Dallas,,,,"75215 -> 75210,75215"
+dallas,Dolphin Heights,zips re-derived,Dallas,,,,"75223 -> 75227,75210,75223"
+dallas,Owenwood,zips re-derived,Dallas,,,,"75223 -> 75223,75227,75228"
+dallas,Bonton,zips re-derived,Dallas,,,,"75215 -> 75216,75215"
+dallas,Joppa,zips re-derived,Dallas,,,,"75216,75241 -> 75241,75216,75217"
+dallas,Urbandale-Parkdale,zips re-derived,Dallas,,,,"75227 -> 75217,75215"
+dallas,Piedmont,zips re-derived,Dallas,,,,"75227 -> 75227,75217"
+dallas,Riverway Estates-Bruton Terrace,zips re-derived,Dallas,,,,"75217 -> 75227,75217"
+dallas,Kleberg-Rylie,zips re-derived,Dallas,,,,"75253 -> 75253,75217"
+richplano,Prairie Creek,zips re-derived,Richardson,,,,"75080,75082 -> 75082,75081"
+richplano,Richardson Heights,zips re-derived,Richardson,,,,75080 -> 75081
+richplano,CityLine,zips re-derived,Richardson,,,,"75082 -> 75082,75080"
+richplano,Cottonwood Heights,zips re-derived,Richardson,,,,"75080,75081 -> 75081"
+richplano,Avignon Windhaven,zips re-derived,Plano,,,,"75093 -> 75024,75093"
+richplano,Deerfield,zips re-derived,Plano,,,,"75093,75024 -> 75093"
+richplano,Preston Meadow,zips re-derived,Plano,,,,"75024 -> 75024,75093"
+richplano,Whiffletree,zips re-derived,Plano,,,,"75024 -> 75023,75024"
+richplano,Hunters Glen,zips re-derived,Plano,,,,"75075 -> 75075,75093"
+richplano,Old Town Plano,zips re-derived,Plano,,,,"75074 -> 75074,75075,75023"
+richplano,Russell Creek,zips re-derived,Plano,,,,"75023 -> 75023,75025"
+richplano,Chase Oaks,zips re-derived,Plano,,,,"75023 -> 75025,75023"
+richplano,Ridgeview Ranch,zips re-derived,Plano,,,,"75025 -> 75025,75024"
+richplano,Plano East,zips re-derived,Plano,,,,"75074,75025 -> 75074,75023"
+frisco,Frisco Square,zips re-derived,Frisco,,,,"75034 -> 75033,75034"
+frisco,Shaddock Creek,zips re-derived,Frisco,,,,"75034 -> 75036,75034"
+frisco,Lone Star Ranch,zips re-derived,Frisco,,,,"75033 -> 75036,75033"
+frisco,Phillips Creek Ranch,zips re-derived,Frisco,,,,"75034,75033 -> 75036"
+frisco,Newman Village,zips re-derived,Frisco,,,,"75033 -> 75033,75034"
+frisco,Richwoods,zips re-derived,Frisco,,,,"75035 -> 75035,75033"
+frisco,Fields / PGA Frisco,zips re-derived,Frisco,,,,"75033,75035 -> 75033"
+frisco,Light Farms,zips re-derived,Celina,,,,"75009 -> 75009,75078"
+frisco,Mustang Lakes,zips re-derived,Celina,,,,"75009 -> 75009,75078"
+mckinney,Stonebridge Ranch,zips re-derived,McKinney,,,,"75070,75072 -> 75072,75071"
+mckinney,Historic McKinney,zips re-derived,McKinney,,,,"75069 -> 75069,75071"
+mckinney,Eldorado,zips re-derived,McKinney,,,,"75070,75069 -> 75072,75070,75069"
+mckinney,Kings Lake,zips re-derived,McKinney,,,,"75070 -> 75013,75070"
+mckinney,McKinney East,zips re-derived,McKinney,,,,"75069,75071 -> 75071,75069"
+mckinney,Montgomery Farm / Watters Creek,zips re-derived,Allen,,,,"75013 -> 75002,75013"
+mckinney,Starcreek,zips re-derived,Allen,,,,"75013 -> 75002,75013"
+mckinney,Downtown Allen,zips re-derived,Allen,,,,"75013,75002 -> 75002,75013"
+mckinney,Fairview acreage,zips re-derived,Fairview,,,,"75069 -> 75069,75002"
+westlake-colleyville,Glenwyck Farms,zips re-derived,Westlake,,,,"76262 -> 76262,76092"
+rockwall,The Harbor,zips re-derived,Rockwall,,,,"75087 -> 75087,75032"
+rockwall,Breezy Hill,zips re-derived,Rockwall,,,,"75087 -> 75032,75087"
+rockwall,Saddlebrook,zips re-derived,Rockwall,,,,"75087 -> 75032,75087"
+rockwall,Hickory Hills,zips re-derived,Rockwall,,,,"75032,75087 -> 75032"
+rockwall,Heath Golf & Yacht Club,zips re-derived,Heath,,,,"75032 -> 75032,75126"
+rockwall,Heath acreage,zips re-derived,Heath,,,,"75032 -> 75032,75126"
+rockwall,Woodcreek,zips re-derived,Fate,,,,"75087 -> 75087,75189"
+rockwall,Dalrock lakefront,zips re-derived,Rowlett,,,,"75088 -> 75089,75088"
+rockwall,Lakeview Pointe,zips re-derived,Rowlett,,,,"75088,75089 -> 75040,75089"
+rockwall,Woodbridge,zips re-derived,Sachse,,,,"75048,75098 -> 75048"
+rockwall,Bozman Farm,zips re-derived,Wylie,,,,"75098 -> 75098,75166"
+corridor,Las Colinas,zips re-derived,Irving,,,,"75039 -> 75039,75038"
+corridor,Cottonwood Valley,zips re-derived,Irving,,,,"75063 -> 75063,75039"
+corridor,Flower Mound,zips re-derived,Flower Mound,,,,"75022 -> 75022,75028"
+corridor,Northlake / Justin,zips re-derived,Northlake / Justin,,,,"76247 -> 76247,76262,76226"
+corridor,Copper Canyon,zips re-derived,Copper Canyon,,,,"75077 -> 75077,76226"
+rockwall,Williamsburg,zips re-derived,Fate,,,," -> 75189,75087"
+rockwall,Woodbridge,zips re-derived,Wylie,,,, -> 75098
+rockwall,Sonoma Verde,zips re-derived,McLendon-Chisholm,,,, -> 75032
+corridor,Personal Property Tangible Commercial,zips re-derived,Grapevine,,,," -> 75261,76051"
+mckinney,Willow Wood,zips re-derived,McKinney,,,, -> 75454
+frisco,Hollyhock,zips re-derived,Frisco,,,, -> 75033
+rockwall,Lakeside Estates,zips re-derived,Wylie,,,, -> 75098
+corridor,Winding Creek Estates Addn,zips re-derived,Grapevine,,,, -> 76051
+rockwall,Chamberlain Crossing,zips re-derived,Fate,,,, -> 75189
+corridor,Countryside Estates Addn,zips re-derived,Grapevine,,,, -> 76051
+richplano,Fairfield Of Plano,zips re-derived,Plano,,,, -> 75094
+frisco,Estates At Rockhill,zips re-derived,Frisco,,,, -> 75068
+corridor,Shadow Glen Addn,zips re-derived,Grapevine,,,, -> 76051
+frisco,Hazelwood Addn,zips re-derived,Frisco,,,, -> 75033
+rockwall,Edgewater,zips re-derived,Fate,,,, -> 75189
+rockwall,Dominion Of Pleasant Valley,zips re-derived,Wylie,,,, -> 75098
+rockwall,The Reserve At Chamberlain Crossing,zips re-derived,Fate,,,, -> 75189
+corridor,Glade Crossing 1A & 1B,zips re-derived,Grapevine,,,, -> 76051
+rockwall,Lakeshore Park Estates,zips re-derived,Rowlett,,,, -> 75088
+mckinney,Stacy Ridge Estates,zips re-derived,Allen,,,, -> 75002
+frisco,Lakes At Legacy,zips re-derived,Prosper,,,, -> 75078
+richplano,Carrington Estates,zips re-derived,Richardson,,,, -> 75082
+richplano,Dallas North Estates Ninth Installment Cpl,zips re-derived,Plano,,,, -> 75075
+mckinney,Morgan Crossing,zips re-derived,Allen,,,, -> 75002
+richplano,Wyndsor Estates,zips re-derived,Richardson,,,, -> 75082
+richplano,Parkway Heights,zips re-derived,Plano,,,, -> 75074
+rockwall,Bayview Estates,zips re-derived,Rowlett,,,, -> 75089
+rockwall,Southbrook,zips re-derived,Wylie,,,, -> 75098
+frisco,Dove Creek Cfr,zips re-derived,Frisco,,,, -> 75035
+frisco,Avondale,zips re-derived,Frisco,,,, -> 75035
+corridor,Coppell Greens,zips re-derived,Coppell,,,, -> 75019
+rockwall,Spring Meadow,zips re-derived,Fate,,,, -> 75087
+corridor,Woods Addition The Gpv,zips re-derived,Grapevine,,,, -> 76051
+rockwall,Twin Lakes,zips re-derived,Wylie,,,, -> 75098
+rockwall,Woodbridge Townhomes,zips re-derived,Wylie,,,, -> 75098
+rockwall,Sleepy Hollow,zips re-derived,Fate,,,, -> 75189
+corridor,Oak Creek Estates,zips re-derived,Grapevine,,,, -> 76051
+corridor,Town Park Addn,zips re-derived,Grapevine,,,, -> 76051
+frisco,Preston Hills Addn,zips re-derived,Frisco,,,, -> 75035
+dallas,Fruitdale,zips re-derived,Dallas,,,, -> 75216
+richplano,Hudson Heights,zips re-derived,Plano,,,, -> 75074
+rockwall,Woodbridge Villas,zips re-derived,Wylie,,,, -> 75098
+corridor,Parra Linda Estates,zips re-derived,Grapevine,,,, -> 76051
+rockwall,Heritage On The Lake,zips re-derived,Rowlett,,,, -> 75087
+corridor,Placid-Peninsula Addn,zips re-derived,Grapevine,,,, -> 76051
+corridor,Creekwood West Addn,zips re-derived,Grapevine,,,, -> 76051
+corridor,Oak Creek Est Grapevine,zips re-derived,Grapevine,,,, -> 76051
+rockwall,Woodlake,zips re-derived,Rowlett,,,, -> 75088
+richplano,Woodlands Of Plano Cpl,zips re-derived,Plano,,,, -> 75094
+rockwall,Northview Village,zips re-derived,Fate,,,, -> 75189
+rockwall,Highland Meadows 2,zips re-derived,Rowlett,,,, -> 75088
+rockwall,Emerald Vista,zips re-derived,Wylie,,,, -> 75098
+rockwall,Mccreary Estates No 1 Cwy,zips re-derived,Wylie,,,, -> 75098
+frisco,Hollyhock Phases 1B & 1C,zips re-derived,Frisco,,,, -> 75033
+corridor,Trail Lake,zips re-derived,Grapevine,,,, -> 76051
+corridor,Grapevine Lake Estates,zips re-derived,Grapevine,,,, -> 76051
+corridor,Western Oaks Estates,zips re-derived,Grapevine,,,, -> 76051
+rockwall,Graham Estates,zips re-derived,Rowlett,,,, -> 75089
+rockwall,Highland Meadows 1,zips re-derived,Rowlett,,,, -> 75088
+rockwall,Spring Meadows,zips re-derived,Fate,,,, -> 75087
+corridor,Silver Lake Estates Addn,zips re-derived,Grapevine,,,, -> 76051
+rockwall,Highland Meadows North 2,zips re-derived,Rowlett,,,, -> 75088
+rockwall,Highland Meadows North 1,zips re-derived,Rowlett,,,, -> 75088
+corridor,La Paloma Estates Addn,zips re-derived,Grapevine,,,, -> 76051
+corridor,Lakeside Estates Two,zips re-derived,Grapevine,,,, -> 76051
+corridor,Park Place-Grapevine,zips re-derived,Grapevine,,,, -> 76051
+richplano,Pitman Creek Estates No 1 Cpl,zips re-derived,Plano,,,, -> 75075
+corridor,Villas At Lake Vista,zips re-derived,Coppell,,,," -> 75019,75067"
+frisco,Somerset Park,zips re-derived,Frisco,,,, -> 75033
+corridor,Glade Landing Addn,zips re-derived,Grapevine,,,, -> 76051
+corridor,Sunshine Harbor Addn,zips re-derived,Grapevine,,,, -> 76051
+corridor,Dove Landing Addn,zips re-derived,Grapevine,,,, -> 76051
+rockwall,Stone Ranch Cwy,zips re-derived,Wylie,,,, -> 75098
+corridor,Saybrooke,zips re-derived,Grapevine,,,, -> 76051
+mckinney,Country Brook Estates,zips re-derived,Allen,,,, -> 75002
+rockwall,Riding Club Estates,zips re-derived,Fate,,,, -> 75087
+rockwall,Lakeside Village Estates,zips re-derived,Rowlett,,,, -> 75088
+corridor,Western Oaks Grapevine,zips re-derived,Grapevine,,,, -> 76051
+frisco,Bretton Woods,zips re-derived,Frisco,,,, -> 75035
+richplano,Dallas North Estates Eighth Installment Cpl,zips re-derived,Plano,,,, -> 75075
+richplano,Heritage Creekside Homes West Cpl,zips re-derived,Plano,,,, -> 75075
+frisco,Glen View,zips re-derived,Frisco,,,, -> 75033
+frisco,Preserve At Doe Creek,zips re-derived,Prosper,,,, -> 75078
+corridor,Parkwood Addition-Grapevine,zips re-derived,Grapevine,,,, -> 76051
+rockwall,Parkside,zips re-derived,Wylie,,,, -> 75098
+richplano,Plano Gateway,zips re-derived,Plano,,,, -> 75074
+corridor,Brookhollow Estates,zips re-derived,Grapevine,,,, -> 76051
+corridor,Austin Oaks Addition-Grapevine,zips re-derived,Grapevine,,,, -> 76051
+richplano,Heritage Creekside Homes,zips re-derived,Plano,,,, -> 75075
+corridor,Dove Crossing,zips re-derived,Grapevine,,,, -> 76051
+corridor,Stone Gate,zips re-derived,Grapevine,,,, -> 76051
+corridor,Countryside East Addn,zips re-derived,Grapevine,,,, -> 76051
+richplano,Breckinridge Farms Crc,zips re-derived,Richardson,,,, -> 75082
+corridor,Hidden Lake Estates Addn,zips re-derived,Grapevine,,,, -> 76051
+mckinney,Parkside Village Cal,zips re-derived,Allen,,,, -> 75002
+corridor,Villas At Silver Lake Estates,zips re-derived,Grapevine,,,, -> 76051
+rockwall,Point Royal,zips re-derived,Rowlett,,,, -> 75087
+corridor,Valley Ranch,zips re-derived,Irving,,,, -> 75063
+richplano,Heritage Ridge Estates Cpl,zips re-derived,Plano,,,, -> 75094
+corridor,Stonewood Gpv,zips re-derived,Grapevine,,,, -> 76051
+corridor,Glade Crossing 2A & 2B,zips re-derived,Grapevine,,,, -> 76051
+corridor,Ridgecrest Addition-Grapevine,zips re-derived,Grapevine,,,, -> 76051
+rockwall,Emerson Farms,zips re-derived,Rockwall,,,, -> 75032
+richplano,Pitman Creek Estates No 2 Cpl,zips re-derived,Plano,,,, -> 75075
+southlake,Dove Estate,zips re-derived,Southlake,,,, -> 76092
+richplano,Moroney Farms,zips re-derived,Richardson,,,, -> 75082
+frisco,The Trails,zips re-derived,Frisco,,,, -> 75033
+corridor,Kimberly Estates,zips re-derived,Grapevine,,,, -> 76051
+rockwall,Spinnaker Cove,zips re-derived,Rowlett,,,, -> 75089
+corridor,Timberline South Addn,zips re-derived,Grapevine,,,, -> 76051
+corridor,Stone Bridge Oaks,zips re-derived,Grapevine,,,, -> 76051
+corridor,Hunters Ridge Addition-Gpv,zips re-derived,Grapevine,,,, -> 76051
+corridor,Woodland Hills Grapevine,zips re-derived,Grapevine,,,, -> 76051
+rockwall,Manors At Woodbridge Cwy,zips re-derived,Wylie,,,, -> 75098
+frisco,Rhea Mills Estates Cpr,zips re-derived,Prosper,,,, -> 75078
+corridor,Creekwood Estates Addn,zips re-derived,Grapevine,,,, -> 76051
+richplano,Wyndsor Estates No Iii Crc,zips re-derived,Richardson,,,, -> 75082
+corridor,Yorkshire Meadows,zips re-derived,Grapevine,,,, -> 76051
+corridor,Glade Crossing Iii,zips re-derived,Grapevine,,,, -> 76051
+corridor,Lucas W C Addn,zips re-derived,Grapevine,,,, -> 76051
+rockwall,Covington Estates,zips re-derived,Wylie,,,, -> 75098
+corridor,Dove Creek,zips re-derived,Grapevine,,,, -> 76051
+corridor,Carriage Glen Addn,zips re-derived,Grapevine,,,, -> 76051
+richplano,Mackenzie Meadows,zips re-derived,Richardson,,,, -> 75082
+rockwall,Stone Ranch,zips re-derived,Wylie,,,, -> 75098
+corridor,Bellaire Addition-Grapevine,zips re-derived,Grapevine,,,, -> 76051
+corridor,Autumn Hills-Grapevine,zips re-derived,Grapevine,,,, -> 76051
+corridor,Lakeview Estates - Gv,zips re-derived,Grapevine,,,, -> 76092
+rockwall,Melody Ranch,zips re-derived,Fate,,,, -> 75189
+rockwall,Westwind Meadows No 3 Cwy,zips re-derived,Wylie,,,, -> 75098
+richplano,Wyndsor Estates No Ii Crc,zips re-derived,Richardson,,,, -> 75082
+mckinney,Serenity Cmc,zips re-derived,McKinney,,,, -> 75069
+richplano,Knights Bridge Estates Crc,zips re-derived,Richardson,,,, -> 75082
+corridor,Silver Lake Addn,zips re-derived,Grapevine,,,, -> 76051
+corridor,Shorecrest,zips re-derived,Grapevine,,,, -> 76051
+corridor,Reserve At Bear Creek The,zips re-derived,Grapevine,,,, -> 76051
+rockwall,Southview Village,zips re-derived,Fate,,,, -> 75189
+frisco,Greens At Legacy Cpr,zips re-derived,Prosper,,,, -> 75078
+corridor,Timberline Estates Grapevine,zips re-derived,Grapevine,,,, -> 76051
+richplano,Malibu Estates Cpl,zips re-derived,Plano,,,, -> 75074
+richplano,Dallas North Estates Seventh Installment Cpl,zips re-derived,Plano,,,, -> 75075
+corridor,Lake Pointe,zips re-derived,Grapevine,,,, -> 76051
+corridor,Hollows Northlake Woodlands,zips re-derived,Coppell,,,, -> 75019
+corridor,Leonard Archibald F Survey Abstract 946,zips re-derived,Grapevine,,,, -> 76051
+corridor,High Country Addn,zips re-derived,Grapevine,,,, -> 76051
+corridor,Glade Hill,zips re-derived,Grapevine,,,, -> 76051
+richplano,Ingram Terrace Crc,zips re-derived,Richardson,,,, -> 75082
+mckinney,Country Lane Villas,zips re-derived,McKinney,,,, -> 75069
+rockwall,Leisure Land,zips re-derived,Fate,,,, -> 75189
+richplano,Dallas North Estates Sixth Installment Cpl,zips re-derived,Plano,,,, -> 75075
+corridor,Glade Crossing Iv,zips re-derived,Grapevine,,,, -> 76051
+corridor,Ridgecrest 6,zips re-derived,Irving,,,, -> 75062
+rockwall,Kingsbridge Cwy,zips re-derived,Wylie,,,, -> 75098
+rockwall,Westwind Meadows No 2 Cwy,zips re-derived,Wylie,,,, -> 75098
+corridor,Lakeside Estates Three,zips re-derived,Grapevine,,,, -> 76051
+mckinney,Ridgecrest,zips re-derived,McKinney,,,, -> 75071
+corridor,Silvercrest I,zips re-derived,Grapevine,,,, -> 76051
+richplano,Wynwood Villas Cpl,zips re-derived,Plano,,,, -> 75074
+corridor,Marina Del Rey Townhouse Addn,zips re-derived,Grapevine,,,, -> 76051
+corridor,Tiffany Forest Addn,zips re-derived,Grapevine,,,, -> 76051
+corridor,Banyan Place,zips re-derived,Grapevine,,,, -> 76051
+corridor,Canterbury Village,zips re-derived,Grapevine,,,, -> 76051
+dallas,Roosevelt Manor 1St,zips re-derived,Dallas,,,, -> 75212
+rockwall,Carrington Farms Addn,zips re-derived,Fate,,,, -> 75032
+richplano,Knights Bridge Estates,zips re-derived,Richardson,,,, -> 75082
+frisco,Villas Of Doe Creek,zips re-derived,Frisco,,,, -> 75068
+corridor,Dove Meadows,zips re-derived,Grapevine,,,, -> 76051
+corridor,Heatherwilde,zips re-derived,Grapevine,,,, -> 76051
+richplano,Hills Of Breckinridge Crc,zips re-derived,Richardson,,,, -> 75082
+corridor,South Shore,zips re-derived,Grapevine,,,, -> 76051
+corridor,Meadows Addition The-Grpvine,zips re-derived,Grapevine,,,, -> 76051
+rockwall,Monterra,zips re-derived,Fate,,,, -> 75087
+corridor,Harwell Addition-Grapevine,zips re-derived,Grapevine,,,, -> 76051
+corridor,Westhaven,zips re-derived,Coppell,,,, -> 75019
+corridor,Ridgecrest Manor,zips re-derived,Irving,,,, -> 75061
+corridor,Bear Run,zips re-derived,Grapevine,,,, -> 76051
+rockwall,Sapphire Bay,zips re-derived,Rowlett,,,, -> 75088
+richplano,Preston Meadow North,zips re-derived,Plano,,,, -> 75024
+corridor,Forest Lake Addn-Grapevine,zips re-derived,Grapevine,,,, -> 76051
+corridor,Harbor Lakes,zips re-derived,Irving,,,, -> 75060
+richplano,Wyndsor Court Crc,zips re-derived,Richardson,,,, -> 75082
+mckinney,Abs A0287 F T Daffau Survey,zips re-derived,McKinney,,,, -> 75069
+richplano,Cantera Crc,zips re-derived,Richardson,,,, -> 75082
+southlake,Harbor Oaks,zips re-derived,Southlake,,,, -> 76092
+rockwall,Discovery Lakes,zips re-derived,Rockwall,,,, -> 75087
+corridor,Espanita,zips re-derived,Irving,,,, -> 75062
+frisco,Christie Farms,zips re-derived,Prosper,,,, -> 75078
+corridor,Belfort Addn,zips re-derived,Grapevine,,,, -> 76051
+rockwall,The Shores,zips re-derived,Rockwall,,,, -> 75087
+richplano,Country Place - Plano,zips re-derived,Plano,,,, -> 75023
+frisco,Panther Creek Estates,zips re-derived,Frisco,,,, -> 75035
+corridor,Shady Brook Addn - Grapevine,zips re-derived,Grapevine,,,, -> 76051
+rockwall,Greens,zips re-derived,Garland,,,, -> 75044
+richplano,Breckinridge Park Estates,zips re-derived,Richardson,,,, -> 75082
+corridor,Greenbriar Est Addition-Grpvne,zips re-derived,Grapevine,,,, -> 76051
+corridor,Lakeside Estates Four Addn,zips re-derived,Grapevine,,,, -> 76051
+corridor,Vineyard Creek Estates,zips re-derived,Grapevine,,,, -> 76051
+frisco,Newman Village,zips re-derived,Frisco,,,, -> 75033
+rockwall,Hills At Firewheel No 3 Cga,zips re-derived,Garland,,,, -> 75044
+frisco,Queens Gate,zips re-derived,Frisco,,,, -> 75035
+corridor,Arbormont Estates,zips re-derived,Grapevine,,,, -> 76051
+corridor,Plymouth Park North 5,zips re-derived,Irving,,,, -> 75062
+richplano,Wyndsor Estates No Iv Crc,zips re-derived,Richardson,,,, -> 75082
+corridor,Cannon Homestead Addn,zips re-derived,Grapevine,,,, -> 76092
+dallas,Brook Hollow Industrial Dist 5,zips re-derived,Dallas,,,, -> 75247
+rockwall,Ranch Park Village,zips re-derived,Sachse,,,, -> 75048
+southlake,Personal Property Tangible Commercial,zips re-derived,Southlake,,,, -> 76092
+rockwall,Chandlers Landing 18,zips re-derived,Rockwall,,,, -> 75032
+rockwall,Regency Business Park,zips re-derived,Wylie,,,, -> 75098
+corridor,Westover Addn,zips re-derived,Grapevine,,,, -> 76051
+corridor,Stone Gate Three Addn,zips re-derived,Grapevine,,,, -> 76051
+dallas,Industrial,zips re-derived,Dallas,,,, -> 75247
+rockwall,Meadowlark Estates 2,zips re-derived,Garland,,,, -> 75042
+richplano,Breckinridge Park Estates No 1 Crc,zips re-derived,Richardson,,,, -> 75082
+rockwall,Cypress Cove,zips re-derived,Rowlett,,,, -> 75087
+mckinney,Starcreek,zips re-derived,Allen,,,, -> 75013
+corridor,Druid Hills Addn,zips re-derived,Grapevine,,,, -> 76051
+corridor,Westwood Park 1,zips re-derived,Irving,,,, -> 75061
+corridor,Sandalwood 2 2Nd,zips re-derived,Irving,,,, -> 75060
+richplano,Medina Villas Cpl,zips re-derived,Plano,,,, -> 75074
+frisco,Amberwood Farms,zips re-derived,Prosper,,,, -> 75078
+frisco,Red Bud Estates Cfr,zips re-derived,Frisco,,,, -> 75071
+frisco,Red Bud Estates,zips re-derived,Frisco,,,, -> 75071
+frisco,Parks At Legacy,zips re-derived,Prosper,,,, -> 75078
+corridor,Woodland Estates Addn,zips re-derived,Grapevine,,,, -> 76051
+corridor,Park Central Garden Homes,zips re-derived,Grapevine,,,, -> 76051
+corridor,Townhomes Of Westgate,zips re-derived,Grapevine,,,, -> 76051
+southlake,Childress John Heirs Survey Abstract 254,zips re-derived,Southlake,,,, -> 76092
+corridor,Windmill Estates Addn Gpv,zips re-derived,Grapevine,,,, -> 76051
+corridor,Courtney Square Addn,zips re-derived,Grapevine,,,, -> 76051
+corridor,Allen William Y Survey Abstract 34,zips re-derived,Grapevine,,,, -> 76051
+westlake-colleyville,Knolls At Solana,zips re-derived,Westlake,,,, -> 76262
+rockwall,Chantilly Bay,zips re-derived,Rowlett,,,, -> 75088
+dallas,Highland Meadows,zips re-derived,Dallas,,,, -> 75234
+corridor,Lake Gardens 1St,zips re-derived,Irving,,,, -> 75060
+frisco,Greens At Legacy,zips re-derived,Prosper,,,, -> 75078
+corridor,Meadow Park Addition-Grapevine,zips re-derived,Grapevine,,,, -> 76051
+westlake-colleyville,Terra Bella,zips re-derived,Westlake,,,, -> 76262
+rockwall,Falcon Ridge Addn,zips re-derived,Rowlett,,,, -> 75088
+corridor,Kinwest,zips re-derived,Irving,,,, -> 75063
+corridor,Freeway Park 3,zips re-derived,Irving,,,, -> 75062
+rockwall,Cimarron Estates,zips re-derived,Wylie,,,, -> 75098
+frisco,Preston Oaks Addn,zips re-derived,Frisco,,,, -> 75035
+corridor,Linkside At Grapevine,zips re-derived,Grapevine,,,, -> 76051
+rockwall,Wooded Creek Estates,zips re-derived,Wylie,,,, -> 75098
+mckinney,Greens Of Mckinney,zips re-derived,McKinney,,,, -> 75069
+southlake,Lakewood Ridge Addn,zips re-derived,Southlake,,,, -> 76092
+frisco,Villages Of Majestic Gardens,zips re-derived,Frisco,,,, -> 75034
+corridor,Lake Forest Addition-Grapevine,zips re-derived,Grapevine,,,, -> 76051
+corridor,Shorewood Park Estates Condos,zips re-derived,Grapevine,,,, -> 76051
+corridor,Ferguson Place,zips re-derived,Grapevine,,,, -> 76092
+corridor,Valley Ranch 5 11Th Silverton Vlg,zips re-derived,Irving,,,, -> 75063
+corridor,Plymouth Park 5,zips re-derived,Irving,,,, -> 75061
+dallas,Brook Hollow Industrial Dist 3,zips re-derived,Dallas,,,, -> 75247
+mckinney,Belmont Cal,zips re-derived,Allen,,,, -> 75002
+corridor,Hyland Greens Addn,zips re-derived,Grapevine,,,, -> 76051
+corridor,Villages Of Coppell,zips re-derived,Coppell,,,, -> 75019
+corridor,Hackberry Creek Village,zips re-derived,Irving,,,, -> 75063
+corridor,Lee Estates,zips re-derived,Irving,,,, -> 75062
+richplano,Heritage Creekside West,zips re-derived,Plano,,,, -> 75075
+frisco,Brookside,zips re-derived,Frisco,,,, -> 75033
+corridor,Eastwoods,zips re-derived,Grapevine,,,, -> 76051
+corridor,Rolling Green,zips re-derived,Irving,,,, -> 75060
+mckinney,Brookhollow Cal,zips re-derived,Allen,,,, -> 75002
+mckinney,Watters Branch Cmc,zips re-derived,McKinney,,,, -> 75070
+corridor,Glade Lane,zips re-derived,Grapevine,,,, -> 76051
+corridor,Glade Woods,zips re-derived,Grapevine,,,, -> 76051
+rockwall,A0080 W W Ford,zips re-derived,Rockwall,,,, -> 75032
+corridor,Plymouth Park North 2,zips re-derived,Irving,,,, -> 75062
+dallas,Floral Farms,zips re-derived,Dallas,,,, -> 75216
+mckinney,Quail Run,zips re-derived,Allen,,,, -> 75013
+mckinney,Live Oak Village,zips re-derived,McKinney,,,, -> 75072
+richplano,Grand Estates Of Breckinridge,zips re-derived,Plano,,,," -> 75082,75094"
+frisco,Quail Meadow Village,zips re-derived,Frisco,,,, -> 75034
+westlake-colleyville,Huff William Survey Abstract 648,zips re-derived,Westlake,,,," -> 76248,76262"
+corridor,Glade Meadows,zips re-derived,Grapevine,,,, -> 76051
+westlake-colleyville,Personal Property Tangible Commercial,zips re-derived,Westlake,,,, -> 76262
+rockwall,Kingsley Road Pecan,zips re-derived,Garland,,,, -> 75041
+corridor,Plymouth Park North 3,zips re-derived,Irving,,,, -> 75062
+dallas,Elam,zips re-derived,Dallas,,,, -> 75217
+richplano,River Bend 1 Cpl,zips re-derived,Plano,,,, -> 75075
+corridor,Timbercreek Village,zips re-derived,Grapevine,,,, -> 76051
+corridor,Timberline East Addn,zips re-derived,Grapevine,,,, -> 76051
+corridor,Hackberry Creek Estates,zips re-derived,Irving,,,, -> 75063
+corridor,Orig Town Irving,zips re-derived,Irving,,,, -> 75060
+richplano,Homestead,zips re-derived,Plano,,,, -> 75093
+richplano,Redhill Springs Cpl,zips re-derived,Plano,,,, -> 75025
+mckinney,Willow Brook,zips re-derived,McKinney,,,, -> 75072
+mckinney,Stacy Estates Cal,zips re-derived,Allen,,,, -> 75002
+richplano,Parker Road Ests West No 1-E Cpl,zips re-derived,Plano,,,, -> 75023
+frisco,Collin Green Cpr,zips re-derived,Prosper,,,, -> 75078
+corridor,Lake Crest Estates Addn-Gpv,zips re-derived,Grapevine,,,, -> 76051
+corridor,Quail Valley Estates,zips re-derived,Irving,,,, -> 75060
+mckinney,Mhoa Airport Condominium Hangars Cmc,zips re-derived,McKinney,,,, -> 75069
+frisco,Starwood,zips re-derived,Frisco,,,, -> 75034
+frisco,Griffin Parc,zips re-derived,Frisco,,,, -> 75033
+corridor,Oakwood Meadows Addn,zips re-derived,Grapevine,,,, -> 76051
+corridor,Silverlake Estates Addn,zips re-derived,Grapevine,,,, -> 76051
+corridor,Plymouth Park 3,zips re-derived,Irving,,,, -> 75061
+frisco,Lakes Of La Cima,zips re-derived,Prosper,,,, -> 75078
+rockwall,Pointe North Addn,zips re-derived,Wylie,,,, -> 75098
+corridor,Woodcrest Estates Addn,zips re-derived,Grapevine,,,, -> 76051
+westlake-colleyville,Shadowood Trail Condominiums,zips re-derived,Colleyville,,,, -> 76034
+corridor,Windsor Forest Addn,zips re-derived,Grapevine,,,, -> 76051
+corridor,High Point Farms Addn,zips re-derived,Grapevine,,,, -> 76051
+rockwall,A0120 R Irvine,zips re-derived,Fate,,,," -> 75087,75032"
+rockwall,Garvon Jupiter Industrial Park,zips re-derived,Garland,,,, -> 75041
+corridor,Revere Place 1,zips re-derived,Irving,,,, -> 75061
+dallas,L H Bomars,zips re-derived,Dallas,,,, -> 75212
+mckinney,Abs A0691 G B Pilant Survey Sheet 1,zips re-derived,McKinney,,,, -> 75069
+richplano,Audubon Place Cpl,zips re-derived,Plano,,,, -> 75023
+mckinney,Suncreek I,zips re-derived,Allen,,,, -> 75013
+richplano,Crystal Creek Cpl,zips re-derived,Plano,,,, -> 75024
+corridor,O Dell Subdivision Unrecorded,zips re-derived,Grapevine,,,, -> 76051
+corridor,Vineyard Addition The,zips re-derived,Grapevine,,,, -> 76051
+rockwall,Fate O T Rcisd,zips re-derived,Fate,,,," -> 75132,75087"
+rockwall,Rolling Hills,zips re-derived,Fate,,,, -> 75087
+corridor,Storyglen North,zips re-derived,Irving,,,, -> 75062
+corridor,Oak Park 3,zips re-derived,Irving,,,, -> 75061
+dallas,Close In,zips re-derived,Dallas,,,, -> 75212
+dallas,Dallas Park,zips re-derived,Dallas,,,, -> 75211
+mckinney,Eldorado Heights C1,zips re-derived,McKinney,,,, -> 75070
+richplano,Kings Ridge Addn,zips re-derived,Plano,,,, -> 75024
+corridor,Hampton Road Addn,zips re-derived,Grapevine,,,, -> 76051
+corridor,Hood Ridge Estates,zips re-derived,Grapevine,,,, -> 76051
+corridor,Johnson B B Survey Abstract 869,zips re-derived,Grapevine,,,, -> 76051
+corridor,Seven Oaks,zips re-derived,Irving,,,, -> 75062
+richplano,Town West Three Cpl,zips re-derived,Plano,,,, -> 75023
+mckinney,Abs A0517 R H Locke Survey Sheet 3,zips re-derived,McKinney,,,, -> 75069
+frisco,Russwood,zips re-derived,Frisco,,,, -> 75072
+corridor,Kelley Addn,zips re-derived,Grapevine,,,, -> 76051
+corridor,Crestwood Hollow,zips re-derived,Grapevine,,,, -> 76051
+rockwall,Southbay Estates,zips re-derived,Rowlett,,,, -> 75088
+corridor,Woodridge,zips re-derived,Coppell,,,, -> 75019
+corridor,Northwest Park 4Th,zips re-derived,Irving,,,, -> 75062
+corridor,Plymouth Park 4,zips re-derived,Irving,,,, -> 75061
+corridor,Browns 3Rd,zips re-derived,Irving,,,, -> 75060
+dallas,Mount Auburn,zips re-derived,Dallas,,,, -> 75223
+corridor,Sandalwood 2,zips re-derived,Irving,,,, -> 75060
+corridor,Meadows,zips re-derived,Irving,,,, -> 75060
+dallas,Skyline Heights,zips re-derived,Dallas,,,, -> 75203
+corridor,Bridges At Las Colinas,zips re-derived,Irving,,,, -> 75063
+richplano,Crestwood Addition Cpl,zips re-derived,Plano,,,, -> 75025
+mckinney,Mayfair Addn,zips re-derived,McKinney,,,, -> 75071
+rockwall,Abs A0835 W M Sachse Survey,zips re-derived,Wylie,,,, -> 75098
+richplano,Grand Estates Of Breckinridge Richardson Crc,zips re-derived,Richardson,,,, -> 75082
+frisco,North Lake Company Addn,zips re-derived,Prosper,,,, -> 76227
+frisco,Highland Ridge,zips re-derived,Frisco,,,, -> 75036
+frisco,Four Corners Shopping Center,zips re-derived,Frisco,,,, -> 75068
+rockwall,Woodbridge,zips re-derived,Sachse,,,, -> 75048
+rockwall,Kingsley Rd Properties Ind Dist 2,zips re-derived,Garland,,,, -> 75041
+corridor,Westwood Park 2Nd,zips re-derived,Irving,,,, -> 75061
+dallas,Westridge Park,zips re-derived,Dallas,,,, -> 75211
+corridor,Parkside East,zips re-derived,Irving,,,, -> 75063
+mckinney,Morgan Crossing,zips re-derived,Parker,,,, -> 75002
+mckinney,Cascades,zips re-derived,McKinney,,,, -> 75070
+rockwall,Abs A0660 R D Newman Survey,zips re-derived,Wylie,,,, -> 75098
+frisco,Meadow Creek,zips re-derived,Frisco,,,, -> 75033
+corridor,Metroplace Addition 2Nd Instl,zips re-derived,Grapevine,,,, -> 76051
+southlake,Timarron Addn-Bryson Square,zips re-derived,Southlake,,,, -> 76092
+westlake-colleyville,Oak Alley,zips re-derived,Colleyville,,,, -> 76034
+corridor,Ridgecrest 5,zips re-derived,Irving,,,, -> 75062
+corridor,Sherwood Forest 1,zips re-derived,Irving,,,, -> 75061
+rockwall,Sunset Landing Bayside North,zips re-derived,Rowlett,,,, -> 75088
+frisco,Frisco Highlands Office Park Condos Cfr,zips re-derived,Frisco,,,, -> 75035
+mckinney,Abs A0874 Rufus Sewell Survey,zips re-derived,McKinney,,,, -> 75069
+corridor,Wildwood Terrace Addn,zips re-derived,Grapevine,,,, -> 76051
+corridor,Walker Farms Addn,zips re-derived,Grapevine,,,, -> 76051
+corridor,Grapevine Springs,zips re-derived,Grapevine,,,, -> 76051
+rockwall,Spinnaker Cove 2,zips re-derived,Rowlett,,,, -> 75089
+rockwall,Lakewood Est,zips re-derived,Rowlett,,,, -> 75088
+rockwall,Fate O T Rwisd,zips re-derived,Fate,,,," -> 75087,75132"
+dallas,Forester J R,zips re-derived,Dallas,,,, -> 75203
+corridor,Jesse Moon Abst 879 Pg 285,zips re-derived,Irving,,,, -> 75061
+corridor,Countryside Manor,zips re-derived,Irving,,,, -> 75062
+corridor,Rolling Ridge 2,zips re-derived,Irving,,,, -> 75062
+corridor,Texana,zips re-derived,Irving,,,, -> 75061
+dallas,Brook Hollow Industrial Dist 2,zips re-derived,Dallas,,,, -> 75247
+corridor,West Irving,zips re-derived,Irving,,,, -> 75060
+dallas,Vickery Place,zips re-derived,Dallas,,,, -> 75206
+rockwall,Riverset,zips re-derived,Garland,,,, -> 75042
+mckinney,Walden Park Estates Cal,zips re-derived,Allen,,,, -> 75002
+mckinney,Mallard Lakes At Mckinney,zips re-derived,McKinney,,,, -> 75072
+richplano,Spring Creek Parkway Estates West No 7 I-N Cpl,zips re-derived,Plano,,,, -> 75023
+richplano,Heritage Creekside Homes East Cpl,zips re-derived,Plano,,,, -> 75075
+westlake-colleyville,Villas At Oak Pointe The,zips re-derived,Colleyville,,,, -> 76034
+corridor,Heritage Cove,zips re-derived,Grapevine,,,, -> 76051
+corridor,Wood Creek Estates Addn,zips re-derived,Grapevine,,,, -> 76051
+corridor,Grapevine Mills Addn,zips re-derived,Grapevine,,,, -> 76051
+corridor,Tillery Commons,zips re-derived,Grapevine,,,, -> 76051
+rockwall,Marela Estates,zips re-derived,Fate,,,, -> 75189
+corridor,Riverside Village,zips re-derived,Irving,,,, -> 75039
+corridor,Anna Schulz Unrec,zips re-derived,Irving,,,, -> 75061
+corridor,Western Terrace,zips re-derived,Irving,,,, -> 75060
+corridor,Howard U Freeman 5,zips re-derived,Irving,,,, -> 75060
+corridor,Meyer,zips re-derived,Irving,,,, -> 75060
+corridor,Kensington Estates,zips re-derived,Irving,,,, -> 75060
+rockwall,Williams Estates 3 3Rd,zips re-derived,Garland,,,, -> 75042
+richplano,Heatherwood Addn,zips re-derived,Plano,,,, -> 75023
+rockwall,Abs A0267 E C Davidson Survey,zips re-derived,Wylie,,,, -> 75098
+richplano,Parker Road Ests West No 1-W Cpl,zips re-derived,Plano,,,, -> 75023
+rockwall,Retreat At Firewheel Cga,zips re-derived,Garland,,,, -> 75044
+rockwall,Oaks At Stoney Creek No 1 Cga,zips re-derived,Garland,,,," -> 75082,75044"
+mckinney,Fountain Park First,zips re-derived,Allen,,,, -> 75002
+richplano,Meadows Fourth,zips re-derived,Plano,,,, -> 75074
+mckinney,Wilmeth Ridge South Cmc,zips re-derived,McKinney,,,, -> 75071
+frisco,Starwood Village,zips re-derived,Frisco,,,, -> 75034
+frisco,Frisco Lakes By Del Webb Village 7,zips re-derived,Frisco,,,, -> 75036
+dallas,Mrs W S Chambers,zips re-derived,Dallas,,,, -> 75203
+dallas,Community Place,zips re-derived,Dallas,,,, -> 75220
+corridor,Country Club Estates 3,zips re-derived,Irving,,,, -> 75062
+dallas,Peaks Suburban,zips re-derived,Dallas,,,," -> 75246,75204"
+corridor,Sandalwood,zips re-derived,Irving,,,, -> 75060
+dallas,Victory Gardens No 2,zips re-derived,Dallas,,,, -> 75212
+rockwall,Aria,zips re-derived,Sachse,,,, -> 75048
+richplano,Prairie Creek Meadows Addition Crc,zips re-derived,Richardson,,,, -> 75080
+mckinney,Mckinney Ranch Townhomes Addition Cmc,zips re-derived,McKinney,,,, -> 75070
+mckinney,Steeplechase Addition Cal,zips re-derived,Allen,,,, -> 75002
+southlake,A0030A I G Belcher,zips re-derived,Southlake,,,, -> 76092
+corridor,Heritage Oaks Addition-Grpvn,zips re-derived,Grapevine,,,, -> 76051
+southlake,Childress John 254 Addn,zips re-derived,Southlake,,,, -> 76092
+corridor,Oak Hill,zips re-derived,Grapevine,,,, -> 76051
+rockwall,A0042 J R Briscoe,zips re-derived,Fate,,,, -> 75189
+dallas,West We Go,zips re-derived,Dallas,,,, -> 75208
+corridor,Plymouth Park North 1,zips re-derived,Irving,,,, -> 75062
+corridor,Sherwood Forest 2,zips re-derived,Irving,,,, -> 75061
+corridor,Mayflower 2,zips re-derived,Irving,,,, -> 75060
+dallas,Valley Park,zips re-derived,Dallas,,,, -> 75212
+richplano,Cypress Point Cpl,zips re-derived,Plano,,,, -> 75093
+frisco,A0793A J Morton,zips re-derived,Prosper,,,, -> 76227
+southlake,Indian Creek Estates,zips re-derived,Southlake,,,, -> 76092
+corridor,North Side Addition Gpv,zips re-derived,Grapevine,,,, -> 76051
+westlake-colleyville,Tanglewood Addition-Colleyvlle,zips re-derived,Colleyville,,,, -> 76034
+corridor,Bradford Wm Survey Abstract 131,zips re-derived,Grapevine,,,," -> 75261,76051"
+corridor,Crystal Butte Addn,zips re-derived,Grapevine,,,, -> 76051
+corridor,Lakeside Estates V Addn,zips re-derived,Grapevine,,,, -> 76051
+westlake-colleyville,Madison Place Addn,zips re-derived,Colleyville,,,," -> 76034,76054"
+corridor,Trailwood Mhp,zips re-derived,Grapevine,,,, -> 76051
+rockwall,Mallard Reserve,zips re-derived,Rowlett,,,, -> 75089
+richplano,Springpark North 6,zips re-derived,Richardson,,,, -> 75044
+rockwall,Hills At Firewheel 3,zips re-derived,Garland,,,, -> 75044
+rockwall,Oaks At Stoney Creek 1,zips re-derived,Garland,,,, -> 75044
+corridor,Northlake Woodlands East 10,zips re-derived,Coppell,,,, -> 75019
+corridor,Hills Of Valley Ranch,zips re-derived,Irving,,,, -> 75063
+dallas,Bretton Woods,zips re-derived,Dallas,,,, -> 75233
+corridor,La Villita,zips re-derived,Irving,,,, -> 75039
+corridor,Cottonwood Valley,zips re-derived,Irving,,,, -> 75038
+corridor,Ferguson & Porter,zips re-derived,Irving,,,, -> 75060
+richplano,Russell Creek,zips re-derived,Plano,,,, -> 75023
+richplano,Turnpike Commons Cpl,zips re-derived,Plano,,,, -> 75074
+mckinney,Lake Forest,zips re-derived,McKinney,,,, -> 75070
+richplano,Willow Bend North Cpl,zips re-derived,Plano,,,, -> 75093
+richplano,Ridgewood Second,zips re-derived,Plano,,,, -> 75074
+westlake-colleyville,Granada,zips re-derived,Westlake,,,, -> 76262
+corridor,Park Hill Ests Addn,zips re-derived,Grapevine,,,, -> 76051
+corridor,Pecan Gap,zips re-derived,Grapevine,,,, -> 76051
+corridor,Meritage Addn,zips re-derived,Grapevine,,,, -> 76051
+rockwall,Highland Meadows 2 Crw,zips re-derived,Rockwall,,,, -> 75032
+rockwall,Maytona Ranch Est,zips re-derived,Rockwall,,,, -> 75087
+dallas,Dewberrys,zips re-derived,Dallas,,,, -> 75203
+corridor,Jesse Moon Abst 879 Pg 290,zips re-derived,Irving,,,, -> 75061
+corridor,Highland Estates,zips re-derived,Irving,,,, -> 75062
+corridor,Pioneer Valley Estates,zips re-derived,Irving,,,, -> 75061
+dallas,Mercantile Ind Dist,zips re-derived,Dallas,,,, -> 75247
+corridor,South Meadows,zips re-derived,Irving,,,, -> 75060
+dallas,Cedar Crest Business Center,zips re-derived,Dallas,,,, -> 75203
+mckinney,Nature Place Addition Cmc,zips re-derived,McKinney,,,, -> 75069
+richplano,Springpark North No 6 Crc,zips re-derived,Richardson,,,, -> 75082
+rockwall,Woodbridge Crossing Addition Cwy,zips re-derived,Wylie,,,, -> 75098
+mckinney,Wynngate,zips re-derived,McKinney,,,, -> 75070
+richplano,Fountain Ridge,zips re-derived,Plano,,,, -> 75025
+mckinney,Abs A0541 J H Long Survey,zips re-derived,McKinney,,,, -> 75069
+richplano,Estates At Wooded Cove,zips re-derived,Plano,,,, -> 75025
+richplano,West Plano Estates,zips re-derived,Plano,,,, -> 75023
+frisco,Windrose At Phillips Creek Ranch,zips re-derived,Frisco,,,, -> 75036
+frisco,Frisco Crossing,zips re-derived,Frisco,,,, -> 75033
+corridor,Manor Oaks Addn,zips re-derived,Grapevine,,,, -> 76051
+corridor,Knight G B Survey Abstract 898,zips re-derived,Grapevine,,,, -> 76051
+corridor,Fay Jonathan B Survey Abstract 530,zips re-derived,Grapevine,,,," -> 76051,75261"
+corridor,Peach Street Addn,zips re-derived,Grapevine,,,, -> 76051
+westlake-colleyville,Clairemont Addn,zips re-derived,Colleyville,,,, -> 76034
+corridor,Grapevine Station,zips re-derived,Grapevine,,,, -> 76051
+rockwall,Skillman Forest Park 5,zips re-derived,Garland,,,, -> 75042
+corridor,Northgate,zips re-derived,Irving,,,, -> 75062
+corridor,Country Club Estates 4Th,zips re-derived,Irving,,,, -> 75062
+corridor,Plymouth Park North 4Th Incr,zips re-derived,Irving,,,, -> 75062
+corridor,Brownwood Park,zips re-derived,Irving,,,, -> 75061
+corridor,S P Montgomery Abst 889 Pg 470,zips re-derived,Irving,,,, -> 75061
+corridor,Sherwood Forest 3,zips re-derived,Irving,,,, -> 75061
+dallas,Christian Heights,zips re-derived,Dallas,,,, -> 75216
+rockwall,Woodbridge Centre,zips re-derived,Wylie,,,, -> 75098
+richplano,Abs A0332 M R Foster Survey,zips re-derived,Richardson,,,, -> 75082
+frisco,Twin Creeks Ranch,zips re-derived,Prosper,,,, -> 75078
+corridor,Johnson Meadow,zips re-derived,Grapevine,,,, -> 76051
+corridor,Crossroads Of Dfw Addition The,zips re-derived,Grapevine,,,, -> 76051
+corridor,Towne Center Addition 2,zips re-derived,Grapevine,,,, -> 76051
+corridor,Baylor Med Ctr-Grapevine Condo,zips re-derived,Grapevine,,,, -> 76051
+corridor,Mustang Court Office Condo,zips re-derived,Grapevine,,,, -> 76051
+rockwall,High Meadows,zips re-derived,Garland,,,, -> 75041
+corridor,Walnut Hill Bus Pk,zips re-derived,Irving,,,, -> 75038
+corridor,Ridgecrest 8,zips re-derived,Irving,,,, -> 75062
+corridor,Freeway Park West,zips re-derived,Irving,,,, -> 75062
+corridor,Oakwood,zips re-derived,Irving,,,, -> 75061
+corridor,Idus Ash 3,zips re-derived,Irving,,,, -> 75060
+dallas,Hollywood,zips re-derived,Dallas,,,, -> 75223
+corridor,Meadows 3 3Rd,zips re-derived,Irving,,,, -> 75060
+dallas,Homestead Gardens,zips re-derived,Dallas,,,, -> 75212
+dallas,Tipton Annex 2,zips re-derived,Dallas,,,, -> 75212
+dallas,El Hogar Mexicana,zips re-derived,Dallas,,,, -> 75212
+dallas,West Ridge Park,zips re-derived,Dallas,,,, -> 75211
+dallas,Buckner Park,zips re-derived,Dallas,,,, -> 75217
+corridor,North Hills Estates,zips re-derived,Irving,,,, -> 75039
+richplano,Glenhollow Estates Cpl,zips re-derived,Plano,,,, -> 75093
+rockwall,Hooper Business Park Cwy,zips re-derived,Wylie,,,, -> 75098
+rockwall,Abs A0660 R D Newman Survey,zips re-derived,Sachse,,,," -> 75098,75048"
+frisco,Legacy Gardens,zips re-derived,Prosper,,,, -> 75078
+richplano,Avignon Windhaven,zips re-derived,Plano,,,, -> 75024
+richplano,Dallas North Estates 10Th Installment Cpl,zips re-derived,Plano,,,, -> 75075
+corridor,Wildwood Park Addn,zips re-derived,Grapevine,,,, -> 76051
+corridor,Bbb & C Ry Survey Abstract 205,zips re-derived,Grapevine,,,, -> 76051
+corridor,Glade Tree Estates,zips re-derived,Grapevine,,,, -> 76051
+corridor,Steiger Estate Addition The,zips re-derived,Grapevine,,,, -> 76051
+corridor,Tanglewood Estates Addn-Grpvne,zips re-derived,Grapevine,,,, -> 76051
+rockwall,Springpark Central 1,zips re-derived,Garland,,,, -> 75044
+corridor,William M Moon Abst 878 Pg 270,zips re-derived,Irving,,,, -> 75061
+dallas,Brook Hollow,zips re-derived,Dallas,,,, -> 75247
+corridor,Carpenter Road Estates,zips re-derived,Irving,,,, -> 75062
+corridor,Starlite No 11 2Nd,zips re-derived,Irving,,,, -> 75062
+corridor,Fairlane Park,zips re-derived,Irving,,,, -> 75062
+corridor,Meadowbrook Estates 2,zips re-derived,Irving,,,, -> 75061
+corridor,Pilgrim Park,zips re-derived,Irving,,,, -> 75061
+corridor,Irving Heights,zips re-derived,Irving,,,, -> 75060
+corridor,Lone Star Heights,zips re-derived,Irving,,,, -> 75060
+corridor,Hawkins,zips re-derived,Irving,,,, -> 75060
+corridor,Meadows 3 1St,zips re-derived,Irving,,,, -> 75060
+corridor,Caster Estates 2,zips re-derived,Irving,,,, -> 75060
+dallas,Roosevelt Manor 2Nd,zips re-derived,Dallas,,,, -> 75212
+dallas,Pleasant View,zips re-derived,Dallas,,,, -> 75203
+dallas,Cadillac Place,zips re-derived,Dallas,,,, -> 75203
+dallas,Meadow Gardens,zips re-derived,Dallas,,,, -> 75203
+dallas,Belmont Suburban,zips re-derived,Dallas,,,, -> 75206
+richplano,Enclave At Willow Bend,zips re-derived,Plano,,,, -> 75093
+richplano,Parker Road Estates West No 2W Second,zips re-derived,Plano,,,, -> 75023
+richplano,Hunters Glen North Cpl,zips re-derived,Plano,,,, -> 75025
+richplano,Plano Gateway Office Park Condominiums Cpl,zips re-derived,Plano,,,, -> 75074
+frisco,Phillips Creek Ranch,zips re-derived,Frisco,,,, -> 75036
+corridor,Byrd Isian Survey Abstract 120,zips re-derived,Grapevine,,,," -> 75261,76051"
+corridor,Windsor Forest East,zips re-derived,Grapevine,,,, -> 76051
+corridor,High Oaks Estates Addn-Grpvine,zips re-derived,Grapevine,,,, -> 76051
+rockwall,Lake Side Estates,zips re-derived,Rowlett,,,, -> 75088
+rockwall,Abs A0179 J S Price,zips re-derived,Fate,,,, -> 75189
+rockwall,Alliance Addn,zips re-derived,Rockwall,,,, -> 75032
+rockwall,Homestead,zips re-derived,Rockwall,,,, -> 75032
+rockwall,Somerset Park,zips re-derived,Rockwall,,,, -> 75032
+rockwall,A0159 J B Merchant,zips re-derived,Fate,,,, -> 75189
+rockwall,Reason Crist Abst 225 Pg 585,zips re-derived,Rowlett,,,, -> 75089
+dallas,Winnetka Heights,zips re-derived,Dallas,,,, -> 75208
+corridor,Irving City-Main Branch 7 5018 Mi Of Corridor,zips re-derived,Irving,,,," -> 75061,75060"
+corridor,University Hills 4Th,zips re-derived,Irving,,,, -> 75062
+corridor,Greenview Hills,zips re-derived,Irving,,,, -> 75062
+corridor,Westwood Park 3,zips re-derived,Irving,,,, -> 75061
+corridor,Daywood East,zips re-derived,Irving,,,, -> 75061
+dallas,Josephine Court Phases 1 & 2,zips re-derived,Dallas,,,, -> 75246
+corridor,Mayflower 3,zips re-derived,Irving,,,, -> 75060
+corridor,Lone Star Heights Annex,zips re-derived,Irving,,,, -> 75060
+corridor,Green Meadows,zips re-derived,Irving,,,, -> 75060
+corridor,Freeman Samuel Survey Abstract 526,zips re-derived,Grapevine,,,, -> 76051
+corridor,Labrador Bay Est,zips re-derived,Grapevine,,,, -> 76051
+rockwall,A0129 Johnson,zips re-derived,Fate,,,, -> 75189
+rockwall,A0022 J H Bailey,zips re-derived,Rockwall,,,," -> 75189,75032"
+rockwall,Williams Estates,zips re-derived,Rowlett,,,, -> 75088
+rockwall,Fate Village,zips re-derived,Fate,,,, -> 75189
+rockwall,Springpark Central 2,zips re-derived,Garland,,,, -> 75044
+rockwall,Two Worlds Apollo 1,zips re-derived,Garland,,,, -> 75044
+corridor,Townhouses Of Coppell,zips re-derived,Coppell,,,, -> 75019
+corridor,Emerald Valley,zips re-derived,Irving,,,, -> 75063
+rockwall,Skillman Forest Park 3,zips re-derived,Garland,,,, -> 75042
+corridor,Las Colinas,zips re-derived,Irving,,,," -> 75038,75039"
+dallas,High Meadows,zips re-derived,Dallas,,,, -> 75231
+corridor,Kings Country 1St,zips re-derived,Irving,,,, -> 75038
+dallas,Caruth Hills 1,zips re-derived,Dallas,,,, -> 75225
+corridor,Blaylock 3,zips re-derived,Irving,,,, -> 75062
+corridor,Country Club Estates 2,zips re-derived,Irving,,,, -> 75062
+corridor,Ridgecrest Park 2,zips re-derived,Irving,,,, -> 75062
+dallas,Mount Vernon Heights 2,zips re-derived,Dallas,,,, -> 75209
+corridor,Jackson Terrace 3,zips re-derived,Irving,,,, -> 75061
+corridor,Jackson Terrace 5,zips re-derived,Irving,,,, -> 75061
+corridor,Western Hills 3,zips re-derived,Irving,,,, -> 75060
+dallas,Trinity Valley,zips re-derived,Dallas,,,, -> 75247
+corridor,Retreat,zips re-derived,Irving,,,, -> 75060
+dallas,Homestead Manor Annex,zips re-derived,Dallas,,,, -> 75212
+dallas,Beverly Hill Annex,zips re-derived,Dallas,,,, -> 75211
+frisco,Villages Of Hillcrest Cfr,zips re-derived,Frisco,,,, -> 75035
+richplano,Cimarron,zips re-derived,Plano,,,, -> 75074
+frisco,Heritage Business Park Condominiums Cfr,zips re-derived,Frisco,,,, -> 75035
+corridor,Chancellor G B Survey Abstract 390,zips re-derived,Grapevine,,,," -> 76092,76051"
+corridor,Whitman John L Survey Abstract 1593,zips re-derived,Grapevine,,,, -> 76051
+corridor,Grapevine Industrial Park,zips re-derived,Grapevine,,,, -> 76051
+westlake-colleyville,Kingston Addn,zips re-derived,Colleyville,,,, -> 76034
+corridor,Lakeside Estates Addn-Grapevne,zips re-derived,Grapevine,,,, -> 76051
+corridor,Shoreview Estates Addn,zips re-derived,Grapevine,,,, -> 76051
+corridor,Wildwood Crossing Addn,zips re-derived,Grapevine,,,, -> 76051
+rockwall,A0184 G W Redlin,zips re-derived,Fate,,,, -> 75087
+rockwall,James M Hamilton Abst 544 Pg 560,zips re-derived,Rowlett,,,, -> 75089
+rockwall,Springpark Central 8,zips re-derived,Garland,,,, -> 75044
+corridor,William M Moon Abst 878 Pg 275,zips re-derived,Irving,,,, -> 75061
+corridor,University Hills 2,zips re-derived,Irving,,,, -> 75062
+corridor,Owen 2,zips re-derived,Irving,,,, -> 75061
+corridor,Browns 1St,zips re-derived,Irving,,,, -> 75060
+dallas,Weisenberger Lucky Seven,zips re-derived,Dallas,,,, -> 75212
+dallas,Haynes & Thompson,zips re-derived,Dallas,,,, -> 75203
+dallas,Prospect Hill,zips re-derived,Dallas,,,, -> 75203
+dallas,Annie Diceman,zips re-derived,Dallas,,,, -> 75203
+rockwall,William Crabtree Abst 347 Pg 360,zips re-derived,Rowlett,,,, -> 75088
+corridor,Blackberry Farm,zips re-derived,Coppell,,,, -> 75019
+frisco,Preston Hickory Office Park Cfr,zips re-derived,Frisco,,,, -> 75034
+corridor,Los Robles Estates Addn,zips re-derived,Grapevine,,,, -> 76051
+corridor,Lincoln Leonard Survey Abstract 981,zips re-derived,Grapevine,,,, -> 76092
+corridor,Mahan Thomas Survey Abstract 1050,zips re-derived,Grapevine,,,, -> 76051
+corridor,Dove Pointe,zips re-derived,Grapevine,,,, -> 76051
+corridor,Savannah Courts,zips re-derived,Grapevine,,,, -> 76051
+rockwall,Luby,zips re-derived,Fate,,,, -> 75189
+rockwall,Richlands Plaza,zips re-derived,Fate,,,, -> 75087
+rockwall,Springpark Central 5,zips re-derived,Garland,,,, -> 75044
+corridor,Commerce Park At Dfw Freeport,zips re-derived,Irving,,,, -> 75063
+rockwall,Skillman Forest Park 4,zips re-derived,Garland,,,, -> 75042
+dallas,White Rock North,zips re-derived,Dallas,,,, -> 75238
+corridor,Green Hills North 2,zips re-derived,Irving,,,, -> 75062
+corridor,Jesse Moon Abst 879 Pg 295,zips re-derived,Irving,,,, -> 75061
+corridor,Watkins,zips re-derived,Irving,,,, -> 75061
+corridor,Sleepy Hollow 2,zips re-derived,Irving,,,, -> 75061
+corridor,C E Mclemores 2,zips re-derived,Irving,,,, -> 75061
+corridor,Irving Park,zips re-derived,Irving,,,," -> 75061,75060"
+corridor,Henry Gough Abst 494 Pg 045,zips re-derived,Irving,,,, -> 75060
+corridor,Nova,zips re-derived,Irving,,,, -> 75060
+dallas,Tipton,zips re-derived,Dallas,,,, -> 75212
+dallas,Mac Arthur Heights,zips re-derived,Dallas,,,, -> 75212
+rockwall,College Park 2,zips re-derived,Rowlett,,,, -> 75088
+rockwall,College Manors,zips re-derived,Garland,,,, -> 75042
+rockwall,Garvon Forest Industrial,zips re-derived,Garland,,,, -> 75042
+corridor,Heritage Crossing,zips re-derived,Irving,,,, -> 75060
+corridor,Delaware Crk Heritage Crossing 2,zips re-derived,Irving,,,, -> 75060
+richplano,Kemper Estates Cpl,zips re-derived,Plano,,,, -> 75023
+mckinney,Fountain Park Second,zips re-derived,Allen,,,, -> 75002
+frisco,Dollar Flowers Addition Cfr,zips re-derived,Frisco,,,, -> 75035
+mckinney,Tcc Custer Addition Cal,zips re-derived,Allen,,,, -> 75013
+westlake-colleyville,A0393A R Eads,zips re-derived,Westlake,,,, -> 76262
+southlake,A1273A H O Throop,zips re-derived,Southlake,,,, -> 76092
+corridor,Woodridge,zips re-derived,Flower Mound,,,, -> 75022
+corridor,Martin George F Survey Abstract 1003,zips re-derived,Grapevine,,,, -> 76051
+corridor,Anderson Andrew W Survey Abstract 26,zips re-derived,Grapevine,,,, -> 76051
+corridor,Madison The,zips re-derived,Grapevine,,,, -> 76092
+corridor,Baker James M Survey Abstract 167,zips re-derived,Grapevine,,,," -> 75022,76051"
+corridor,Hayley Addn,zips re-derived,Grapevine,,,, -> 76051
+westlake-colleyville,Lakewood Estates,zips re-derived,Colleyville,,,, -> 76034
+corridor,Southwest Grapevine Comm Pk Ad,zips re-derived,Grapevine,,,, -> 76051
+corridor,Roberts Road Estates,zips re-derived,Grapevine,,,, -> 76051
+westlake-colleyville,Personal Property Tangible Commercial,zips re-derived,Colleyville,,,, -> 76034
+corridor,Oak Park Villas Condominium,zips re-derived,Grapevine,,,, -> 76051
+rockwall,The Meadows,zips re-derived,Rockwall,,,, -> 75032
+rockwall,Brown Industrial Park,zips re-derived,Fate,,,," -> 75087,75189"
+rockwall,Windy Hill Estates,zips re-derived,Fate,,,, -> 75189
+corridor,J W Anderson Abst 18 Pg 460,zips re-derived,Coppell,,,, -> 75019
+rockwall,Retreat At Firewheel,zips re-derived,Garland,,,, -> 75044
+dallas,Marshall Terrace,zips re-derived,Dallas,,,, -> 75220
+corridor,Kings Country 2Nd,zips re-derived,Irving,,,, -> 75038
+corridor,Village At Macarthur Commons Rep,zips re-derived,Irving,,,, -> 75062
+corridor,Ridgecrest 9,zips re-derived,Irving,,,, -> 75062
+corridor,Lone Oak Gardens,zips re-derived,Irving,,,, -> 75061
+corridor,Sleepy Hollow 1,zips re-derived,Irving,,,, -> 75061
+corridor,Marie Romeraux Abst 1231 Pg 365,zips re-derived,Irving,,,, -> 75061
+corridor,Herring Brothers 1,zips re-derived,Irving,,,, -> 75061
+corridor,T F S Pearson Abst 1134 Pg 430,zips re-derived,Irving,,,, -> 75061
+corridor,Oak Park 2,zips re-derived,Irving,,,, -> 75061
+corridor,Pioneer Valley Estates 3,zips re-derived,Irving,,,, -> 75061
+corridor,Garden Oaks 4,zips re-derived,Irving,,,, -> 75061
+corridor,Fairhaven,zips re-derived,Irving,,,, -> 75061
+corridor,Mayflower 1,zips re-derived,Irving,,,, -> 75060
+corridor,Irving Oaks,zips re-derived,Irving,,,, -> 75060
+corridor,Sandy Oaks,zips re-derived,Irving,,,, -> 75060
+corridor,Southwest Park Estates,zips re-derived,Irving,,,, -> 75060
+dallas,W J Storms,zips re-derived,Dallas,,,, -> 75203
+dallas,Bellevue,zips re-derived,Dallas,,,, -> 75216
+richplano,Crystal Creek,zips re-derived,Richardson,,,, -> 75044
+corridor,Parkside West,zips re-derived,Irving,,,, -> 75063
+rockwall,Gramercy Park,zips re-derived,Garland,,,, -> 75044
+rockwall,Magnolia Landing,zips re-derived,Rowlett,,,, -> 75089
+corridor,Avadene Single Family,zips re-derived,Irving,,,, -> 75039
+richplano,Chapel Hill Center A Condominium Community Cpl,zips re-derived,Plano,,,, -> 75093
+richplano,Abs A0332 M R Foster Survey,zips re-derived,Plano,,,," -> 75074,75094"
+mckinney,Abs A0747 W S Richardson Survey,zips re-derived,McKinney,,,, -> 75069
+rockwall,Regency Business Park Addn,zips re-derived,Wylie,,,, -> 75098
+richplano,Abs A0216 Samuel Klepper Survey,zips re-derived,Plano,,,," -> 75075,75074"
+rockwall,Abs A0193 Clifton I Survey,zips re-derived,Wylie,,,, -> 75098
+frisco,Frisco Crossing Iii,zips re-derived,Frisco,,,, -> 75033
+corridor,Dwight J J Survey Abstract 455,zips re-derived,Grapevine,,,, -> 76092
+corridor,Heritage Business Park Addn-Gv,zips re-derived,Grapevine,,,, -> 76051
+corridor,Oaks Of Lonesome Dove Revised The,zips re-derived,Grapevine,,,, -> 76092
+corridor,Marina Del Rey Addn,zips re-derived,Grapevine,,,, -> 76051
+westlake-colleyville,Pleasant Oaks Estates Addn,zips re-derived,Colleyville,,,, -> 76034
+corridor,Skyline Oaks,zips re-derived,Grapevine,,,, -> 76051
+corridor,D F W Ind Park,zips re-derived,Grapevine,,,, -> 76051
+southlake,Dominion The-Southlake,zips re-derived,Southlake,,,, -> 76092
+corridor,Mulberry Square Addn,zips re-derived,Grapevine,,,, -> 76051
+corridor,Birdsong Addn,zips re-derived,Grapevine,,,, -> 76051
+corridor,Kimball Hill Addn,zips re-derived,Grapevine,,,, -> 76051
+corridor,Dove Park Estates,zips re-derived,Grapevine,,,, -> 76092
+rockwall,A0231 A Rodriquez,zips re-derived,McLendon-Chisholm,,,, -> 75032
+rockwall,Lake Ray Hubbard Est,zips re-derived,Rockwall,,,, -> 75087
+rockwall,A0057 S B Crabtree,zips re-derived,Fate,,,, -> 75189
+rockwall,A0178 J Parker,zips re-derived,Fate,,,, -> 75189
+rockwall,Springpark Central 4,zips re-derived,Garland,,,, -> 75044
+rockwall,Irongate At Firewheel,zips re-derived,Garland,,,, -> 75044
+rockwall,North Star West Estates 7Th,zips re-derived,Garland,,,, -> 75044
+rockwall,John M Thomas Abst 1478 Pg 460,zips re-derived,Rowlett,,,, -> 75089
+corridor,Emerald Valley 1,zips re-derived,Irving,,,, -> 75063
+dallas,Graves Heights,zips re-derived,Dallas,,,, -> 75226
+dallas,Flanders Heights,zips re-derived,Dallas,,,, -> 75208
+rockwall,English Estates,zips re-derived,Garland,,,, -> 75041
+rockwall,Claremont Place,zips re-derived,Garland,,,, -> 75041
+rockwall,Center Creek Plaza Rep,zips re-derived,Garland,,,, -> 75041
+dallas,Cloisters Estates,zips re-derived,Dallas,,,, -> 75214
+rockwall,Mckinney & Wms Abst 1036 Pg 580,zips re-derived,Garland,,,, -> 75043
+rockwall,Brook 2,zips re-derived,Garland,,,, -> 75043
+corridor,Northgate Extension 2,zips re-derived,Irving,,,, -> 75062
+corridor,Northgate West 4,zips re-derived,Irving,,,, -> 75062
+corridor,Northgate West,zips re-derived,Irving,,,, -> 75062
+corridor,Northgate West 3,zips re-derived,Irving,,,, -> 75062
+corridor,Rolling Ridge 1,zips re-derived,Irving,,,, -> 75062
+corridor,Smith Estates,zips re-derived,Irving,,,, -> 75061
+corridor,Spann,zips re-derived,Irving,,,, -> 75061
+corridor,Highsaw Place,zips re-derived,Irving,,,, -> 75061
+corridor,Newton Martin Abst 900 Pg 580,zips re-derived,Irving,,,, -> 75061
+corridor,Mockingbird Hill,zips re-derived,Irving,,,, -> 75061
+corridor,Britain Road Estates,zips re-derived,Irving,,,, -> 75061
+corridor,Jackson Terrace 2,zips re-derived,Irving,,,, -> 75061
+dallas,Munger Place,zips re-derived,Dallas,,,," -> 75214,75206"
+corridor,Forest Park Estates 3,zips re-derived,Irving,,,, -> 75061
+corridor,Highland West Irving,zips re-derived,Irving,,,, -> 75061
+corridor,Western Hills 1,zips re-derived,Irving,,,, -> 75060
+corridor,Willow Wood South,zips re-derived,Irving,,,, -> 75060
+corridor,Hiram Bennett Abst 122 Pg 420,zips re-derived,Irving,,,, -> 75060
+corridor,Trinity View Summit,zips re-derived,Irving,,,, -> 75060
+corridor,James Mclaughlin Abst 848 Pg 045,zips re-derived,Irving,,,, -> 75060
+corridor,Trinity View,zips re-derived,Irving,,,, -> 75060
+dallas,Wheeler & Reuss Eagle Ford,zips re-derived,Dallas,,,, -> 75212
+dallas,Gray,zips re-derived,Dallas,,,, -> 75212
+dallas,Semos,zips re-derived,Dallas,,,, -> 75211
+dallas,Bonnie View Gardens 2Nd,zips re-derived,Dallas,,,, -> 75216
+dallas,Sunset Hill,zips re-derived,Dallas,,,, -> 75208
+rockwall,William Crabtree Abst 347 Pg 605,zips re-derived,Rowlett,,,, -> 75088
+rockwall,Bayside West,zips re-derived,Rowlett,,,, -> 75088
+rockwall,Merritt Villas,zips re-derived,Rowlett,,,, -> 75089
+rockwall,Creek Bend Industrial Park Cwy,zips re-derived,Wylie,,,, -> 75098
+rockwall,Abs A0736 Alex Russell Survey Sheet 2,zips re-derived,Wylie,,,, -> 75173
+mckinney,Twin Mills Cal,zips re-derived,Allen,,,, -> 75002
+rockwall,Abs A0594 L M Marshall Survey,zips re-derived,Wylie,,,, -> 75098
+richplano,Abs A0271 Hez Douglas Survey,zips re-derived,Richardson,,,, -> 75082
+rockwall,Abs A0849 Moses Sparks Survey,zips re-derived,Wylie,,,, -> 75098
+rockwall,Hills Of Breckinridge Crc,zips re-derived,Garland,,,, -> 75044
+mckinney,Abs A0068 Joab Butler Survey,zips re-derived,McKinney,,,, -> 75069
+richplano,Sabine Park Estates Cpl,zips re-derived,Plano,,,, -> 75075
+rockwall,Abs A0438 H J Hardin Survey,zips re-derived,Wylie,,,, -> 75098
+rockwall,Century Business Park Cwy,zips re-derived,Wylie,,,, -> 75098
+frisco,The Link,zips re-derived,Frisco,,,, -> 75033
+frisco,Hollyhock Commerical Addn,zips re-derived,Frisco,,,, -> 75033
+corridor,Cate Solomon Survey Abstract 2002,zips re-derived,Grapevine,,,, -> 76051
+corridor,Thatcher Woods Addn,zips re-derived,Grapevine,,,, -> 76051
+corridor,Stone Industrial Park Addn,zips re-derived,Grapevine,,,, -> 75261
+southlake,Brumlow Industrial District,zips re-derived,Southlake,,,, -> 76092
+southlake,Woodland Heights Addn,zips re-derived,Southlake,,,, -> 76092
+southlake,Carmel Bay,zips re-derived,Southlake,,,, -> 76092
+corridor,D F W Business Park Addn,zips re-derived,Grapevine,,,, -> 76051
+westlake-colleyville,Monterra Addn,zips re-derived,Colleyville,,,, -> 76034
+westlake-colleyville,Carlyle Court Addn,zips re-derived,Westlake,,,, -> 76262
+southlake,Conservation The,zips re-derived,Southlake,,,, -> 76092
+rockwall,A0208 D Thedford,zips re-derived,Fate,,,," -> 75189,75087"
+rockwall,Henry H Hall Abst 633 Pg 362,zips re-derived,Rowlett,,,, -> 75089
+dallas,Trinity Oaks,zips re-derived,Dallas,,,, -> 75287
+rockwall,Hills Of Breckinridge,zips re-derived,Garland,,,, -> 75044
+rockwall,James Howard Abst 542 Pg 545,zips re-derived,Garland,,,, -> 75044
+rockwall,North Star West Estates 6Th,zips re-derived,Garland,,,, -> 75044
+corridor,Northlake Woodlands East,zips re-derived,Coppell,,,, -> 75019
+dallas,Prestonwood,zips re-derived,Dallas,,,, -> 75248
+corridor,Hemingway Court 1St Amend,zips re-derived,Irving,,,, -> 75063
+rockwall,Town North Village,zips re-derived,Garland,,,, -> 75042
+rockwall,Skillman Forest Park 6,zips re-derived,Garland,,,, -> 75042
+dallas,Miller & Stemmons,zips re-derived,Dallas,,,, -> 75208
+dallas,Meadowmere,zips re-derived,Dallas,,,, -> 75203
+dallas,Joseph P Lynch,zips re-derived,Dallas,,,, -> 75212
+corridor,Harvey H Newton Abst 1075 Pg 835,zips re-derived,Irving,,,, -> 75062
+corridor,Hezekiah Lucas Abst 782 Pg 520,zips re-derived,Irving,,,, -> 75060
+dallas,Glad,zips re-derived,Dallas,,,, -> 75217
+rockwall,Garland West Industrial Park,zips re-derived,Garland,,,, -> 75042
+rockwall,Bargers,zips re-derived,Garland,,,, -> 75041
+rockwall,Westchester Estates,zips re-derived,Garland,,,, -> 75041
+rockwall,Ridgewood Estates 2,zips re-derived,Garland,,,, -> 75041
+rockwall,Orchard Hills Estates 7,zips re-derived,Garland,,,, -> 75041
+dallas,Sunnybrook Estates,zips re-derived,Dallas,,,, -> 75220
+dallas,Lake Highlands,zips re-derived,Dallas,,,, -> 75218
+corridor,Hill Estates 1St,zips re-derived,Irving,,,, -> 75062
+corridor,On The Hill,zips re-derived,Irving,,,, -> 75062
+corridor,Starlite No 8 2Nd,zips re-derived,Irving,,,," -> 75060,75062"
+corridor,Spann 2,zips re-derived,Irving,,,, -> 75061
+corridor,Meadowbrook Estates 6,zips re-derived,Irving,,,, -> 75061
+corridor,North Oaks,zips re-derived,Irving,,,, -> 75061
+corridor,Blaylock 1,zips re-derived,Irving,,,, -> 75061
+corridor,Wedgewood 1,zips re-derived,Irving,,,, -> 75061
+corridor,Garden Oaks,zips re-derived,Irving,,,, -> 75061
+corridor,Irving Truck Tracts 1,zips re-derived,Irving,,,, -> 75060
+corridor,Shady Grove Park,zips re-derived,Irving,,,, -> 75060
+corridor,Quail Valley Estates 3,zips re-derived,Irving,,,, -> 75060
+corridor,C L Gibbs 1,zips re-derived,Irving,,,, -> 75060
+corridor,Balleywood,zips re-derived,Irving,,,, -> 75060
+dallas,Burton S,zips re-derived,Dallas,,,, -> 75204
+corridor,Sandy Oaks 2,zips re-derived,Irving,,,, -> 75060
+corridor,Quail Valley Estates 2,zips re-derived,Irving,,,, -> 75060
+corridor,Isreal Jennings Abst 679 Pg 576,zips re-derived,Irving,,,, -> 75060
+dallas,Sylvan Eagle,zips re-derived,Dallas,,,, -> 75212
+dallas,Bluffdale,zips re-derived,Dallas,,,, -> 75203
+dallas,Renner B H,zips re-derived,Dallas,,,, -> 75211
+dallas,Ervay Place,zips re-derived,Dallas,,,, -> 75215
+rockwall,Waters Edge,zips re-derived,Rowlett,,,, -> 75089
+rockwall,Regency Steel Business Campus Cwy,zips re-derived,Wylie,,,, -> 75098
+dallas,Bent Tree North Cda,zips re-derived,Dallas,,,, -> 75287
+mckinney,Estates Of Heritage Park Cal,zips re-derived,Allen,,,, -> 75002
+rockwall,Abs A1022 Madison Walker Survey,zips re-derived,Wylie,,,," -> 75407,75098"
+richplano,Briarpark Village 7 Cpl,zips re-derived,Plano,,,, -> 75074
+mckinney,Abs A0375 B L Ham Survey,zips re-derived,McKinney,,,, -> 75069
+richplano,Legacy Hills 4 Cpl,zips re-derived,Plano,,,, -> 75025
+mckinney,Country Lane Villas Cmc,zips re-derived,McKinney,,,, -> 75069
+richplano,Heritage Creekside Corner Cpl,zips re-derived,Plano,,,, -> 75075
+frisco,Three Corners Cfr,zips re-derived,Frisco,,,, -> 75035
+mckinney,Abs A0087 W W Butler Survey,zips re-derived,McKinney,,,, -> 75071
+southlake,I G Belcher No 30 Addn,zips re-derived,Southlake,,,, -> 76092
+corridor,Thompson Alex Survey Abstract 1532,zips re-derived,Grapevine,,,, -> 76051
+corridor,Cable Creek Estates,zips re-derived,Grapevine,,,, -> 76051
+corridor,Clear Meadow Estates,zips re-derived,Grapevine,,,, -> 76051
+corridor,Hood Morgan Survey Abstract 698,zips re-derived,Grapevine,,,, -> 75261
+corridor,Harris Andrew S Survey Abstract 707,zips re-derived,Grapevine,,,," -> 76051,76092"
+corridor,Hope H S Survey Abstract 736,zips re-derived,Grapevine,,,, -> 76051
+corridor,Marshall Estates Addn,zips re-derived,Grapevine,,,, -> 76051
+westlake-colleyville,Arbor Estates,zips re-derived,Colleyville,,,, -> 76034
+corridor,Clearview Park Addn,zips re-derived,Grapevine,,,, -> 76051
+corridor,Park & Wall,zips re-derived,Grapevine,,,, -> 76051
+corridor,Mahan Place Addn,zips re-derived,Grapevine,,,, -> 76051
+corridor,Grapevine Vineyard Addn,zips re-derived,Grapevine,,,, -> 76051
+corridor,Castle Court,zips re-derived,Grapevine,,,, -> 76051
+corridor,Pecan Ridge Addition - Grapevine,zips re-derived,Grapevine,,,, -> 76051
+corridor,Curnes Addn,zips re-derived,Grapevine,,,, -> 76051
+rockwall,A0179 J S Price,zips re-derived,Fate,,,, -> 75189
+rockwall,A0153 D R Mathews,zips re-derived,Fate,,,," -> 75189,75087"
+rockwall,A0080 W W Ford,zips re-derived,McLendon-Chisholm,,,, -> 75032
+rockwall,Abs A0034 J H Bailey,zips re-derived,Rockwall,,,," -> 75032,75189"
+rockwall,Abs A0045 J H Bailey,zips re-derived,Rockwall,,,, -> 75189
+rockwall,A0163 J Miller,zips re-derived,Fate,,,, -> 75189
+rockwall,Foxchase,zips re-derived,Rockwall,,,, -> 75032
+rockwall,Lakepoint S C Addn,zips re-derived,Rowlett,,,, -> 75089
