@@ -178,7 +178,7 @@ input:focus-visible,select:focus-visible{outline:2px solid var(--focus);outline-
   .maplibregl-ctrl-group button{width:38px;height:38px}
   .key{bottom:auto;top:58px;left:10px;width:auto;max-width:calc(100% - 70px);max-height:calc(100% - 140px)}
   .key:not(.collapsed){width:236px}
-  .panel{top:auto;left:8px;right:8px;bottom:0;width:auto;max-width:none;max-height:62vh;max-height:62dvh;border-radius:22px 22px 0 0;transform:translateY(105%);z-index:30;padding-bottom:env(safe-area-inset-bottom,0px);overscroll-behavior:contain;position:fixed}
+  .panel{top:auto;left:8px;right:8px;bottom:0;width:auto;max-width:none;max-height:52vh;max-height:52dvh;border-radius:22px 22px 0 0;transform:translateY(105%);z-index:30;padding-bottom:env(safe-area-inset-bottom,0px);overscroll-behavior:contain;position:fixed}
   .panel.open{transform:none}
   .close{width:40px;height:40px;right:10px;top:12px}
   .ph{padding:16px 14px 0}
@@ -738,7 +738,7 @@ function select(gid, fly=true){
   selected = {type:'hood', gid};
   clearZipSel();
   applyStates();
-  if(fly) flyIntoBBox(h.bbox, 15.5, {padding:drawerPadding(50), maxZoom: 17});
+  if(fly) flyIntoBBox(h.bbox, isPhone() ? 14 : 15.5, {padding:drawerPadding(isPhone() ? 20 : 50), maxZoom: 17});   // phones: the strip above the sheet is short, so show the whole shape
   renderPanel(); openPanel(); setKey(false);   // fold the key so it doesn't cover the streets you just zoomed to
   setHash(slug(h.name));
 }
@@ -792,7 +792,7 @@ const mainEl = document.querySelector('.main');
 const isPhone = () => matchMedia('(max-width:900px)').matches;
 // the details drawer covers the right ~410px of the map on desktop (the bottom ~60% on phones), so camera
 // moves leave that strip clear and the chosen shape lands in the part of the map you can still see
-function drawerPadding(p){ return isPhone() ? {top:p, left:p, right:p, bottom: Math.round(innerHeight*0.55)} : {top:p, bottom:p, left:p, right:p+410}; }
+function drawerPadding(p){ return isPhone() ? {top:p, left:p, right:p, bottom: Math.round(innerHeight*0.52)} : {top:p, bottom:p, left:p, right:p+410}; }
 function openPanel(){ panel.classList.add('open'); mainEl.classList.add('drawer'); }
 function closePanel(){
   const wasOpen = panel.classList.contains('open');
