@@ -29,6 +29,7 @@ on:
         default: false
 permissions:
   contents: write
+  actions: write     # lets the last step start the "Deploy site" workflow
 concurrency:
   group: parcels
   cancel-in-progress: false
@@ -123,3 +124,10 @@ jobs:
           git diff --cached --quiet || git commit -m "Parcel tiles + lot statistics rebuilt from TxGIO StratMap ($(date -u +%F))"
           git push
           echo "Done. The 'Deploy site (GitHub Pages)' workflow now runs automatically and publishes data/parcels.pmtiles with the page."
+
+      # the "Deploy site" workflow_run trigger has not fired after scheduled runs; start it directly
+      - name: Publish the new tiles
+        if: ${{ inputs.dry_run != true && steps.pull.outputs.skip != 'true' }}
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run deploy_pages.yml --ref main

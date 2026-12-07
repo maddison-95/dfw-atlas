@@ -2,9 +2,15 @@ name: Refresh housing + schools + lot + lending data
 on:
   schedule:
     - cron: "17 9 3 * *"      # 3rd of each month, 09:17 UTC (Zillow posts mid-month; this catches the prior release)
-  workflow_dispatch: {}       # "Run workflow" button in the Actions tab
+  workflow_dispatch:          # "Run workflow" button in the Actions tab
+    inputs:
+      include_hmda:
+        description: "Also try the HMDA lending data (CFPB blocks GitHub's servers with HTTP 403 since Dec 2026, so this usually fails)"
+        type: boolean
+        default: false
 permissions:
   contents: write
+  actions: write              # lets the last step start the "Deploy site" workflow
 jobs:
   refresh:
     runs-on: ubuntu-latest
@@ -27,8 +33,12 @@ jobs:
         id: schools
         continue-on-error: true
         run: python scripts/refresh_schools.py --ratings data-sources/tea_ratings.csv --private data-sources/pss.csv
+      # HMDA is published once a year and the CFPB API now answers GitHub's servers with HTTP 403 (it still
+      # works from a normal browser). So it is off in the monthly run; the last good file (2025 data) stays.
+      # To refresh it, run this workflow by hand with "include_hmda" ticked, or rebuild it locally.
       - name: Build internal lending-signals data (not part of the public map)
         id: hmda
+        if: ${{ github.event_name == 'workflow_dispatch' && inputs.include_hmda }}
         continue-on-error: true
         run: python scripts/build_hmda.py
       - name: Keep the last good version if a new file is broken or half-empty; archive what's accepted
@@ -40,6 +50,12 @@ jobs:
           git add data/housing.json data/schools.json internal-lending/data/hmda_stats.json data/archive 2>/dev/null || true
           git diff --cached --quiet || git commit -m "Refresh housing + schools + lot + lending data $(date -u +%F)"
           git push
+      # Pushes made with the built-in token don't start other workflows, and the "Deploy site" workflow_run
+      # trigger has not fired after the scheduled runs (Nov and Dec 2026 data never went live). Start it directly.
+      - name: Publish the refreshed data
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run deploy_pages.yml --ref main
       - name: Flag any failed data step
         if: steps.housing.outcome == 'failure' || steps.schools.outcome == 'failure' || steps.hmda.outcome == 'failure'
         run: |
