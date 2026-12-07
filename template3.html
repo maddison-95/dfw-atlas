@@ -267,7 +267,7 @@ const LOTS_MINZOOM = 15;
 // Southlake, Heath and Lucas plus a terracotta and a berry -- at 30-50% opacity over a whole zoomed-in screen
 // those read as an alarm-red / pink wash. Remap them here to calm, distinct hues with no reds; any color not
 // listed passes through unchanged.
-const RECOLOR = {'#BC4B51':'#4F86C6', '#E07A5F':'#7CC3D6', '#A8577D':'#E0B13A'};
+const RECOLOR = {'#BC4B51':'#6170C8', '#E07A5F':'#A9C46C', '#A8577D':'#E0B13A'};   // no blues near the lake blue (#5F97C4)
 AREA_ORDER.forEach(k=> Object.values(META.areas[k].regions).forEach(r=>{ const c=RECOLOR[String(r.color).toUpperCase()]; if(c) r.color=c; }));
 // ---------- state
 let areaKey = AREA_ORDER[0];
