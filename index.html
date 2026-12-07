@@ -10,30 +10,31 @@
 <style>
 :root{
   --ground:#EEF0EC; --panel:#FFFFFF; --panel2:#F5F6F3; --ink:#1F1B16; --ink2:#5E5A53; --line:#DCDED8;
-  --accent:#BC4B51; --accent-ink:#FFFFFF; --chip:#FFFFFF; --focus:#3D8BBB; --paper:#F7F3EA;
+  --accent:#1F7A80; --accent-ink:#FFFFFF; --chip:#FFFFFF; --focus:#3D8BBB; --paper:#F7F3EA;
   --shadow:0 10px 30px rgba(31,27,22,.12);
 }
 @media (prefers-color-scheme: dark){
   :root:not([data-theme="light"]){
     --ground:#15181B; --panel:#1E2226; --panel2:#262B30; --ink:#F1EFE9; --ink2:#A9ADA8; --line:#343A40;
-    --accent:#E0736F; --accent-ink:#1F1B16; --chip:#262B30; --paper:#F7F3EA; --shadow:0 10px 30px rgba(0,0,0,.45);
+    --accent:#5FC1C6; --accent-ink:#1F1B16; --chip:#262B30; --paper:#F7F3EA; --shadow:0 10px 30px rgba(0,0,0,.45);
     color-scheme:dark;
   }
 }
 :root[data-theme="dark"]{
   --ground:#15181B; --panel:#1E2226; --panel2:#262B30; --ink:#F1EFE9; --ink2:#A9ADA8; --line:#343A40;
-  --accent:#E0736F; --accent-ink:#1F1B16; --chip:#262B30; --paper:#F7F3EA; --shadow:0 10px 30px rgba(0,0,0,.45);
+  --accent:#5FC1C6; --accent-ink:#1F1B16; --chip:#262B30; --paper:#F7F3EA; --shadow:0 10px 30px rgba(0,0,0,.45);
   color-scheme:dark;
 }
 html,body{height:100%}
 body{margin:0;background:var(--ground);color:var(--ink);font-family:"DM Sans",system-ui,Segoe UI,Helvetica,Arial,sans-serif;font-size:15px;line-height:1.45}
 *{box-sizing:border-box}
 button,input,select{font:inherit;color:inherit}
-.app{display:grid;grid-template-columns:minmax(0,1fr);grid-template-rows:auto 1fr;height:100%;padding-inline:16px;gap:12px;padding-block:12px 0}
-header{display:flex;flex-wrap:wrap;align-items:center;gap:10px 18px}
-h1{font-family:"Bricolage Grotesque","DM Sans",sans-serif;font-weight:800;font-size:clamp(22px,3vw,32px);letter-spacing:-.02em;margin:0;line-height:1;text-wrap:balance}
+.app{display:grid;grid-template-columns:minmax(0,1fr);grid-template-rows:auto 1fr;height:100%;padding-inline:14px;gap:10px;padding-block:10px 0}
+header{display:flex;flex-wrap:wrap;align-items:center;gap:8px 16px}
+.app>*{min-width:0}
+h1{font-family:"Bricolage Grotesque","DM Sans",sans-serif;font-weight:800;font-size:clamp(20px,2.2vw,28px);letter-spacing:-.02em;margin:0;line-height:1;text-wrap:balance}
 h1 span{color:var(--accent)}
-.sub{color:var(--ink2);font-size:13px;margin:0}
+.sub{display:none}
 .tools{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-left:auto}
 .search{position:relative}
 .search input[type=text]{width:min(260px,70vw);padding:9px 12px 9px 34px;border:1px solid var(--line);border-radius:999px;background:var(--panel);outline:none}
@@ -48,8 +49,17 @@ h1 span{color:var(--accent)}
 .seg{display:inline-flex;border:1px solid var(--line);border-radius:999px;background:var(--panel);padding:3px}
 .seg button{border:0;background:none;padding:6px 12px;border-radius:999px;cursor:pointer;color:var(--ink2);font-weight:500}
 .seg button[aria-pressed="true"]{background:var(--ink);color:var(--ground)}
-.legend{display:flex;flex-wrap:wrap;gap:6px;width:100%;align-items:center}
-.legend .sep{width:1px;height:22px;background:var(--line);margin:0 4px}
+.key{position:absolute;left:12px;bottom:44px;z-index:3;width:236px;max-height:calc(100% - 120px);display:flex;flex-direction:column;background:var(--panel);border:1px solid var(--line);border-radius:16px;box-shadow:var(--shadow);overflow:hidden}
+.keyhead{display:flex;align-items:center;justify-content:space-between;gap:8px;width:100%;border:0;background:none;padding:9px 12px;cursor:pointer;font-size:11px;letter-spacing:.08em;text-transform:uppercase;font-weight:700;color:var(--ink2)}
+.keyhead svg{width:14px;height:14px;fill:none;stroke:currentColor;stroke-width:2.2;transition:transform .2s}
+.key.collapsed .keyhead svg{transform:rotate(180deg)}
+.key.collapsed .legend{display:none}
+.keyhead:focus-visible{outline:2px solid var(--focus);outline-offset:-2px;border-radius:12px}
+.legend{display:flex;flex-direction:column;align-items:stretch;gap:4px;padding:0 8px 10px;overflow:auto;min-height:0}
+.legend .chip{justify-content:flex-start;border-color:transparent;background:none;padding:5px 8px;border-radius:10px}
+.legend .chip:hover{background:var(--panel2)}
+.legend .chip[aria-pressed="true"]{background:var(--panel2)}
+.legend .sep{height:1px;width:auto;background:var(--line);margin:6px 4px}
 .chip{display:inline-flex;align-items:center;gap:7px;padding:5px 11px 5px 7px;border-radius:999px;border:1px solid var(--line);background:var(--chip);cursor:pointer;font-size:13px;font-weight:500;color:var(--ink)}
 .chip i{width:12px;height:12px;border-radius:4px;display:inline-block;background:var(--c)}
 .chip[aria-pressed="true"]{border-color:var(--c);box-shadow:0 0 0 2px var(--c) inset}
@@ -59,10 +69,11 @@ h1 span{color:var(--accent)}
 .chip.toggle[aria-pressed="true"]{border-style:solid;border-color:var(--ink);box-shadow:0 0 0 2px var(--ink) inset}
 .chip.layer i{border-radius:50%;background:var(--c)}
 .chip.layer[aria-pressed="false"]{opacity:.5}
-.main{display:grid;grid-template-columns:minmax(0,1fr) 380px;gap:14px;min-height:0;padding-bottom:12px}
+.main{position:relative;display:grid;grid-template-columns:minmax(0,1fr);min-height:0;padding-bottom:12px}
 .mapwrap{position:relative;background:var(--paper);border-radius:22px;overflow:hidden;min-height:420px;box-shadow:var(--shadow);border:1px solid var(--line)}
 #map{position:absolute;inset:0}
-.maplibregl-ctrl-top-right{top:10px;right:10px}
+.maplibregl-ctrl-top-right{top:10px;right:10px;transition:right .25s}
+.main.drawer .maplibregl-ctrl-top-right{right:422px}
 .maplibregl-ctrl-group{border-radius:10px;box-shadow:var(--shadow)}
 .maplibregl-ctrl-attrib{font-size:11px;border-radius:999px 0 0 0}
 .areas{display:flex;gap:4px;flex-wrap:wrap}
@@ -73,9 +84,14 @@ h1 span{color:var(--accent)}
 .pill{font-size:12px;font-weight:700;padding:3px 9px;border-radius:999px;background:var(--panel2);border:1px solid var(--line)}
 .pill.build{background:repeating-linear-gradient(45deg,var(--panel2),var(--panel2) 5px,var(--line) 5px,var(--line) 7px)}
 .reset{position:absolute;left:12px;top:12px;z-index:2;height:36px;border-radius:10px;border:1px solid var(--line);background:var(--panel);color:var(--ink);cursor:pointer;padding:0 12px;font-size:13px;font-weight:500;box-shadow:var(--shadow)}
-.zoomhint{position:absolute;left:12px;bottom:12px;z-index:2;font-size:11px;color:var(--ink2);background:var(--panel);border:1px solid var(--line);padding:4px 9px;border-radius:999px;pointer-events:none;box-shadow:var(--shadow)}
-.legalmini{display:none;position:absolute;left:8px;right:40px;bottom:6px;z-index:2;font-size:9.5px;color:var(--ink2);background:color-mix(in srgb,var(--panel) 88%,transparent);padding:3px 8px;border-radius:8px;pointer-events:none;text-align:center;line-height:1.3}
-.panel{background:var(--panel);border:1px solid var(--line);border-radius:22px;display:flex;flex-direction:column;min-height:0;overflow:hidden;box-shadow:var(--shadow)}
+.zoomhint{position:absolute;left:50%;top:12px;transform:translateX(-50%);white-space:nowrap;z-index:2;font-size:11px;color:var(--ink2);background:var(--panel);border:1px solid var(--line);padding:4px 9px;border-radius:999px;pointer-events:none;box-shadow:var(--shadow)}
+.legalmini{position:absolute;left:12px;bottom:10px;z-index:3;max-width:calc(100% - 330px);font-size:11px;color:var(--ink2);background:color-mix(in srgb,var(--panel) 92%,transparent);border:1px solid var(--line);padding:4px 10px;border-radius:999px;line-height:1.3;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.legalmini{display:flex;align-items:center;gap:2px}
+.legalmini span{overflow:hidden;text-overflow:ellipsis}
+.legalmini button{flex:none;border:0;background:none;padding:0;margin-left:4px;color:var(--ink);font-weight:700;text-decoration:underline;cursor:pointer;font-size:inherit}
+.panel{position:absolute;top:12px;right:12px;bottom:24px;width:398px;max-width:calc(100% - 24px);z-index:6;background:var(--panel);border:1px solid var(--line);border-radius:20px;display:flex;flex-direction:column;min-height:0;overflow:hidden;box-shadow:0 18px 50px rgba(31,27,22,.28);transform:translateX(calc(100% + 24px));visibility:hidden;transition:transform .25s ease,visibility 0s linear .25s}
+.panel.open{transform:none;visibility:visible;transition:transform .25s ease}
+#panelInner{display:flex;flex-direction:column;min-height:0;flex:1}
 .ph{padding:18px 18px 0;border-top:8px solid var(--rc,var(--accent));position:relative}
 .eyebrow{font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--ink2);font-weight:700;display:flex;align-items:center;gap:8px}
 .eyebrow i{width:10px;height:10px;border-radius:3px;background:var(--rc,var(--accent));display:inline-block}
@@ -106,7 +122,7 @@ input:focus-visible,select:focus-visible{outline:2px solid var(--focus);outline-
 .legalese{font-size:11px;color:var(--ink2);padding:10px 18px 14px;border-top:1px solid var(--line);line-height:1.4}
 .tip{position:absolute;pointer-events:none;background:#1F1B16;color:#fff;font-size:13px;font-weight:700;padding:5px 10px;border-radius:8px;transform:translate(-50%,-140%);white-space:nowrap;display:none;z-index:5}
 .tip small{display:block;font-weight:400;opacity:.8}
-.close{display:none;position:absolute;right:12px;top:12px;width:32px;height:32px;border-radius:50%;border:1px solid var(--line);background:var(--panel2);cursor:pointer;font-size:18px;line-height:1}
+.close{display:block;position:absolute;right:12px;top:12px;width:32px;height:32px;border-radius:50%;border:1px solid var(--line);background:var(--panel2);cursor:pointer;font-size:18px;line-height:1}
 .maplibregl-popup-content{font-family:"DM Sans",system-ui,sans-serif;border-radius:12px;padding:10px 12px;box-shadow:var(--shadow);color:#1F1B16}
 .maplibregl-popup-content b{font-size:14px;display:block}
 .maplibregl-popup-content small{color:#5E5A53;display:block;font-size:12px}
@@ -135,32 +151,37 @@ input:focus-visible,select:focus-visible{outline:2px solid var(--focus);outline-
 .calc{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:10px 0}
 .calc label{font-size:12px}
 .calc input[type=number]{padding:6px 8px;border:1px solid var(--line);border-radius:8px;background:var(--panel);width:100%}
+.ph h2{padding-right:44px}
+.seg .short{display:none}
 @media (max-width:900px){
-  .app{padding-block:10px 0;padding-inline:12px;gap:8px}
-  /* The page is a grid. A grid item won't shrink below its content by default, so the two no-wrap chip rows
-     below (area tabs + legend, ~2,000px of chips) used to stretch the whole page to ~2,100px wide -- the map
-     and the info panel ended up off the right edge of a phone. min-width:0 + minmax(0,1fr) lets them shrink
-     to the screen and scroll sideways inside their own row, which is what was intended. */
-  .app>*{min-width:0}
-  header{gap:8px 12px}
-  .sub{display:none}
-  .tools{width:100%;margin-left:0}
-  .search{flex:1 1 150px;min-width:0}
-  .search input[type=text]{width:100%;min-height:44px;font-size:16px} /* 16px keeps iPhones from zooming the page when the box is tapped */
-  .seg{flex:1 1 auto}
-  .seg button{flex:1;min-height:38px;padding:8px 12px}
-  .legend{flex-wrap:nowrap;overflow-x:auto;padding-bottom:4px;scrollbar-width:none;-webkit-overflow-scrolling:touch}
-  .legend::-webkit-scrollbar{display:none}
-  .chip{white-space:nowrap;flex:none;min-height:38px}
-  .main{grid-template-columns:minmax(0,1fr);grid-template-rows:minmax(0,1fr);padding-bottom:calc(10px + env(safe-area-inset-bottom,0px))}
-  .mapwrap{min-height:0}
-  .reset{height:40px}
-  .maplibregl-ctrl-group button{width:40px;height:40px}
-  .panel{position:fixed;left:8px;right:8px;bottom:0;max-height:62vh;max-height:62dvh;border-radius:22px 22px 0 0;transform:translateY(105%);transition:transform .25s;z-index:30;padding-bottom:env(safe-area-inset-bottom,0px);overscroll-behavior:contain}
+  /* Phones: the header is three short rows (title + layer switch, search, area tabs) so the map gets most
+     of the screen; the region key and layer toggles fold into the map's key card. min-width:0 on the grid's
+     children lets the no-wrap chip rows scroll sideways inside their own row instead of widening the page. */
+  .app{padding-block:8px 0;padding-inline:10px;gap:8px}
+  header{gap:8px;flex-wrap:wrap}
+  header>div:first-child{flex:1 1 auto;min-width:0}
+  h1{font-size:19px}
+  .tools{display:contents}
+  .search{order:3;flex:1 1 100%;min-width:0}
+  .search input[type=text]{width:100%;min-height:42px;font-size:16px} /* 16px keeps iPhones from zooming the page when the box is tapped */
+  .seg{order:2;flex:none}
+  .seg button{min-height:34px;padding:5px 11px;font-size:13px}
+  .seg .long{display:none}
+  .seg .short{display:inline}
+  .areas{order:4}
+  .chip{white-space:nowrap;flex:none;min-height:36px}
+  .main{padding-bottom:calc(8px + env(safe-area-inset-bottom,0px))}
+  .mapwrap{min-height:0;border-radius:18px}
+  .main.drawer .maplibregl-ctrl-top-right{right:10px}
+  .reset{height:38px}
+  .maplibregl-ctrl-group button{width:38px;height:38px}
+  .key{bottom:auto;top:58px;left:10px;width:auto;max-width:calc(100% - 70px);max-height:calc(100% - 140px)}
+  .key:not(.collapsed){width:236px}
+  .panel{top:auto;left:8px;right:8px;bottom:0;width:auto;max-width:none;max-height:62vh;max-height:62dvh;border-radius:22px 22px 0 0;transform:translateY(105%);z-index:30;padding-bottom:env(safe-area-inset-bottom,0px);overscroll-behavior:contain;position:fixed}
   .panel.open{transform:none}
-  .close{display:block;width:40px;height:40px;right:10px;top:12px}
+  .close{width:40px;height:40px;right:10px;top:12px}
   .ph{padding:16px 14px 0}
-  .ph h2{font-size:22px;padding-right:44px}
+  .ph h2{font-size:22px}
   .tabs{scrollbar-width:none}
   .tabs::-webkit-scrollbar{display:none}
   .tabs button{padding:12px 12px 11px}
@@ -169,11 +190,11 @@ input:focus-visible,select:focus-visible{outline:2px solid var(--focus);outline-
   /* keep the lender disclosures visible on phones too -- just tighter (they're required on every page) */
   .legalese{font-size:11px;padding:6px 14px 8px;line-height:1.3;max-height:5.5em;overflow:auto}
   /* sits ABOVE the map-credit strip (OpenFreeMap / OSM, ~24px tall, bottom-right) instead of on top of it */
-  .legalmini{display:block;font-size:10.5px;left:8px;right:8px;bottom:32px}
+  .legalmini{left:8px;right:8px;max-width:none;bottom:32px;font-size:10.5px;white-space:normal;text-align:center;border-radius:10px}
   .zoomhint{display:none}
   .areas{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;width:100%;-webkit-overflow-scrolling:touch}
   .areas::-webkit-scrollbar{display:none}
-  .areas button{white-space:nowrap;flex:none;min-height:40px;padding:8px 14px}
+  .areas button{white-space:nowrap;flex:none;min-height:36px;padding:7px 13px}
 }
 </style>
 
@@ -190,21 +211,24 @@ input:focus-visible,select:focus-visible{outline:2px solid var(--focus);outline-
         <div class="sr" id="sr" role="listbox"></div>
       </div>
       <div class="seg" role="group" aria-label="Map layer">
-        <button id="layerHood" aria-pressed="true">Neighborhoods</button>
-        <button id="layerZip" aria-pressed="false">Zip codes</button>
+        <button id="layerHood" aria-pressed="true"><span class="long">Neighborhoods</span><span class="short">Hoods</span></button>
+        <button id="layerZip" aria-pressed="false"><span class="long">Zip codes</span><span class="short">Zips</span></button>
       </div>
     </div>
     <div class="areas" id="areas" role="group" aria-label="Area"></div>
-    <div class="legend" id="legend"></div>
   </header>
 
   <div class="main">
     <div class="mapwrap" id="mapwrap">
       <div id="map" role="application" aria-label="Interactive map"></div>
       <button class="reset" id="reset">Reset view</button>
-      <div class="zoomhint" id="zoomhint">Zoom in for streets, addresses, school names and lots</div>
-      <div class="zoomhint" id="lotshint" style="display:none;left:auto;right:12px"></div>
-      <div class="legalmini">Equal Housing Lender · Michael Addison, NMLS #603214 · The Federal Savings Bank · shapes are stylized, confirm by address</div>
+      <div class="zoomhint" id="zoomhint">Click a neighborhood for details · zoom in for streets and lots</div>
+      <div class="zoomhint" id="lotshint" style="display:none"></div>
+      <div class="key" id="key">
+        <button class="keyhead" id="keyhead" aria-expanded="true" aria-controls="legend"><span>Map key</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 15 6-6 6 6"/></svg></button>
+        <div class="legend" id="legend"></div>
+      </div>
+      <div class="legalmini"><span>Equal Housing Lender · Michael Addison, NMLS #603214 · The Federal Savings Bank · confirm boundaries by address</span><button id="aboutBtn" type="button">Sources &amp; disclosures</button></div>
     </div>
 
     <aside class="panel" id="panel" aria-live="polite">
@@ -237,6 +261,13 @@ const PARCELS_LOCAL_FILE = 'data/parcels.pmtiles';
 const PARCEL_FIELDS = 'prop_id,geo_id,legal_area,lgl_area_unit,gis_area,gis_area_unit,legal_desc,land_value,imp_value,mkt_value,situs_addr,situs_city,situs_zip,county,year_built,stat_land_use,loc_land_use,source,tax_year';
 const LOTS_MINZOOM = 15;
 
+// Region colors. data/areas_meta.json (generated, shared with the data workflows) still carries the original
+// palette, which used a brick red (#BC4B51) for Park Cities & Preston Hollow, West Plano, South Frisco,
+// Southlake, Heath and Lucas plus a terracotta and a berry -- at 30-50% opacity over a whole zoomed-in screen
+// those read as an alarm-red / pink wash. Remap them here to calm, distinct hues with no reds; any color not
+// listed passes through unchanged.
+const RECOLOR = {'#BC4B51':'#4F86C6', '#E07A5F':'#7CC3D6', '#A8577D':'#E0B13A'};
+AREA_ORDER.forEach(k=> Object.values(META.areas[k].regions).forEach(r=>{ const c=RECOLOR[String(r.color).toUpperCase()]; if(c) r.color=c; }));
 // ---------- state
 let areaKey = AREA_ORDER[0];
 let REGIONS, HOODS, ZIPS;
@@ -289,7 +320,8 @@ function pickFonts(){ // use fonts the basemap style already ships, so glyphs ar
 // light wash and the basemap streets and lot lines stay readable (a fixed 0.62 for "selected" used to sit
 // over exactly the streets and lots the click had just zoomed to).
 const opCase = (base, sel, hov) => ['case', ['boolean',['feature-state','dim'],false], 0.10, ['boolean',['feature-state','selected'],false], sel, ['boolean',['feature-state','hover'],false], hov, base];
-const FILL_OPACITY = ['interpolate',['linear'],['zoom'], 9, opCase(0.5,0.62,0.58), 13, opCase(0.32,0.5,0.45), 16, opCase(0.14,0.22,0.2), 18, opCase(0.06,0.1,0.1)];
+// Once you're down at street level (z13+) the boundary line does the work and the tint is just a hint.
+const FILL_OPACITY = ['interpolate',['linear'],['zoom'], 9, opCase(0.5,0.62,0.58), 12, opCase(0.36,0.48,0.45), 13.5, opCase(0.18,0.26,0.26), 16, opCase(0.07,0.12,0.12), 18, opCase(0.03,0.06,0.06)];
 // ---------- basemap tuning (OpenFreeMap "positron" layer ids; every change is guarded so a style update
 // that renames a layer just skips that tweak instead of breaking the page)
 function tuneBasemap(){
@@ -365,7 +397,9 @@ function addLayers(geo){
     'fill-opacity': FILL_OPACITY
   }}, beforeId);
   map.addLayer({id:'hoods-line', type:'line', source:'hoods', paint:{
-    'line-color': ['case', ['boolean',['feature-state','selected'],false], '#1F1B16', '#FFFFFF'],
+    // white seams between tinted shapes when zoomed out; at street level the tint is faint, so outlines switch
+    // to the region color so you can still see where one neighborhood ends
+    'line-color': ['step',['zoom'], ['case', ['boolean',['feature-state','selected'],false], '#1F1B16', '#FFFFFF'], 13.5, ['case', ['boolean',['feature-state','selected'],false], '#1F1B16', ['get','color']]],
     'line-width': ['interpolate',['linear'],['zoom'], 9, ['case', ['boolean',['feature-state','selected'],false], 3, ['boolean',['feature-state','hover'],false], 2.5, 1], 14, ['case', ['boolean',['feature-state','selected'],false], 4, ['boolean',['feature-state','hover'],false], 3, 2]],
     'line-opacity': ['case', ['boolean',['feature-state','dim'],false], 0.25, 0.95]
   }}, beforeId);
@@ -606,7 +640,7 @@ function wireMap(){
     const g = p.rating ? `<span style="display:inline-block;padding:1px 7px;border-radius:6px;color:#fff;background:${GRADE_COLORS[p.rating]||'#9A948B'};font-weight:800;margin-right:6px">${p.rating}</span>` : '';
     new maplibregl.Popup({offset:10, maxWidth:'260px'}).setLngLat(f.geometry.coordinates).setHTML(`${g}<b style="display:inline">${esc(p.name)}</b><small>${esc(p.district)} · ${esc(p.type)} · grades ${esc(p.grades)}${p.city?' · '+esc(p.city):''}</small>${p.rating?`<small>TEA rating ${esc(p.rating)}${p.rating_year?' ('+esc(p.rating_year)+')':''}</small>`:'<small>'+(p.type==='private'?'Private: not rated by TEA':'TEA rating not available')+'</small>'}`).addTo(map);
   });
-  map.on('zoom', ()=>{ const z=map.getZoom(); const h=document.getElementById('zoomhint'); h.style.display = z < LOTS_MINZOOM ? '' : 'none'; h.textContent = z < 12.5 ? 'Zoom in for streets, addresses, school names and lots' : 'Zoom in a little more for lot lines and sizes'; });
+  map.on('zoom', ()=>{ const z=map.getZoom(); const h=document.getElementById('zoomhint'); h.style.display = z < LOTS_MINZOOM ? '' : 'none'; h.textContent = z < 12.5 ? 'Click a neighborhood for details · zoom in for streets and lots' : 'Zoom in a little more for lot lines and sizes'; });
   map.on('moveend', ()=>{ loadLots(); });
   map.on('mousemove', 'lots-fill', e=>{ const f=e.features[0]; if(!f) return; if(hoverLot!==null && hoverLot!==f.id) map.setFeatureState({source:'lots', id:hoverLot}, {hover:false}); hoverLot=f.id; map.setFeatureState({source:'lots', id:hoverLot}, {hover:true}); map.getCanvas().style.cursor='pointer'; });
   map.on('mouseleave', 'lots-fill', ()=>{ if(hoverLot!==null) map.setFeatureState({source:'lots', id:hoverLot}, {hover:false}); hoverLot=null; map.getCanvas().style.cursor=''; });
@@ -703,8 +737,9 @@ function select(gid, fly=true){
   selected = {type:'hood', gid};
   clearZipSel();
   applyStates();
-  if(fly) flyIntoBBox(h.bbox, 15.5, {padding:{top:50,bottom:50,left:50,right:50}, maxZoom: 17});
-  renderPanel(); panel.classList.add('open');
+  if(fly) flyIntoBBox(h.bbox, 15.5, {padding:drawerPadding(50), maxZoom: 17});
+  renderPanel(); openPanel();
+  setHash(slug(h.name));
 }
 const ZIP_FILL_DEFAULT = ['case', ['boolean',['feature-state','selected'],false], '#FFE9A8', '#F7F3EA'];
 const ZIP_OPACITY_DEFAULT = ['case', ['boolean',['feature-state','selected'],false], 0.75, 0.35];
@@ -725,9 +760,9 @@ function selectZip(z, fly=true){
     // feature ids for zips are auto-assigned; use a paint filter instead of feature-state for reliability
     map.setPaintProperty('zips-fill','fill-color', ['case', ['==',['get','zip'],z], '#FFE9A8', '#F7F3EA']);
     map.setPaintProperty('zips-fill','fill-opacity', ['case', ['==',['get','zip'],z], 0.75, 0.35]);
-    if(fly){ const src = hoodsSourceData && hoodsSourceData.zips.features.find(f=>f.properties.zip===z && f.properties.area===areaKey); if(src) flyIntoBBox(geomBBox(src.geometry), 14, {maxZoom:15.5}); }
+    if(fly){ const src = hoodsSourceData && hoodsSourceData.zips.features.find(f=>f.properties.zip===z && f.properties.area===areaKey); if(src) flyIntoBBox(geomBBox(src.geometry), 14, {maxZoom:15.5, padding:drawerPadding(40)}); }
   }
-  applyStates(); renderPanel(); panel.classList.add('open');
+  applyStates(); renderPanel(); openPanel(); setHash('');
 }
 function geomBBox(g){ let b=[Infinity,Infinity,-Infinity,-Infinity]; const walk=c=>{ if(typeof c[0]==='number'){ b=[Math.min(b[0],c[0]),Math.min(b[1],c[1]),Math.max(b[2],c[0]),Math.max(b[3],c[1])]; } else c.forEach(walk); }; walk(g.coordinates); return b; }
 
@@ -752,12 +787,27 @@ function district(h){
 const panelInner = document.getElementById('panelInner');
 const panel = document.getElementById('panel');
 function esc(s){ return String(s==null?'':s).replace(/[&<>"]/g, c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c])); }
-function closePanel(){ panel.classList.remove('open'); }
+const mainEl = document.querySelector('.main');
+const isPhone = () => matchMedia('(max-width:900px)').matches;
+// the details drawer covers the right ~410px of the map on desktop (the bottom ~60% on phones), so camera
+// moves leave that strip clear and the chosen shape lands in the part of the map you can still see
+function drawerPadding(p){ return isPhone() ? {top:p, left:p, right:p, bottom: Math.round(innerHeight*0.55)} : {top:p, bottom:p, left:p, right:p+410}; }
+function openPanel(){ panel.classList.add('open'); mainEl.classList.add('drawer'); }
+function closePanel(){
+  const wasOpen = panel.classList.contains('open');
+  panel.classList.remove('open'); mainEl.classList.remove('drawer');
+  if(selected){ selected = null; clearZipSel(); applyStates(); }
+  if(wasOpen) setHash('');
+}
+function slug(n){ return String(n).toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,''); }
+// keep the address bar on the open neighborhood (maps.../#lakewood) so it can be copied and shared;
+// replaceState doesn't fire hashchange, so this never loops back into deepLink()
+function setHash(h){ try{ history.replaceState(null, '', h ? '#'+h : location.pathname+location.search); }catch(e){} }
 function renderPanel(){
   const closeBtn='<button class="close" aria-label="Close" onclick="closePanel()">×</button>';
   if(!selected){
     panel.style.setProperty('--rc','var(--accent)');
-    panelInner.innerHTML = `<div class="ph"><div class="eyebrow"><i></i>Start here</div><h2>Pick a neighborhood</h2></div><div class="body"><div class="empty"><b>${HOODS.length} neighborhoods in ${esc(META.areas[areaKey].title)}.</b>Hover to preview, click to open the profile: zip codes, schools, price tier, build activity, people and home data. Switch areas with the buttons above; a region chip zooms to that part of town. Zoom the map for streets, addresses and school names.</div></div>`;
+    panelInner.innerHTML = `<div class="ph">${closeBtn}<div class="eyebrow"><i></i>About this map</div><h2>DFW Neighborhood Atlas</h2></div><div class="body"><div class="empty" style="padding-top:8px"><b>${HOODS.length} neighborhoods in ${esc(META.areas[areaKey].title)}.</b>Dallas plus the high-end and custom-build suburbs, on a real street map. Hover to preview, click a neighborhood for zip codes, schools, price tier, build activity, people and home data. Switch areas with the tabs above; a region in the map key zooms to that part of town. Zoom in for streets, addresses, school names and lot lines.</div><p style="font-size:13px;color:var(--ink2)">The full lender disclosures and data sources are below.</p></div>`;
     return;
   }
   if(selected.type==='zip'){
@@ -941,8 +991,17 @@ document.addEventListener('click', e=>{ if(!e.target.closest('.search')) sr.clas
 q.addEventListener('keydown', e=>{ if(e.key==='Enter'){ const f=sr.querySelector('button'); if(f) f.click(); } if(e.key==='Escape'){ sr.classList.remove('open'); } });
 
 bindArea(AREA_ORDER[0], false);
+// ---------- drawer + key controls
+document.getElementById('aboutBtn').onclick = ()=>{ if(selected) closePanel(); renderPanel(); openPanel(); };
+document.addEventListener('keydown', e=>{ if(e.key==='Escape' && panel.classList.contains('open') && !e.target.closest('input')) closePanel(); });
+const keyEl = document.getElementById('key'), keyHead = document.getElementById('keyhead');
+function setKey(open){ keyEl.classList.toggle('collapsed', !open); keyHead.setAttribute('aria-expanded', String(open)); }
+keyHead.onclick = ()=> setKey(keyEl.classList.contains('collapsed'));
+setKey(!isPhone());   // phones start with the key folded so the map gets the screen
+// the map canvas only tracks window resizes by itself; this also catches the header re-wrapping
+if(window.ResizeObserver) new ResizeObserver(()=> map.resize()).observe(document.getElementById('mapwrap'));
 function deepLink(){ const hash = decodeURIComponent(location.hash.slice(1)).toLowerCase(); if(!hash) return;
-  const h = ALL_HOODS.find(x=> x.name.toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'')===hash); if(h) select(h.gid); }
+  const h = ALL_HOODS.find(x=> slug(x.name)===hash); if(h) select(h.gid); }
 window.addEventListener('hashchange', ()=>{ if(geoLoaded) deepLink(); });   // links like #lakewood work after load too, not only on first paint
 window.__atlas = {select, selectZip, bindArea, map, byGid, lotDims, lotPopupHTML, loadLots, get state(){ return {areaKey, selected, regionFilter, geoLoaded}; }};
 </script>
