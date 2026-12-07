@@ -36,10 +36,32 @@ def load_atlas():
     p = os.path.join(DATA, 'atlas.json')
     a = json.load(open(p))
     zips, names = set(), set()
+    hood_zips = {}
     for area in a['areas'].values():
         for h in area['neighborhoods']:
             zips.update(h['zips']); names.add(h['name'])
-    return zips, names
+            hood_zips.setdefault(h['name'], set()).update(h['zips'])
+    # the city each neighborhood actually sits in (from the boundary build), used to pick the right Zillow row
+    cities = {}
+    g = os.path.join(DATA, 'geo.json')
+    if os.path.exists(g):
+        for f in json.load(open(g))['hoods']['features']:
+            pr = f['properties']
+            if pr.get('city'):
+                cities.setdefault(pr['name'], set()).add(pr['city'])
+    return zips, names, hood_zips, cities
+
+# Zillow files some neighborhoods under the neighboring town (e.g. Highland Park rows carry City=University Park)
+CITY_ALIASES = [{'Highland Park', 'University Park'}]
+# a neighborhood's own ZHVI must be within this multiple of the median of its zips' ZHVI, or it is not used
+BAND = (0.4, 2.5)
+
+def city_ok(zillow_city, our_cities):
+    if not our_cities:          # no city on record for this neighborhood: can't verify, don't guess
+        return False
+    if zillow_city in our_cities:
+        return True
+    return any(zillow_city in g and our_cities & g for g in CITY_ALIASES)
 
 def month_cols(header):
     return [c for c in header if len(c) == 10 and c[4] == '-' and c[7] == '-']
@@ -57,7 +79,7 @@ def pct_change(series, months):
     a, b = series[-1 - months][1], series[-1][1]
     return (b / a - 1) * 100 if a else None
 
-def zillow(zips, names):
+def zillow(zips, names, hood_zips, cities):
     out_zip, out_hood, asof = {}, {}, None
     # ZHVI by zip
     rows = list(csv.DictReader(io.StringIO(fetch(ZILLOW['zhvi_zip']).decode('utf-8'))))
@@ -77,16 +99,31 @@ def zillow(zips, names):
             s = series_from_row(r, cols)
             if s:
                 out_zip.setdefault(z, {}).update({'zori': s[-1][1], 'zori_1y': pct_change(s, 12)})
-    # ZHVI by neighborhood (Dallas metro only)
+    # ZHVI by neighborhood (Dallas metro only).
+    # Zillow neighborhood names repeat across the metro (e.g. "Belmont" exists in Dallas and Fort Worth, "Preston
+    # Hollow" in Ennis), so a row is used only when its City matches the city our neighborhood is in. Then a
+    # sanity check against the neighborhood's own zip values drops figures that are wildly off (thin condo-only
+    # samples, mis-tagged rows); those neighborhoods fall back to zip-level figures on the page.
     rows = list(csv.DictReader(io.StringIO(fetch(ZILLOW['zhvi_hood']).decode('utf-8'))))
     cols = month_cols(rows[0].keys())
+    skipped_city, skipped_band = [], []
     for r in rows:
         if r.get('State') != 'TX' or 'Dallas' not in (r.get('Metro') or ''): continue
         n = r['RegionName']
-        if n in names:
-            s = series_from_row(r, cols)
-            if s:
-                out_hood[n] = {'zhvi': s[-1][1], 'zhvi_1y': pct_change(s, 12), 'zhvi_5y': pct_change(s, 60), 'series': s[-60:], 'city': r.get('City')}
+        if n not in names: continue
+        if not city_ok(r.get('City'), cities.get(n)):
+            skipped_city.append(f"{n} ({r.get('City')})"); continue
+        s = series_from_row(r, cols)
+        if not s: continue
+        zv = sorted(out_zip[z]['zhvi'] for z in hood_zips.get(n, ()) if out_zip.get(z, {}).get('zhvi'))
+        ref = zv[len(zv) // 2] if zv else None
+        if ref and not (BAND[0] <= s[-1][1] / ref <= BAND[1]):
+            skipped_band.append(f"{n} ${s[-1][1]:,.0f} vs zip ${ref:,.0f}"); continue
+        out_hood[n] = {'zhvi': s[-1][1], 'zhvi_1y': pct_change(s, 12), 'zhvi_5y': pct_change(s, 60), 'series': s[-60:], 'city': r.get('City')}
+    if skipped_city:
+        print(f'  skipped {len(skipped_city)} Zillow rows from another city with the same name: ' + '; '.join(skipped_city))
+    if skipped_band:
+        print(f'  skipped {len(skipped_band)} neighborhood values outside {BAND[0]}x-{BAND[1]}x of their zip (zip figures used): ' + '; '.join(skipped_band))
     return out_zip, out_hood, asof
 
 def census(zips, key):
@@ -138,9 +175,9 @@ def main():
     ap.add_argument('--census-key', default=os.environ.get('CENSUS_KEY'))
     ap.add_argument('--redfin', help='path to Redfin zip_code_market_tracker.tsv000.gz')
     a = ap.parse_args()
-    zips, names = load_atlas()
+    zips, names, hood_zips, cities = load_atlas()
     print(f'{len(zips)} zips, {len(names)} neighborhood names from atlas')
-    print('Zillow...'); zz, zh, asof = zillow(zips, names)
+    print('Zillow...'); zz, zh, asof = zillow(zips, names, hood_zips, cities)
     sources = ['Zillow Research ZHVI/ZORI']
     if a.census_key:
         print('Census...'); cz, y = census(zips, a.census_key)
