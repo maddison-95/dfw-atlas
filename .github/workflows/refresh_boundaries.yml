@@ -62,7 +62,7 @@ jobs:
           git config user.email "atlas-bot@users.noreply.github.com"
           BR="boundaries-$(date -u +%Y%m%d)"
           git checkout -b "$BR"
-          git add data/geo.json data/areas_meta.json data/atlas.json data/boundary_report.md data/boundary_report.csv index.html test_index.html 2>/dev/null || true
+          git add data/geo.json data/areas_meta.json data/atlas.json data/boundary_report.md data/boundary_report.csv index.html 2>/dev/null || true
           git diff --cached --quiet && { echo "nothing changed"; exit 0; }
           git commit -m "Rebuild neighborhood boundaries from town limits + plat records ($(date -u +%F))"
           git push -f origin "$BR"
