@@ -365,6 +365,9 @@ def plat_name(legal):
     s = re.sub(r'\b(ADDN|ADDITION|SUBD|SUBDIVISION|ESTS|ESTATES)$', lambda m: {'ADDN': 'ADDN', 'ADDITION': 'ADDN', 'SUBD': '', 'SUBDIVISION': '', 'ESTS': 'ESTATES', 'ESTATES': 'ESTATES'}[m.group(1)], s).strip()
     return s if len(s) >= 3 and not s[0].isdigit() else ''
 
+PLAT_MIN_LOTS = 25
+PLAT_JUNK = re.compile(r'^(ABS\b|A\d{3,}|PERSONAL PROPERTY|MINERAL|UTILIT|RAILROAD|R O W\b|ROW\b|COMMON AREA)|\b(SURVEY|ABSTRACT|ABST|ABS|ACRES?|UNPLATTED|TRACTS?)\b')
+
 def stage_plats(parcels_path, dry_run=False):
     from shapely.geometry import shape as shp, Point
     from shapely.ops import unary_union
@@ -483,11 +486,22 @@ def stage_plats(parcels_path, dry_run=False):
         for h in a['neighborhoods']:
             for c in (h.get('city') or '').split(' / '):
                 if c: area_of_city.setdefault(c, (area, h['region']))
-    for (city, plat), idxs in sorted(leftover.items(), key=lambda kv: -len(kv[1])):
-        if len(idxs) < 8 or city not in area_of_city: continue
+    # A plat becomes its own clickable unit only if it reads like a subdivision and has enough lots to matter.
+    # Small plats and survey/abstract/commercial records are pooled into one "other streets" unit per city,
+    # so the map still has no gaps without ~500 tiny or oddly named shapes.
+    units, pooled = [], defaultdict(list)
+    for (city, plat), idxs in leftover.items():
+        if city not in area_of_city: continue
+        if len(idxs) >= PLAT_MIN_LOTS and not PLAT_JUNK.search(plat):
+            units.append((city, plat.title().replace("'S", "'s"), idxs))
+        else:
+            pooled[city].extend(idxs)
+    for city, idxs in pooled.items():
+        if len(idxs) >= 8:
+            units.append((city, f'Other {city} streets', idxs))
+    for city, nm, idxs in sorted(units, key=lambda u: -len(u[2])):
         g = fuse(idxs); max_gid += 1; added += 1
         area, region = area_of_city[city]
-        nm = plat.title().replace("'S", "'s")
         props = {'gid': max_gid, 'id': max_gid, 'area': area, 'name': nm, 'region': region, 'zips': [], 'tier': None, 'build': None,
                  'blurb': '', 'lat': round(rep_point(g).y, 5), 'lon': round(rep_point(g).x, 5), 'sqmi': round(sqmi(g), 2), 'city': city, 'kind': 'plat', 'lots': len(idxs)}
         hoods.append({'type': 'Feature', 'id': max_gid, 'properties': props, 'geometry': round_geom(to_geojson_geom(g))})
@@ -495,7 +509,8 @@ def stage_plats(parcels_path, dry_run=False):
         meta['areas'][area]['neighborhoods'].append(mp)
         atlas['areas'][area]['neighborhoods'].append({'name': nm, 'zips': [], 'lat': props['lat'], 'lon': props['lon']})
         rows.append([area, nm, 'added from plat', city, '', round(sqmi(g), 2), '', f'{len(idxs):,} lots, no named neighborhood claimed them'])
-    log(f'  snapped {len(members)} neighborhoods to lot lines; added {added} plat units for otherwise-uncovered streets')
+    log(f'  snapped {len(members)} neighborhoods to lot lines; added {added} plat units for otherwise-uncovered streets '
+        f'(subdivisions with {PLAT_MIN_LOTS}+ lots, plus one "Other <city> streets" unit per city for the rest)')
     # sync areas_meta geometry-derived fields for snapped hoods
     by_gid = {f['properties']['gid']: f for f in hoods}
     for a in meta['areas'].values():
