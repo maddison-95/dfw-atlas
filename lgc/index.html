@@ -15,6 +15,103 @@ header,.dark{background:var(--nav);color:white}.wrap{max-width:1380px;margin:0 a
 .actions{position:sticky;bottom:0;z-index:5;background:#f3f6f7f7;padding:12px 0;box-shadow:0 -8px 14px #f3f6f7c9}.actions .flex{justify-content:flex-end}#err{scroll-margin-bottom:155px}dialog .actions{position:static;background:white;box-shadow:none}.scrollform{max-height:51vh;overflow:auto;padding:0 6px 4px 0}dialog .item{font-size:13px}input,select,textarea{scroll-margin-bottom:145px}.steps{scrollbar-width:thin}button[disabled].step{opacity:.68}
 @media (max-width:700px){.actions .flex{justify-content:space-between}.actions{gap:4px;padding:7px 0}.actions .primary{padding:10px}.actions .secondary{padding:9px}.actions .minor{padding:3px 0}dialog .actions .flex{width:auto}}
 @media print{.actions{display:none!important}.paper{font-size:11px}details.evidence{break-inside:auto}details summary{list-style:none}}
+
+.viewer{background:#e4eaee;border:1px solid #ced7de;border-radius:12px;overflow:hidden}
+.tools,.switches{display:flex;align-items:center;gap:8px;flex-wrap:wrap;padding:10px 13px;background:#fff;border-bottom:1px solid #d7dee4;font-size:13px}
+.tools strong{margin-right:auto}.tools button,.switches button{padding:8px 12px;font-size:13px}
+.switches .sel{color:white;background:#155a57}.sheets{padding:15px 0;overflow:auto}
+.sheet{margin:0 auto 18px;position:relative;background:white;box-shadow:0 2px 9px #21384727;overflow:hidden}
+.sheet:last-child{margin-bottom:0}
+.leaf{width:612px;height:792px;position:absolute;inset:0;transform-origin:0 0;background:white;color:#182531;font:10px/1.32 Arial,sans-serif;letter-spacing:0;text-align:left;overflow-wrap:anywhere;font-variant-numeric:tabular-nums;padding:42px 40px;box-sizing:border-box}
+.leaf *{box-sizing:border-box}
+.leaf svg{display:block;width:163px;height:auto}
+.leaf table{width:100%;border-collapse:collapse;table-layout:fixed;font:inherit;color:inherit}
+.leaf td{vertical-align:top;text-align:left;padding:4px 3px;border-bottom:.7px solid #bacbd9;line-height:1.23}
+.leaf .end{text-align:right}.leaf .headtr{font-weight:bold;background:#edf1f4}
+.leaf .r{display:flex;justify-content:space-between;gap:12px}.leaf .half{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.leaf .foot{position:absolute;bottom:26px;left:40px;right:40px;font-size:8px;color:#546476}
+.leaf .dim{font-size:8.3px;line-height:1.3;color:#53677c}
+.leaf .dt{font-size:12px;font-weight:800;margin:13px 0 5px}
+.leaf .legalnote{padding-top:6px;border-top:1px solid #bdcbd7;font-size:7.3px}
+.snap{padding:30px 40px;font-family:Calibri,Arial,sans-serif;font-size:10px;line-height:1.26}
+.snap .mast{background:#0a1116;color:#fff;padding:7px 11px;font-size:13px;letter-spacing:.9px;align-items:center}
+.snap .mast span{font-size:8.5px;letter-spacing:0}
+.snap .addr{font-size:20px;font-weight:bold;margin-bottom:2px}
+.snap .hero{font:15px/1.24 Cambria,Georgia,serif;margin:8px 0;padding-top:8px;border-top:1.3px solid #142331}
+.snap .strip{display:grid;grid-template-columns:repeat(5,1fr);border-block:1px solid #becdd9}
+.snap .strip>div{padding:6px 7px;border-left:1px solid #becdd9}.snap .strip>div:first-child{border:0;padding-left:0}
+.snap .strip b{display:block;font-size:13px;margin:3px 0}
+.snap td:first-child{padding-left:0}.snap td:last-child{padding-right:0}
+.snap .amount td:last-child{text-align:right;white-space:nowrap;font-weight:bold}
+.snap .amount tr.sum,.snap .amount tr.gain{background:#edf3f7;font-weight:bold}
+.snap .amount .gain{background:#e5f4e9;font-size:11px}.snap .gain td:last-child{color:#067333}
+.snap .sum td,.snap .gain td{padding:6px}
+.snap .amberbox{background:#fff5e6;border-left:2px solid #db8420;padding:9px;margin-top:12px;font-size:9.5px}
+.snap .amberbox td{border-color:#eed6af}.snap .amberbox td:first-child{color:#914f04;font-weight:bold}
+.snap .flow{display:flex;gap:2px;height:18px;margin:4px 0 7px}
+.flow>div{border-radius:3px;color:white;overflow:hidden;white-space:nowrap;font-size:9px;font-weight:bold;line-height:18px;text-indent:6px}
+.snap .drawchart{display:flex;align-items:end;height:75px;gap:2px;border-bottom:1px solid #94aaba;margin:7px 0 4px}
+.snap .drawchart div{background:#2e6db4;flex:1;border-radius:2px 2px 0 0}
+.snap .line{padding:5px 0;border-bottom:.7px solid #c1cfdb}
+.snap .timeline{display:grid;grid-template-columns:repeat(5,1fr);gap:6px}
+.timeline>div{border-top:2px solid #c4d2de;padding-top:4px}.timeline b{display:block;margin:3px 0}
+.term{padding:55px 64px 36px 84px;color:#070707;font:10px/1.22 Calibri,Arial,sans-serif}
+.term .ts{width:409px}.term td{border:0;padding:.6px 0;line-height:1.18}
+.term td:first-child{font-weight:bold;padding-right:5px}
+.term .prose{font-size:10px;width:335px;line-height:1.29}
+.term .prose td{padding:2px 0 23px;line-height:1.28}
+.term .rule{height:2px;background:black;margin:21px 0 12px -33px;width:414px}
+.term .signline{border-top:1px solid;margin:5px 0 21px;width:205px;font-size:9px;padding-top:4px}
+.term .foot{left:84px;right:64px}
+.pack{padding:36px 54px;color:#111;font-size:10px;line-height:1.4}
+.pack .blue{font-size:18px;font-weight:bold;color:#4292d2;border-bottom:2px solid #4292d2;padding-bottom:3px;margin-bottom:9px}
+.pack .bigblue{color:#4292d2;font-weight:bold;font-size:19px;margin:4px 0 18px;line-height:1.2}
+.pack .subblue{color:#4292d2;font-size:14px;font-weight:bold;padding:3px 0;margin:19px 0 5px}
+.pack .band{background:#2a608c;color:white;font-weight:bold;padding:5px 12px;font-size:11px;margin:11px 0 2px}
+.pack .cells{display:flex;gap:6px;margin-top:4px;font-size:9.4px}
+.pack .pair{flex:1;display:flex;border:.7px solid #bbb;min-height:20px}
+.pack .pair>*{padding:3px 6px;display:flex;align-items:center}
+.pack .pair b{background:#f1f1f1;width:34%;border-right:.7px solid #bbb}
+.pack .pair span{flex:1;color:#163e67}.pack .cells.duo b{width:46%}
+.pack .boxes{margin-bottom:6px}.pack .boxes .pair{border:0}.pack .boxes b{background:none;border:none;padding:1px 0;width:38%}
+.pack .boxes span{border:1px solid black;padding:2px 5px}
+.pack .projects td{border:1px solid #bfc5cb;height:20px;font-size:9.2px}
+.pack .projects tr:first-child{background:#2a608c;color:#fff;font-weight:bold}
+.pack .signrow{display:grid;grid-template-columns:2fr 1fr;gap:24px;margin:34px 65px 0 0}.pack .signrow div{border-bottom:1px solid;padding:5px 0;color:#24486a}
+.pack .foot{text-align:center;font-style:italic}
+.xls{color:#000;font:9px Arial,sans-serif;padding:35px 28px}
+.xls td{border:1px solid black;padding:2px 3px;vertical-align:middle;line-height:1.05;height:14px}
+.xls .green,.xls .green td,.xls td.gr{background:#00ff00;text-align:center;font-weight:bold}.xls .high td{background:#ffff00;font-weight:bold}
+.xls .gaps{margin:12px 0}.xls .cent{text-align:center}
+.xls .bud td{height:10px;font-size:8px;padding:1px 3px;border-block-color:#999}
+.xls .bud td:nth-child(n+3){text-align:right}.xls .bud td:nth-child(3){background:#deebf6}
+.xls .bud .group td{background:#d9d9d9;font-weight:bold}
+.xls .bud tr:first-child td{font-weight:bold;text-align:center;height:19px}
+.legal .leaf{height:1008px}.widepage .leaf{width:1008px;height:612px}
+.summ{padding:59px 54px;font:10px/1.3 Arial,sans-serif}
+.summ .dt{color:#296758;font-size:11px}.summ td{padding:5px 6px}
+.summ .foot{left:54px;right:54px;bottom:34px}.summ .bold td:first-child{font-weight:bold}
+#reader{position:fixed;inset:0;background:#e4eaee;z-index:350;overflow:auto;overscroll-behavior:contain}
+#reader .topdoc{position:sticky;top:0;background:white;z-index:1;box-shadow:0 2px 6px #0001}
+#reader .tools,#reader .switches{max-width:1090px;margin:auto}
+body.reading{overflow:hidden}
+@media print{
+@page lgcLetter{size:letter;margin:0}
+@page lgcLegal{size:legal;margin:0}
+@page lgcWide{size:legal landscape;margin:0}
+body.reading{overflow:visible}
+body.reading> :not(#reader),body:has(.viewer) #main>:not(.viewer),.topdoc,.tools,.switches{display:none!important}
+#reader,.viewer,.sheets,body:has(.viewer) #main,body:has(.viewer) .wrap,body:has(.viewer) .shell{display:block;position:static;overflow:visible;background:white;margin:0;padding:0;border:0;border-radius:0;max-width:none}
+.sheet{page:lgcLetter;width:8.5in!important;height:11in!important;margin:0;break-inside:avoid;break-after:page;box-shadow:none;print-color-adjust:exact;-webkit-print-color-adjust:exact}
+.sheet:last-child{break-after:auto}.sheet.legal{page:lgcLegal;height:14in!important}.sheet.widepage{page:lgcWide;width:14in!important;height:8.5in!important}
+.leaf{transform:scale(1.33332)!important}
+}
+
+.term .ts td:first-child{font-size:9.5px;padding-right:2px}
+.sched table:last-of-type td{height:18px}
+.sched table:last-of-type tr:not(.headtr) td:is(:nth-child(2),:nth-child(3)){background:#dae6f4}
+.sched table:last-of-type tr.headtr:not(:first-child) td{background:#c8c8c8}
+@media(max-width:780px){#reader .switches{flex-wrap:nowrap;overflow:auto}#reader .switches button{flex:none}#reader .tools strong{width:100%}#reader .tools{gap:5px;padding:6px 10px}#reader .switches{padding:6px 10px}#reader .tools button:last-child{margin-left:auto}}
 </style></head>
 <body><header><div class="wrap bar"><div class="brand"><svg width="570" height="119" viewBox="0 0 570 119" fill="none" xmlns="http://www.w3.org/2000/svg">
 <path fill-rule="evenodd" clip-rule="evenodd" d="M320.74 61.1987L303.16 34.3887H313.38L325.45 53.4787L320.74 61.1987Z" fill="white"/>
@@ -110,7 +207,7 @@ function advance(){
 if(!ok())return;
 if(step===0)next('Quick profile saved');
 else if(step===1){let r=issues(calc());if(r.length)return error(r.join(' '));next('Selected '+(mezz()?'senior and mezz':'senior only'))}
-else if(step===2){if(through<2)shown={...calc(),rev};next(isTpo()?'Broker routed file to Michael and analyst':'Sponsor and builder tasks opened')}
+else if(step===2){if(through<2)shown={...calc(),rev,snapshot:snapPages()};next(isTpo()?'Broker routed file to Michael and analyst':'Sponsor and builder tasks opened')}
 else if(step===3){if(a.exit!=='Build and sell')return error('Personal use falls outside this business-purpose example. Select Build and sell for this walkthrough.');if(Math.abs(a.share+a.other-100)>.00001)return error('Ownership must add up to 100%.');if(a.signer.trim().toLowerCase()===a.owner.trim().toLowerCase())return error('Enter two distinct member names.');if(owned()?a.prior>a.lot:a.deposit>a.lot)return error('Prior investment cannot exceed the modeled lot basis.');if(!all(sDocs()))return error('Use the sample records button to complete the sponsor evidence.');next('Sponsor application signed in demo by '+a.signer)}
 else if(step===4){if(!all(cDocs()))return error('Complete the builder evidence using the sample packet.');next('Builder packet attested in demo by '+builder())}
 else if(step===5){let r=issues(current(),true);if(r.length)return error(r.join(' '));if(through<5&&rev===shown.rev&&(a.pool||a.build!==a.months))rev++;next('Parties confirmed budget and updated sizing')}
@@ -136,9 +233,6 @@ return '<div class="two">'+structure(b,0)+structure(m,1)+'</div>'+note('Adding '
 function sizing(){return intro('How much cash does the sponsor need?','Compare the same project with and without mezzanine financing. Select a column to carry that option forward.')+
 '<div id="live">'+sizingLive()+'</div><div class="block">'+card('Pricing and assumptions','<div class="three">'+field('rate','Senior annual rate (%)','number',5,18)+field('points','Origination (%)','number',0,5)+field('mezz','Mezz alternative','cash',10000,1000000)+'</div>'+more('Edit timing, closing costs and experience','<div class="mt">'+fields(field('months','Build months','number',1,24),field('sell','Sale months','number',1,12),field('settle','Other closing costs','cash',0,500000),pick('tier','Developer history',[seed.tier,'Limited • lower limits']),isTpo()?field('broker','Broker fee','cash',0,250000):'')+'</div>')+
 more('How the illustration works','<p>Construction-only model for a senior loan below $6M. Senior equals the lowest of the cost, value and combined limits. The cost limit includes financed fees and reserve, solved before rounding the loan down. The $1,995 processing fee is separate. The budget includes contingency once.</p><p>Full-balance reserve estimate = senior × annual rate × project months ÷ 12. Actual draws may reduce interest. Assume a cash sale after construction, 7% selling costs and no additional taxes or overhead. Return on cash = projected profit ÷ all sponsor equity.</p><p>Illustrative mezz tier I assumes at least 50% cash in the equity layer, 2% setup plus $500, 16% simple annual interest until modeled sale and no exit fee. Below-sheet pricing needs review. Sample assumptions only. Confirm current rules before live use.</p>'))+'</div>'+actions('Preview Loan Snapshot →')+guide('Switch between the two structures or change the sale price. Watch which guideline becomes the constraint.')}
-function snapshot(){let x=calc();return intro('Show the sponsor the numbers','Review the selected structure before opening an application. This one-page estimate is preliminary.')+'<div class="paper"><div class="key"><span class="label">Cedar House &nbsp; / &nbsp; '+(shown&&through>=2?'CH-027 / V'+shown.rev:edition())+'</span><span class="stamp">Preliminary · Demo</span></div><div class="paperTitle">Loan Snapshot</div><p>'+esc(a.address)+' &nbsp; / &nbsp; '+esc(a.entity)+'</p>'+kpis([['Senior financing',usd(x.s)],['Sponsor equity',usd(x.equity),'Before verified deposits'],['Estimated profit',usd(x.profit),'After modeled financing costs']])+'<div class="two"><div><h3>Funding</h3>'+item('Land & construction',usd(a.lot+x.budget))+item('Fees and closing costs',usd(x.total-a.lot-x.budget-x.reserve))+(isTpo()?item('Broker fee included',usd(x.broker)):'')+item('Interest reserve',usd(x.reserve))+item('Total project cost',usd(x.total),'total')+item('Mezz financing',usd(x.m))+item('Senior terms',a.rate+'% • '+a.points+' pts • 12 mo')+'</div><div><h3>Sale economics</h3>'+item('Expected sale',usd(a.sale))+item('Selling costs',usd(x.selling))+item('Mezz interest',usd(x.mezzInt))+item('Profit margin',pct(x.profit/a.sale))+item('Return on cash',pct(x.profit/x.equity))+item('Time to sale',x.duration+' months')+'</div></div>'+
-note((x.m?'Mezz assumes 16% simple interest with '+usd(x.setup)+' setup included in cost. ':'')+'The cash due at closing will reflect verified deposits and prior investment. Estimates assume a full-balance interest reserve. Subject to review.')+hr+'<b>Prepared by Michael Addison</b><p class="sub">Fictional project for demonstration. No commitment to lend.</p></div>'+
-(isTpo()?note('Starting applications routes this broker file to Michael and the assigned analyst with the scenario, source and fee intact.'):'')+actions(isTpo()?'Route & start applications →':'Start applications →','advance()',printBtn())}
 function sDocs(){return [['entityDocs','Entity and signing authority','Formation, tax ID evidence and operating agreement'],['landDocs',owned()?'Settlement and payoff evidence':'Contract, amendments and deposit','Lot basis and investment documentation'],['financial','Company financials','Two years of returns, current P&L and balance sheet'],['personal','Private guarantor records','Personal financial statements, returns, assets and credit authorizations']]}
 function cDocs(){return [['builderDocs',self()?'Spec builder validation':'Fee builder validation',self()?'Spec authorization, comparable work and financials':'Business credit only. No personal credit authorization.'],['credentials','Credentials and WIP','Current insurance, applicable license and bond, active jobs'],['contractDocs',self()?'Plans and specifications':'Executed contract, plans and specs','Scope, allowances, site plan and permit timeline'],['estimate','Budget and schedule','Cost codes, construction notes and trade dates']]}
 function reviews(){return [['review','BP Management / Credit','Record the simulated review of the full package.'],...(mezz()?[['mezzOk','Mezz committee preflight','Review financials, budget, pro forma, comps and plans.']]:[]),...(a.rate<10||a.points<2.25?[['priceOk','Pricing exception','Record a simulated below-sheet decision.']]:[]),...(a.permit==='Pending'?[['permitOk','Permit timing exception','Track the permit before draws and reserve disbursement.']]:[]),...(current().budget!==shown.budget||a.build!==a.months?[['reprice','Updated structure','Sponsor confirms the revised cost, timing and equity.']]:[])]}
@@ -163,13 +257,6 @@ function story(x){return esc(a.entity)+' plans to build and sell a '+nf(a.area)+
 function preflight(){let x=current();return intro('Review the case for credit','Sales edits the project narrative. Legacy records the required decisions before a term sheet can be issued.')+cols(card('Preflight summary','<p>'+story(x)+'</p>'+hr+item('Guarantors',[a.share>=20?a.signer:'',a.other>=20?a.owner:''].filter(Boolean).join(', '))+item('Source',a.channel)+item('Senior / mezz',usd(x.s)+' / '+usd(x.m))+item('Cash due',usd(x.due))+item('LTC / LTV / combined',pct(x.s/x.total)+' / '+pct(x.s/a.sale)+' / '+pct((x.s+x.m)/a.sale))+item('Margin after financing',pct(x.profit/a.sale))+item('Reserve',usd(x.reserve))+item('Permit',a.permit)+'<label class="mt">Sales notes<textarea autocomplete="off" required name="comment" oninput="changeField(this)" maxlength="600">'+esc(a.comment)+'</textarea></label>'+more('Review the credit calculation',math(x))),
 checklist(reviews(),'Required decisions','Simulate required reviews','fillSample(reviews())')+card('Review history',historyList()))+actions('Generate term sheet →')+guide('Leave a review unchecked to see the issuance control. Simulated reviews authorize the next step in the demo only.')}
 function historyList(){return more('Open activity log',events.map(v=>'<div class="item">'+esc(v)+'</div>').join(''))}
-function terms(){let x=current(),status=a.signed?'Accepted':a.issued?'Issued for signature':'Draft for review';return intro('Review and sign the term sheet','Legacy issues the reviewed version. Then switch to the sponsor to simulate acceptance.')+
-'<article class="paper"><div class="key"><span class="label">Legacy Group Capital &nbsp; / &nbsp; '+edition()+'</span><span class="stamp">Demo only · '+status+'</span></div><div class="paperTitle">Construction loan term sheet</div><p>'+esc(a.entity)+' &nbsp; / &nbsp; '+esc(a.address)+'</p>'+
-kpis([['Senior commitment',usd(x.s)],['Mezzanine',usd(x.m)],['Sponsor cash due',usd(x.due)]])+
-'<div class="two"><div><h3>Facility and pricing</h3>'+item('Senior rate',a.rate+'% annual')+item('Senior maturity','12 months from close')+item('Origination',a.points+'% / '+usd(x.fee))+item('Reserve',usd(x.reserve))+item('Processing',usd(1995))+item('Other closing fees',usd(a.settle))+(x.broker?item('Broker fee',usd(x.broker)):'')+(x.m?item('Mezz terms','16% simple • 18 months')+item('Setup / exit fee',usd(x.setup)+' / $0')+item('Mezz interest at sale',usd(x.mezzInt)):'')+'</div><div><h3>Project and collateral</h3>'+item(owned()?'Lot payoff':'Lot purchase',usd(owned()?a.lot-a.prior:a.lot))+item('Construction holdback',usd(x.budget))+item('Sponsor equity',usd(x.equity))+item(owned()?'Already invested':'Deposit credited',usd(x.invested))+item('Guarantors',[a.share>=20?a.signer:'',a.other>=20?a.owner:''].filter(Boolean).join(', '))+item('Security',x.m?'First and second liens':'First lien')+item('Repayment','Sale proceeds')+'</div></div>'+
-note('Proceeds fund the lot, construction and approved costs. Subject to final underwriting, satisfactory appraisal, title, insurance and verification of equity. '+(a.permit==='Pending'?'Permit required before draws and reserve disbursements. ':'')+'Illustrative terms only. No commitment or enforceable signature.')+
-'<div class="mt">'+(a.signed?'<div class="signature">'+esc(a.signer)+'</div><small>Simulated acceptance for '+esc(a.entity)+' · '+edition()+'</small>':a.issued?'<b>Awaiting '+esc(a.signer)+'</b> · Authorized signer for '+esc(a.entity):'<b>Prepared for authorized Legacy review</b>')+'</div></article>'+
-actions(a.signed?'Open processing file →':a.issued?'Simulate sponsor signature →':'Issue sample terms →','advance()',printBtn())+guide('Issue, sign and open processing in sequence. An earlier change reopens review and invalidates this version’s signature.')}
 function processing(){let x=current();return intro('Hand the signed file to processing','The processor receives the selected terms, applications and evidence together. Complete the orders and resolve any missing documents.')+
 cols(card('Closing instructions',fields(field('keeper','Escrow officer'),field('title','Title company'),field('insurance','Insurance agent'),field('close','Target close','date'))+hr+item('Accepted terms',edition())+item('Appraisal type','As-built with as-is lot comment')+item('Permit follow-up',a.permit==='Pending'?'Prior to draws':'Issued')+item('Construction budget',usd(x.budget))+item('Budget owner',builder())+item('Sales team','Michael + assigned analyst')+more('Documents from the applications',packet(x))),
 checklist(pDocs(),'Processing tasks','Use sample reports','fillSample(pDocs())')+card('Preliminary title',check('titleOk','Title received','The preliminary report is in the file.')+(!a.titleOk?check('exception','Simulate Management permission','Allow submission with title still open. Processing remains responsible.')+note(a.exception?'Title remains an open condition.':'Underwriting submission is on hold.','warn'):note('Report included in the underwriting package.','good'))))+
@@ -188,7 +275,7 @@ function underwriting(){let x=current();return intro(a.submitted?'Received by un
 '<p>'+story(x)+'</p><div class="mt"><b>Sales notes</b><p>'+esc(a.comment)+'</p></div>'+
 note((a.titleOk?'Title received.':'Title still outstanding. Management permitted submission. '+esc(a.keeper)+' to follow up before close.')+' '+(a.permit==='Pending'?'Track permit before draws. ':'')+'Appraisal review pending. Target close '+esc(a.close)+'.',a.titleOk?'good':'warn')+
 '<div class="mt"><h3>File index</h3>'+packet(x)+'</div><div class="noprint">'+historyList()+'</div></article>'+
-(a.submitted?actions('Restart walkthrough','restart()',printBtn()):actions('Submit to underwriting →','advance()',printBtn()))}
+(a.submitted?actions('Restart walkthrough','restart()',btn('View summary',"readDoc('summary','summary terms')",'secondary')):actions('Submit to underwriting →','advance()',btn('Preview summary',"readDoc('summary','summary terms')",'secondary')))}
 function mainButton(caption,fn,off){
 if(step===3&&!all(sDocs()))return btn('Load sponsor records','loadNext(sDocs())');
 if(step===4&&!all(cDocs()))return btn('Load contractor records','loadNext(cDocs())');
@@ -197,17 +284,208 @@ if(step===8&&!all(pDocs()))return btn('Load sample reports','loadNext(pDocs())')
 if(step===8&&!a.titleOk&&!a.exception)return btn('Receive sample title','loadNext([["titleOk"]])');
 return btn(caption,fn,'primary',off)}
 function loadNext(arr){if(!ok())return;fillSample(arr);let info=$('main').querySelector('.card .badge');if(info)info.scrollIntoView({block:'center'})}
-function formPreview(which){
-let x=calc(),content='';
-if(which===1){
-content='<p>Simulated sponsor file · Private financial exhibits are separate from the company application.</p><div class="scrollform"><h3>Business purpose application</h3>'+item('Applicant',a.entity)+item('Purpose',a.exit)+item('Legal structure',a.company)+item('Managing member',a.signer+' • '+a.share+'%')+item('Additional owner',a.owner+' • '+a.other+'%')+item('Lot',a.acq)+item('Project funds available',usd(a.cash))+item('Prior funds',usd(x.invested))+item('Additional cash needed',usd(x.due))+hr+
-'<h3>Sample PFS · '+esc(a.signer)+'</h3><p class="sub">Restricted demonstration of a guarantor schedule. The example balances below are illustrative and independent of the company’s funds.</p>'+item('Cash and investments','$510,000')+item('Real estate','$2,700,000')+item('Other assets','$150,000')+item('Debt and liabilities','$1,400,000')+item('Net worth','$1,960,000','total')+item('Status',a.personal?'Private file received':'Sample draft')+'</div>'
-}else{
-let amt=a.budget,hard=Math.round(amt*.74),site=Math.round(amt*.08),cont=Math.round(amt*.03),jobs='';
-for(let n=0;n<Math.min(4,a.jobs);n++)jobs+=item(['Juniper Court','Lakeview House','Ridgeline','Orchard Lane'][n],['84% • $240K remaining','70% • $540K remaining','42% • $928K remaining','15% • $1.7M remaining'][n]);
-content='<p>'+esc(builder())+' · '+(self()?'Spec validation':'Fee builder validation')+'</p><div class="scrollform"><h3>Work in progress</h3>'+item('Active jobs',a.jobs)+jobs+(a.jobs>4?item('Additional jobs',a.jobs-4):'')+hr+'<h3>Builder budget intake</h3>'+item('Site and general conditions',usd(site))+item('Vertical construction',usd(hard))+item('Other costs and fees',usd(amt-site-hard-cont))+item('Contingency inside base',usd(cont))+item('Pool / amenities',usd(a.pool))+item('Total budget',usd(amt+a.pool),'total')+hr+'<h3>Project schedule</h3>'+item('Permit',a.permit)+item('Construction',a.build+' months')+item('Time to sale',a.sell+' months')+item('Total duration',(a.build+a.sell)+' months')+'<p class="sub">Fictional WIP entries and sample cost allocation. The base budget already includes the illustrated contingency.</p></div>'
+
+
+const logo=()=>document.querySelector('.brand svg').outerHTML.replace(/fill="white"/g,'fill="#050505"'),
+docDate='December 17, 2026',ds='12/17/2026',
+guars=()=>[a.share>=20?a.signer:'',a.other>=20?a.owner:''].filter(Boolean).map(esc).join(' &amp; '),
+repeat=(n,f)=>Array.from({length:n},(_,i)=>f(i)).join(''),
+pg=(cls,body,foot='',size='')=>`<div class="sheet ${size}"><div class="leaf ${cls}"><div class="matter">${body}</div><div class="foot">${foot}</div></div></div>`,
+row=(l,r)=>`<div class="r"><div>${l}</div><div class="end">${r}</div></div>`,
+half=(l,r)=>`<div class="half"><div>${l}</div><div>${r}</div></div>`,
+dim=v=>`<div class="dim">${v}</div>`,dt=v=>`<div class="dt">${v}</div>`,
+tbl=(widths,rows,cls='')=>`<table class="${cls}"><colgroup>${widths.map(w=>`<col style="width:${w}%">`).join('')}</colgroup>${rows.filter(Boolean).map(r=>`<tr class="${r.c||''}">${r.map(v=>`<td>${v??''}</td>`).join('')}</tr>`).join('')}</table>`,
+trc=(c,...v)=>Object.assign(v,{c}),head=(...v)=>trc('headtr',...v),
+foot=(title,n,total)=>row('DEMO ONLY &nbsp; • &nbsp; '+title+' &nbsp; | &nbsp; '+edition(),'Page '+n+' of '+total),
+blankRows=(n,m)=>Array.from({length:n},()=>Array(m).fill('')),
+loanRate=()=>a.rate.toFixed(2)+'%',feeRate=()=>a.points.toFixed(2)+'%';
+function snapPages(revised=false){
+ if(!revised&&through>=2&&shown?.snapshot)return shown.snapshot;
+ const x=revised?current():calc(),id=revised?(step===5&&through<5&&shown.rev===rev&&(a.pool||a.build!==a.months)?'CH-027 / V'+(rev+1)+' draft':edition()):(shown&&through>=2?'CH-027 / V'+shown.rev:edition()),addr=a.address.split(','),debt=x.m+x.mezzInt,net=a.sale-x.s-x.selling-debt,
+ colors=['#2b6bb5','#dc8a22','#12998c'], dot=(i,v)=>`<span style="color:${colors[i]}">■</span> &nbsp;${v}`,
+ amt=r=>tbl([66,34],r,'amount'),metric=(l,v,d)=>`<div>${dim(l)}<b>${v}</b>${dim(d)}</div>`,
+ footer=n=>`<div class="legalnote">Fictional project for discussion only. This snapshot is an estimate, not a commitment or guarantee. All figures are subject to review, appraisal and final approval. ${n===2?'The reserve assumes the full loan balance for the modeled period. Actual draws and interest may vary.':''}<div style="margin-top:5px">${row('Michael Addison &nbsp; | &nbsp; '+id+' &nbsp; • &nbsp; '+(revised?'Revised bid':'Original estimate'),'Page '+n+' of 2')}</div></div>`;
+ let one=`<div class="r mast"><b>LOAN SNAPSHOT</b><span>Preliminary numbers for discussion. Not a term sheet.</span></div><div style="margin-top:8px">`+
+ row(`<div class="addr">${esc(addr[0])}</div>${dim(esc(addr.slice(1).join(',').trim()))}<div style="margin-top:6px">Prepared for <b>${esc(a.entity)}</b></div>${dim('1 spec home · '+nf(a.area)+' sq ft · '+esc(builder()))}`,`<b style="font-size:12px;color:#2671bd">Legacy Group Capital</b>${dim('Spec construction loan')}<br>${dim(docDate)}<b>Prepared by Michael Addison</b>`)+
+ `</div><div class="hero">A <b>${usd(x.s)}</b> construction loan ${x.m?'and a <b>'+usd(x.m)+'</b> mezzanine loan ':''}fund the ${owned()?'lot payoff':'land purchase'} and build. You bring <b>${usd(x.due)}</b> to closing.</div>
+ <div class="strip">${metric('Interest rate',loanRate(),'Interest only on the amount drawn')+metric('Loan fee',feeRate(),usd(x.fee)+', built into the loan')+metric('Term','12 months',x.build+' to build, '+a.sell+' to sell')+metric('Monthly payments','None projected','Paid from the interest reserve')+metric('Projected profit','<span style="color:#087639">'+usd(x.profit)+'</span>',pct(x.profit/a.sale)+' of the sale price after costs')}</div>`+
+ dt('How the project is paid for')+`<div class="flow">${[x.s,x.m,x.equity].map((v,i)=>v?`<div style="background:${colors[i]};width:${100*v/x.total}%">${i?'':'Legacy Group Capital construction loan &nbsp; '+usd(v)}</div>`:'').join('')}</div>`+
+ half('<b>What it costs</b>'+amt([
+ ['Lot'+dim(usd(x.invested)+(owned()?' invested in land':' deposit already paid')),usd(a.lot)],['Construction budget',usd(x.budget)],['Interest reserve',usd(x.reserve)],['Loan fee, '+feeRate(),usd(x.fee)],['Closing costs, estimated'+dim('Includes $1,995 processing'),usd(a.settle+1995)],x.broker&&['Broker fee',usd(x.broker)],x.m&&['Mezzanine setup',usd(x.setup)],trc('sum','Total project cost',usd(x.total))])+
+ `<div class="amberbox"><b style="font-size:12px">${x.m?'The mezzanine loan, in plain terms':'Your equity, in plain terms'}</b><div style="margin:5px 0">${x.m?'A second loan covers part of your equity requirement. It sits behind the construction loan.':'Your cash covers the difference between project costs and the senior loan.'}</div>`+
+ tbl([26,74],x.m?[['Interest','16% per year. About '+usd(x.mezzInt)+' over '+x.duration+' months.'],['Security','Second lien on the property.'],['Payments','Interest accrues until sale or payoff.'],['Setup',usd(x.setup)+' included in project cost.'],['Other costs','No exit fee or profit share modeled.'],['Approval','Separate mezzanine review required.']]:[['Equity',usd(x.equity)+' total sponsor funding.'],['Credit',usd(x.invested)+' already invested.'],['At closing',usd(x.due)+' additional cash.'],['Cost limit',pct(x.ltc)+' of eligible project cost.'],['Value limit',pct(x.ltv)+' of estimated sale value.'],['Loan size',x.limit+' sets the senior amount.']])+'</div>',
+ '<b>Where the money comes from</b>'+amt([[dot(0,'Legacy construction loan')+dim('First lien, '+loanRate()),usd(x.s)],x.m&&[dot(1,'Legacy mezzanine loan')+dim('16%, repaid at sale'),usd(x.m)],[dot(2,'Your cash at closing'),usd(x.due)],[dot(2,owned()?'Equity in land':'Earnest money paid'),usd(x.invested)],trc('sum','Total',usd(x.total))])+
+ dt('What you could make')+amt([['Sale price',usd(a.sale)],['Selling costs, 7%',usd(-x.selling)],['Pay off the construction loan',usd(-x.s)],x.m&&['Pay off mezzanine + interest',usd(-debt)],['<b>Left for you at the sale</b>',usd(net)],['Less your cash invested'+dim('Including '+usd(x.invested)+' already paid'),usd(-x.equity)],trc('gain','Projected profit',usd(x.profit))])+
+ dim('Return on sponsor cash of '+pct(x.profit/x.equity)+'. Each $100,000 change in sale price moves profit by $93,000 at the same loan size. A further month at full draw adds about '+usd(x.s*a.rate/1200+x.m*.16/12)+' in interest.'));
+ let two=row(`<b style="font-size:12px">${esc(addr[0])}</b> &nbsp; Loan snapshot, continued`,docDate)+`<div style="border-bottom:1px solid;margin-top:7px"></div>`+
+ half(dt('How the loan works during the build')+'<b>Projected loan balance, month by month</b><br><br>'+dim(row('At closing<br><b>'+usd(x.day)+'</b>','Fully drawn by month '+x.build+'<br><b>'+usd(x.s)+'</b>'))+
+ `<div class="drawchart">${repeat(x.duration+1,i=>`<div style="height:${100*(x.day+x.budget*Math.min(1,i/x.build))/x.s}%"></div>`)}</div>`+dim(row('0 &nbsp; · &nbsp; Build, '+x.build+' months','Sell, '+a.sell+' months'))+
+ [usd(x.day)+' is the initial senior allocation. Your equity and any mezzanine funds cover the balance of upfront costs.',usd(x.budget)+' is held back for construction draws as work is completed and inspected.',usd(x.reserve)+' is reserved for interest, assuming a full draw over '+x.duration+' months.','Interest runs from about '+usd(x.day*a.rate/1200)+' per month at closing to '+usd(x.s*a.rate/1200)+' at full draw. The chart assumes even draws.'].map(v=>`<div class="line">${v}</div>`).join(''),
+ dt('Terms at a glance')+tbl([35,65],[['Lender','Legacy Group Capital'],['Loan','Spec construction, first lien'],['Loan amount',usd(x.s)],x.m&&['Mezzanine',usd(x.m)+' at 16%, repaid at sale'],['Interest rate',loanRate()+' interest only'],['Loan fee',feeRate()+' ('+usd(x.fee)+')'],['Term','12 months'],['Extension','Subject to review'],['Paying off early','No penalty modeled'],['Repayment','Sale proceeds or at maturity'],['Guarantee',guars()],['Appraisal and credit','Ordered by Legacy']]))+
+ dt('What happens next')+`<div class="timeline">${[['Snapshot','Review costs, debt and cash.'],[x.m?'Mezzanine review':'Project review','Submit applications, plans and budget.'],['Term sheet','Review and sign the proposed terms.'],['Underwriting','Verify collateral and financials.'],['Closing','Bring '+usd(x.due)+' to closing.']].map(([l,v],i)=>`<div>${dim('Step '+(i+1))}<b>${l}</b>${dim(v)}</div>`).join('')}</div><br>`+
+ dt('What we need from you')+half(...[['First, for project review','Personal financial statements','Construction budget','Plans and specifications','Project schedule'],['Then, for underwriting','Two years of tax returns','Year-to-date P&L and balance sheet','Recent bank statements','Builder résumé and active work','Permit timeline','Insurance contact',owned()?'Settlement and payoff statement':'Purchase contract and deposit receipt']].map(([l,...v])=>'<b>'+l+'</b>'+v.map(t=>`<div class="line">☐ &nbsp; ${t}</div>`).join('')));
+ return pg('snap',one,footer(1))+pg('snap',two,footer(2))
 }
-dialog(which===1?'Sponsor forms':'Contractor forms',content)}
-function draw(){nav();$('main').innerHTML=[profile,sizing,snapshot,sponsor,contractor,budget,preflight,terms,processing,underwriting][step]()}
+
+
+function termPages(){
+ const x=current(),status=a.signed?'Accepted in simulation':a.issued?'Issued for signature':'Draft for review',
+ one=logo()+`<div style="margin:8px 0 14px">${guars()}<br><b>Summary of Terms and Conditions</b><br>${esc(a.address)}</div><b><i>Confidential - For Discussion Purposes Only</i></b><br>Legacy Group Capital, LLC<br>${ds}
+ <div style="width:325px;margin-top:9px;text-transform:uppercase">The proposed terms and conditions are provided for discussion purposes only and do not constitute an offer, agreement or commitment to lend. The actual terms and conditions upon which the lender might extend credit are subject to satisfactory completion of due diligence, credit committee approval and review of documentation. This sample has no legal effect.</div><div class="rule"></div>`+
+ tbl([25.5,74.5],[['Borrower:',esc(a.entity)],['Guarantor:',guars()],['Credit Facility:','Spec Construction'],['Estimated Loan Amount:',usd(x.s)],['Equity from Borrower:',usd(x.equity)],x.m&&['Equity from Mezzanine:',usd(x.m)],x.m&&['Mezzanine Terms:','18 months, 16% interest, no profit participation. Interest due at payoff.'],x.m&&['Mezzanine Closing Costs:','2% origination + $500 processing ('+usd(x.setup)+')'],['Loan to Value:','Not to exceed '+pct(x.ltv)+' LTV &nbsp; &nbsp; <i>(based on as-completed value)</i>'],x.m&&['Combined LTV w/ Mezz:','Not to exceed 85% CLTV &nbsp; <i>(based on as-completed value)</i>'],['Use of Proceeds:','SPEC Construction at '+esc(a.address)+' with '+usd(owned()?a.lot-a.prior:a.lot)+' '+(owned()?'lot payoff':'purchase')+'. Construction holdback of '+usd(x.budget)+'. Interest reserve of '+usd(x.reserve)+'.'],['Maturity:','12 months'],['Interest Rate:',a.rate.toFixed(3)+'%'],['Facility Fee:',feeRate()+' ('+usd(x.fee)+')'],['Other Costs:','$1,995 processing + '+usd(a.settle)+' closing costs'+(x.broker?' + '+usd(x.broker)+' broker fee':'')],['Amortization:','None'],['Extension:','Subject to lender review and written approval.'],['Repayment:','Interest only due monthly. All due at maturity or sale.'],['Prepayment Penalty:','None modeled.'],['Security:','First deed of trust and assignment of rents and leases.'+(x.m?' Second lien for mezzanine.':'')],['Cash to Close:',usd(x.due)+' after '+usd(x.invested)+' credit for '+(owned()?'land equity':'earnest money')+'.'],['Conditions:',[x.m?'Approval of mezzanine funding':'Final credit approval','Personal financial statement','Two years of personal and business returns','Current P&L, balance sheet and recent bank statements',a.permit==='Pending'?'Permit before draws and reserve disbursement':'Copy of issued permits','Builder validation, budget, project schedule and plans','Insurance contact and evidence of coverage',owned()?'Final settlement statement and payoff':'Purchase contract and deposit verification','Site visit, appraisal, title and credit review','Additional documentation as requested by Legacy'].join('<br>')]],'ts'),
+ two='<b>Representations &amp; Warranties</b><br><br><br>'+tbl([30,70],[
+ ['Documentation:',`The proposed facility for ${esc(a.entity)} remains subject to review of the construction budget, project plans, title, insurance and entity documents. The lender would prepare the notes, security instruments, guarantees, certifications and other closing documents after completion of underwriting.<br><br>The project file identifies ${esc(builder())} as builder. The reviewed budget is ${usd(x.budget)} for a ${x.build}-month construction period and ${a.sell} months to sale.`],
+ ['Indemnification:',`This is a preview of the indemnification section. An issued document would identify the parties covered, the claims and expenses addressed by the agreement, and any exclusions or limitations in the lender’s approved language.<br><br>The business entity and the guarantors would review those provisions as part of the proposed transaction. Their names would carry forward from the application. The executed loan documents would govern the obligations of each party.<br><br>The walkthrough records a simulated response for this version of the proposal. It does not create an indemnity, authorize a credit inquiry or bind any party.`],
+ ['Expenses:',`The estimate includes a facility fee of ${usd(x.fee)}, processing of $1,995 and ${usd(a.settle)} of other closing costs. ${x.m?'Mezzanine setup of '+usd(x.setup)+' is included. ':''}${x.broker?'The broker fee is '+usd(x.broker)+'. ':''}Appraisal, title, legal and other third-party expenses would be confirmed before closing. No fees are collected in this demonstration.`]],'prose'),
+ three=`<div class="prose"><b>Acceptance of Terms</b><br><br>To indicate interest in the proposed facility, the authorized signer for ${esc(a.entity)} would complete the acknowledgment below and return it to Legacy Group Capital. This page shows the response for ${edition()}.<br><br>This fictional walkthrough does not generate a loan commitment or enforceable signature. No funds will be advanced.<br><br>Sincerely,<br><br><b>${a.issued?'Issued in demo':'Pending issuance'}</b><br>Business Purpose Lending<br>Legacy Group Capital, LLC<br><br><br>ACCEPTED AND AGREED &nbsp; &nbsp; ${a.signed?ds:'________________'}<br><br>${esc(a.entity)}<br><br><br><div style="color:#28649b;font:italic 15px Georgia">${a.signed?esc(a.signer)+' &nbsp; (simulated)':'&nbsp;'}</div><div class="signline">Authorized signature</div>${a.signed?esc(a.signer):'&nbsp;'}<div class="signline">Name</div>${a.signed?'Managing Member':'&nbsp;'}<div class="signline">Title</div>${status}</div>`;
+ return [one,two,three].map((v,i)=>pg('term',v,foot('Summary of Terms and Conditions &nbsp; | &nbsp; '+status,i+1,3))).join('')
+}
+const blue=v=>`<div class="subblue">${v}</div>`,bigblue=v=>`<div class="bigblue">${v}</div>`,
+ band=v=>`<div class="band">${v}</div>`,
+ cells=(rows,spec=false)=>rows.map(vals=>`<div class="cells ${spec?'boxes':''} ${vals.length===4?'duo':''}">${repeat(vals.length/2,i=>`<div class="pair"><b>${vals[2*i]}</b><span>${esc(vals[2*i+1])}</span></div>`)}</div>`).join(''),
+ packhead='<div class="blue">LEGACY GROUP CAPITAL</div>',
+ sig=(name,role,signed)=>`<div class="signrow"><div>${signed?esc(name)+' (simulated)':'&nbsp;'}</div><div>${signed?ds:''}</div></div><div style="display:grid;grid-template-columns:2fr 1fr;gap:24px;margin-right:65px;font-size:8px"><div>Signature</div><div>Date</div></div><div class="signrow"><div>${esc(name)}</div><div>${role}</div></div><div style="font-size:8px">Print Name</div>`;
+function businessApp(){
+ const x=step>=5?current():calc();
+ return pg('pack',packhead+bigblue('Business Purpose Loan Application')+row(esc(a.address),ds)+
+ band('BORROWING ENTITY')+cells([['Company / Business Name',a.entity],['Entity Type',a.company,'Source',a.channel],['Business Purpose',a.exit],['Financial Records Contact',a.acct]])+
+ band('PRINCIPALS & GUARANTORS')+cells([['Managing Member',a.signer,'Ownership',a.share+'%'],['Additional Member',a.owner,'Ownership',a.other+'%'],['Private Financial Exhibits',a.personal?'Sample records received':'Awaiting sponsor records']])+
+ band('PROJECT & LOAN REQUEST')+cells([['Project Address',a.address],['Acquisition',a.acq,'Lot Basis',usd(a.lot)],['Builder',builder()],['Construction',usd(x.budget),'Sale Price',usd(a.sale)],['Senior Request',usd(x.s),'Mezzanine',usd(x.m)],['Equity Required',usd(x.equity),'Available',usd(a.cash)],[owned()?'Land Equity':'Earnest Money',usd(x.invested),'Cash Due',usd(x.due)]])+
+ band('BUSINESS PURPOSE CERTIFICATION')+'<div style="margin-top:8px">Construction of a spec home for resale. Personal occupancy is outside this business loan example. The managing member confirms the application on behalf of the entity. All responses and signatures are simulated.</div>'+sig(a.signer,'Managing member',through>=3),foot('Business Purpose Lending Division · Sample application',1,1))
+}
+
+
+function validation(){
+ const s=self(),who=esc(builder()),lead=s?a.signer:a.super,signed=through>=4,
+ top=s?'<div style="width:163px;margin:-17px auto 24px">'+logo()+'</div>':packhead,
+ project=tbl([34,14,15,17,9,11],[['Project Address / City','Type','Completion','Value','Units','Scope'],...Array.from({length:Math.min(5,a.history)},(_,i)=>[['Elm Court','Wren Place','Magnolia','Willow Park','North Hill'][i]+' / Dallas','SFR',['10/26','05/26','11/25','08/25','12/24'][i],usd(3800000-100000*i),'1','GU']),...blankRows(Math.max(0,5-a.history),6)],'projects'),
+ one=top+`<div style="font-size:26px;color:#4292d2;font-weight:bold;${s?'text-align:center':'margin-top:18px'}">${s?'':'Fee '}Builder Validation Packet</div><div style="font-size:13px;margin:18px 0 40px">${s?'Spec builder':'Third-Party General Contractor'} Qualification Form &nbsp; | &nbsp; ${who}</div><div style="font-size:12px">Thank you for your interest in working with Legacy Group Capital. This packet helps us evaluate your experience and ability to manage ground-up construction or major remodels.</div><div style="background:#fff9e8;padding:12px 16px;margin:25px 0"><b>Important &nbsp; &nbsp;</b> Builder validation is separate from loan approval. Completing this packet does not guarantee financing for any project.</div>`+
+ blue('Instructions for Completion')+`<div style="font-size:11px;line-height:1.8;border-top:1px solid #4292d2"><ol>${(s?['Complete the Builder Resume & Qualification Questionnaire.','Include up to five budget-to-actual comparisons from the last 36 months.','Attach a portfolio or photographs of completed projects.','Provide any applicable license, bond and liability insurance.','Include a personal financial statement.']:['Complete the GC Resume & Qualification Questionnaire on the following pages.','Provide copies of the following documentation.<ul><li>Applicable contractor license</li><li>Surety bond certificate</li><li>General liability insurance certificate</li></ul>','Include a portfolio or photographs of completed projects.','Review the business credit authorization on page 4.']).map(v=>'<li>'+v+'</li>').join('')}</ol></div>`+blue('Submission Instructions')+'<div style="border-top:1px solid #4292d2;padding:9px 0;font-size:11px">Return the completed packet to your loan officer. In this walkthrough, select <b>Confirm builder packet</b> to continue.</div>'+blue('Questions?')+'<div style="border-top:1px solid #4292d2;padding:10px 0">Legacy Group Capital &nbsp; | &nbsp; Business Purpose Lending Division</div>',
+ principals=i=>[['Principal #'+i+' Name',i===1?'Jamie Park':''],['Cell Phone #','','Email Address',''],['Principal Residence',''],['SSN','','DOB','']],
+ two=top+bigblue((s?'Builder':'GC')+' Resume & Qualification Questionnaire')+
+ (s?blue('Company Information'):band('COMPANY INFORMATION'))+
+ cells([['Company / Business Name',builder()],...(s?[['Business Address','Dallas, TX · Sample'],['Owner Name #1',a.signer],['Owner #1 Residence','Private record'],['Owner Name #2',a.owner],['Owner #2 Residence','Private record'],['Entity Type',a.company],['EIN','Protected','Years in Business','8'],['Owner 1 SSN','Protected','Date of Birth','Private'],['Owner 2 SSN','Protected','Date of Birth','Private'],['Owner 1 Email','Demo only'],['Owner 2 Email','Demo only']]:[...principals(1),...principals(2),['Business Entity Type','LLC'],['Years in Business','8'],['Business Address','Dallas, TX · Demo'],['City / State / ZIP','Dallas, TX','Business Phone',''],['Company Email',''],['Website','Sample portfolio'],['Referring Party to Legacy',a.channel]])],s)+
+ (s?blue('Licensing & Insurance'):dim('If more than two principals, complete the packet addendum.')+band('LICENSING, BOND & INSURANCE'))+
+ cells([['State License #','See exhibit','License State','TX'],['License Expiration','','License Type','As applicable'],['Bond Amount','','Bond Expiration',''],['GLI Carrier',a.insurance,'GLI Policy #','Demo'],['GLI Coverage Amount','$2,000,000','GLI Expiration','12/31/27']],s),
+ cont=top+bigblue('Builder Resume & Qualification Questionnaire (cont.)'),
+ three=s?cont+blue('Production History (Last 36 Months)')+cells([['Ground-Up Projects Completed',a.history,'# of Doors',a.history],['Rehab / Flip Projects','0'],['Website / Portfolio Link','Sample portfolio'],['Zillow / Redfin Profile Link','']],true)+blue('Company Structure & Team')+cells([['Project Managers',a.pm,'Avg. Sites per PM',(a.jobs/Math.max(1,a.pm)).toFixed(1)],['Site Lead',a.super],['Delivery Model','Self-managed spec construction']],true)+'<br><b>Primary Project Types</b><br><br>☒ Single-Family Homes &emsp; ☐ Townhomes &emsp; ☐ Major Remodels<br><br>'+cells([['Current Active Work in Progress',a.jobs]],true)+blue('Project Controls & Management')+cells([['Scheduling Software Used','Spreadsheet and weekly field review']],true):
+ top+'<div style="background:#d8eaf4;padding:10px;margin:18px 0;color:#2a608c"><b>Reminder &nbsp; Include the applicable license, bond and liability insurance certificates.</b></div>'+band('PRODUCTION HISTORY & EXPERIENCE')+cells([['Total Doors / Units (last 36 mo)',a.history],['Product Types','☒ SFR      ☐ Townhomes      ☐ Multifamily      ☐ Major Remodel'],['Ground-Up, Rehab, or Both?','Ground-Up'],['Project Managers',a.pm,'Active Jobs',a.jobs],['Site Lead',a.super],['Website / Gallery Link','Demo portfolio']])+band('REPRESENTATIVE COMPLETED PROJECTS')+'Up to five projects completed in the last 36 months.<br><br>'+project+band('REFERENCES (OPTIONAL)')+'Provide up to two client or industry references.'+repeat(2,i=>'<div style="background:#eee;padding:4px;margin-top:8px">Reference '+(i+1)+'</div>'+cells([['Name','','Phone',''],['Company','','Relationship','']])),
+ four=(s?cont+'Describe a project obstacle and how you kept the team on schedule.<div style="border:1px solid;height:129px;margin:12px 0;padding:8px">Sample response &nbsp; | &nbsp; We resequenced interior work during a window delay and confirmed the revised installation date with the supplier and inspector.</div>'+blue('Representative Projects (Last 36 Months)')+project+blue('Credit Report Authorization')+'Business and personal credit authorization would be collected separately.':top+band('BUSINESS CREDIT AUTHORIZATION')+'<div style="margin:12px 0">This form represents a request for business credit information for the contractor qualification review. It excludes personal credit inquiries.</div>'+cells([['Business Legal Name',builder()],['EIN / Tax ID','Protected'],['Business Address','Dallas, TX · Demo']])+'<br><b>Authorized Signer</b>')+
+ '<br>Simulation only. No credit report is authorized or ordered.'+sig(s?lead:'Jamie Park',s?'Managing member':'Principal',signed),
+ five=packhead+bigblue('Packet Addendum — Additional Principals')+'Only required for companies with more than two principals (up to five total).<br><br>'+repeat(3,i=>band('PRINCIPAL #'+(i+3))+cells(principals(i+3)));
+ return (s?[one,two,three,four]:[one,two,three,four,five]).map((v,i)=>pg('pack',v,foot('Legacy Group Capital | Business Purpose Lending Division',i+1,s?4:5))).join('')
+}
+
+const activity={"101":"SUPERVISION","102":"GENERAL LABOR","103":"TEMP TOILETS","104":"TEMP UTILITIES","105":"TEMP HEAT","106":"TEMP FENCING","107":"TEMP POWER POLE","108":"SITE SAFETY & SECURITY","109":"SUPPLIES & SMALL TOOLS","110":"FUEL","111":"EQUIPMENT RENTAL","112":"CONST STAKING / SURVEY","113":"CONST STORAGE / STAGING","114":"DUMPSTER / GARBAGE","115":"TRAFFIC CONTROL","116":"TRADE DAMAGE","117":"CONSTRUCTION CLEANUP","201":"STRUCTURE DEMOLITION","202":"LAND CLEARING","203":"RAT ABATEMENT","204":"ASBESTOS REMOVAL","205":"TENANT RELOCATION","206":"TREE REMOVAL","207":"OIL TANK REMOVAL","301":"EARTHWORK / EXCAVATION","302":"IMPORT / EXPORT","303":"ON-SITE UTILITY CONNECTIONS","304":"OFF-SITE UTILITY CONNECTIONS","305":"SHORING / PILES / RETAINING WALLS","306":"FOUNDATION / BIOPLANTERS","307":"BELOW GRADE WATERPROOFING","308":"DRIVEWAY / WALKWAY PAVING","309":"CURB / GUTTER / SIDEWALK","310":"PANEL RESTORATION - CONCRETE","311":"ROADWAY PAVING - ASPHALT","401":"FRAMING LUMBER / MATERIALS","402":"FRAMING LABOR","403":"STRUCTURAL STEEL","404":"ROOFING","405":"WINDOWS / SKYLIGHTS","406":"SIDING LABOR / MATERIALS","407":"EXTERIOR DOORS","408":"ELECTRIC - ROUGH","409":"ELECTRIC - LOW VOLTAGE","410":"PLUMBING - ROUGH","411":"HVAC - ROUGH","412":"FIREPLACES","413":"FIRE SPRINKLERS / SMOKE ALARMS","414":"UTILITY METERS / SUBMETERS","415":"INSULATION","416":"DRYWALL","417":"ELECTRICAL FIXTURES / TRIM","418":"PLUMBING FIXTURES / TRIM","419":"WATERPROOF DECKS","420":"GUTTERS / DOWNSPOUTS","421":"GARAGE DOORS","422":"EXTERIOR MASONRY","423":"EXTERIOR PAINT","501":"INTERIOR PAINT","502":"INTERIOR CONCRETE","503":"CARPET","504":"TILE / VINYL / PLAM","505":"HARDWOOD FLOORING / STAIRS","506":"INTERIOR MASONRY","507":"CABINETS","508":"COUNTERTOPS","509":"INTERIOR DOORS / TRIM","510":"CLOSETS / SHELVING","511":"MIRRORS / SHOWER DOORS","512":"FINISH HARDWARE","513":"MILLWORK / FINISH CARPENTRY","514":"WINDOW TREATMENTS","515":"INTERIOR RAILINGS","516":"APPLIANCES","517":"FINAL CLEANING","601":"LANDSCAPING LABOR / MATERIALS","602":"FENCING / TRASH ENCLOSURES","603":"BIKE STORAGE / RACKS","604":"POSTAL SPECIALTIES","605":"EXTERIOR RAILINGS","606":"CONTINGENCY - HARD COST","607":"GC MARKUP","608":"SALES TAX - HARD COST","609":"USE TAX - HARD COST","701":"MHA / IMPACT FEES","702":"INSURANCE","703":"B&O TAX","704":"PROPERTY / COUNTY TAXES","705":"BUILDING PERMITS","706":"LAND USE PERMITS","707":"UTILITY PERMITS","708":"STREET USE PERMITS / BOND","709":"APPRAISALS","710":"INFILTRATION TESTING","711":"ASBESTOS TESTING","712":"ARBORIST REPORT","713":"ULS & SURVEY","714":"ARCHITECT","715":"STRUCTURAL ENGINEER","716":"CIVIL ENGINEER","717":"GEOTECHNICAL ENGINEER","718":"LANDSCAPE ARCHITECT","719":"DESIGN","720":"EXISTING STRUCTURE AS BUILTS","721":"PLANS / PRINTS","722":"EXISTING HOME INSPECTIONS","723":"ENERGY CONSULTANTS","724":"POWER CONNECTION FEES","725":"WATER METERS","726":"GC OFFICE ADMIN","727":"LEGAL","728":"ACCOUNTING - LGC ONLY","729":"MARKETING / STAGING","730":"WARRANTY","731":"CONTINGENCY - SOFT COST","732":"SALES TAX - SOFT COST","733":"USE TAX - SOFT COST","734":"LGC COST REIMBURSEMENT"};
+
+
+function statement(){
+ const g=(...v)=>trc('green',...v),t=(title,rows)=>'<div class="gaps">'+tbl([100],[g(title)])+tbl([45,20,35],rows)+'</div>',
+ accts=['Bank or Financial Institution','Type of Account','Acct Balance'],
+ one=tbl([100],[['<b>Personal Financial Statement</b>']])+tbl([10,90],[['As of',ds]])+tbl([50,50],[g('Applicant','Co-Applicant')])+
+ '<table>'+[['Full Name',esc(a.signer)],['Mailing Address','Dallas, TX · Fictional'],['City / State / ZIP','Dallas, TX'],['Home Phone',''],['Business Phone',''],['Social Security #','Protected'],['Date of Birth','Protected'],['Occupation','Managing member'],['Employer',esc(a.entity)],['Years in Business','8'],['Business Address','Dallas, TX'],['E-mail',''],['Other Information','Sample financial exhibit'],['Status',a.personal?'Records received':'Draft']].map(([l,v])=>`<tr><td style="width:19%" class="gr">${l}</td><td style="width:31%">${v}</td><td style="width:19%" class="gr">${l}</td><td></td></tr>`).join('')+'</table><br><br>'+
+ tbl([19,26,20,35],[g('Assets','Amount','Liabilities','Amount'),g('Cash / Deposits','$510,000','Mortgages','$1,350,000'),g('Real Estate','$2,700,000','Credit Accounts','$20,000'),g('Retirement','$0','Installment Loans','$30,000'),g('Other Assets','$150,000','Other Liabilities','$0')])+
+ '<br>'+tbl([19,26,20,35],[g('Total Assets','$3,360,000','Total Liabilities','$1,400,000')])+'<br><div style="margin-left:45%">'+tbl([36,64],[g('Net Worth','$1,960,000')])+'</div><br>'+
+ '<div style="width:65%">'+tbl([35,35,30],[g('ANNUAL INCOME','Applicant','Co-Applicant'),['Salary','$180,000'],['Interest / dividends','$12,000'],['Other income','$0'],['Rental income','$0'],['Business income','$65,000'],g('Total','$257,000','')])+'</div><br>'+
+ tbl([100],[g('Schedule 1  •  Real Estate Owned')])+tbl([19,9,12,13,13,9,8,8,9],[g('Property Desc.','Year','Purchase','Market Value','Mortgage','PMT','Rent','Oper Exp','Net Inc'),['Sample residence','2021','$1,800,000','$2,700,000','$1,350,000','$8,500','—','—','—'],...blankRows(15,9),g('Total','','','$2,700,000','$1,350,000','','','','')])+
+ t('Schedule 2  •  Cash and Deposit Accounts',[accts,['Demo Bank','Checking','$110,000'],['Sample Trust','Savings','$400,000']]),
+ two=tbl([45,20,35],[accts,...blankRows(3,3),g('Total','','$510,000')])+['Retirement Accounts','Other Assets','Credit Accounts','Installment Loans','Other Liabilities'].map((v,i)=>t('Schedule '+(i+3)+'  •  '+v,[i===0?accts:i===1?['Description','Type of Asset','Market Value']:['Institution','Payment','Balance'],[['','',''],['Equipment','Business','$150,000'],['Demo revolving line','$600','$20,000'],['Vehicle loan','$850','$30,000'],['','','']][i],...blankRows(5,3),g('Total','',['$0','$150,000','$20,000','$30,000','$0'][i])])).join('')+
+ 'SAMPLE FINANCIAL STATEMENT ONLY. NO CREDIT AUTHORIZATION OR REAL SIGNATURE. THESE FICTIONAL INDIVIDUAL BALANCES ARE SEPARATE FROM THE BUSINESS EQUITY CONTRIBUTION.<br><br><br><br>'+
+ half((a.personal?esc(a.signer)+' (simulated)':'')+'<div style="border-top:1px solid">SIGNATURE</div>','<br><div style="border-top:1px solid">SIGNATURE</div>');
+ return [one,two].map((v,i)=>pg('xls',v,foot('Private sample | Personal Financial Statement',i+1,2),'legal')).join('')
+}
+function wip(){
+ const n=Math.min(4,a.jobs),jobs=Array.from({length:n},(_,i)=>{
+ let cost=[1500000,1800000,1600000,2000000][i],pc=[.84,.70,.42,.15][i],loan=.8*cost;
+ return [['Juniper Court','Lakeview House','Ridgeline','Orchard Lane'][i],'Demo Bank','12/01/26','Const.','Spec',usd(cost*1.42),usd(cost),usd(loan),usd(loan*pc),usd(loan*(1-pc)),pct(pc),['02/27','04/27','06/27','09/27'][i],usd(cost*1.42*pc),self()?'100%':'Fee',usd(cost*(1-pc))]
+ });
+ return pg('xls',`<div style="background:#dadada;padding:20px 12px 32px">${logo()}<br><b>BORROWER INFORMATION</b>`+half(row('Borrower Name',esc(builder()))+row('Borrower Address','Dallas, TX · Sample')+row('Site lead',esc(a.super)),row('Date',ds)+row('Loan Number',edition())+row('Active projects',a.jobs))+
+ '<br><b>INVENTORY LISTING</b><div style="background:#fff;margin-top:4px;font-size:8px">'+tbl([12,6,6,5,6,7,7,7,7,7,5,7,7,4,7],[head('Property Address','Financed By','Last Insp.','Loan Type','Contract / Listed','Est. Sales Price','Cost','Loan Amt.','Outstanding','Committed Avail.','% Complete','Completion Date','Value at % Complete','% Own','Cost to Finish'),...jobs,...blankRows(9-n,15)])+'</div><br>Fictional work in progress &nbsp; | &nbsp; '+n+' of '+a.jobs+' jobs shown. '+(a.jobs>4?'Remaining projects would continue on an additional schedule.':'')+'</div>',foot('Work in Progress',1,1),'widepage')
+}
+function budgetPages(){
+ const x=current(),cents=v=>v?Number(v).toLocaleString('en-US',{minimumFractionDigits:2,maximumFractionDigits:2}):'–',
+ groups={100:'GENERAL CONDITIONS',200:'DEMOLITION',300:'SITE WORK',400:'VERTICAL CONSTRUCTION',500:'FINISHES',600:'LANDSCAPING AND FINISH SITEWORK',700:'SOFT COSTS'},
+ weights={101:2,102:1,114:1,201:1,301:1,306:2,401:7,402:6,404:3,405:5,408:4,410:4,411:4,415:2,416:3,422:4,501:4,504:4,505:4,507:7,508:4,509:5,516:4,601:3,606:3,607:5,702:1,705:1,714:3,715:1,719:1},
+ vals={};let cumulative=0,prev=0,scale=Object.values(weights).reduce((u,v)=>u+v,0);
+ for(let k of Object.keys(weights)){cumulative+=weights[k];let next=Math.round(a.budget*cumulative/scale);vals[k]=next-prev;prev=next}
+ const soft=Object.keys(vals).reduce((s,k)=>s+(k>=700?vals[k]:0),0),
+ line=(k,v,n)=>[k,v,cents(n),cents(n/Math.max(a.area,1)),cents(n)],
+ h=['ACTIVITY CODE','LINE ITEMS','ORIGINAL BUILDER BUDGET','COST/SF','COST/UNIT'],
+ introB='<div style="border-bottom:1.5px solid;font-size:11px">BUILDER BUDGET</div><br>'+half(tbl([32,68],[['BORROWER',esc(a.entity)],['GUARANTOR',guars()],['BUILDER',esc(builder())],['ADDRESS',esc(a.address)]]),tbl([50,50],[['GROSS SFR SF',nf(a.area)],['# OF SFR UNITS',1],['CONTRACT',self()?'Spec':esc(a.contract)],['TOTAL',nf(a.area)]]))+'<br>'+tbl([55,45],[[`<div style="background:#ff0;text-align:center"><b>*ONLY BLUE CELLS CAN BE EDITED*</b></div>`,'BUILDER TOTAL BUDGET']]),
+ rows=[[h,trc('group','','PROPERTY PURCHASE','','',''),line(13305,'PURCHASE PRICE',a.lot),trc('group','','HARD COSTS','','','')],[h],[h]];
+ for(let k in activity){
+ let i=+k,g=Math.floor(i/100)*100,r=rows[i<=416?0:i<700?1:2];if(i===g+1)r.push(trc('group',g,groups[g],'','',''));
+ r.push(line(k,activity[k],vals[k]||0))
+ }
+ rows[1].push(line('ADD','POOL / AMENITIES • ADDITIONAL SCOPE',a.pool));
+ rows[2].push(...[['TOTAL HARD COSTS',x.budget-soft],['TOTAL SOFT COSTS',soft],['TOTAL CONSTRUCTION COSTS',x.budget],['TOTAL PROPERTY PURCHASE',a.lot],['TOTAL COST < FINANCE',x.budget+a.lot]].map(([v,n])=>trc('group',...line('',v,n))));
+ return rows.map((r,i)=>pg('xls',(i?row('<b>BUILDER BUDGET</b>',esc(builder()))+'<br>':introB)+tbl([15,39,17,14,15],r,'bud')+(i===2?'<br>Illustrative allocation only. The base includes contingency. The pool is shown separately on page 2.':''),
+ foot('Builder Budget · Sample allocation',i+1,3))).join('')
+}
+function timeline(){
+ let b=Math.max(1,a.build),start=new Date((a.close||seed.close)+'T12:00:00'),days=Math.round(b*30.44),
+ date=d=>{let v=new Date(start);v.setDate(v.getDate()+d);return v.toLocaleDateString('en-US')},
+ parts=[['Site Work'],['Abatement / Demo',0,5],['Excavation / Shoring / Utilities',5,11],['Foundation',11,19],['Backfill / Utilities',19,22],['Vertical - Exterior'],['Framing / Window Install / Roof',22,40],['Siding',40,51],['Exterior Paint',51,56],['Landscape / Hardscapes',78,95],['Vertical Interior'],['MEPs Rough-in',40,53],['Insulation / Drywall',53,61],['Cabinets / Tile / Countertops / Millwork',61,78],['Interior Paint',78,84],['MEP Trim',84,91],['Touchups',91,98],['Final Clean',98,100],['Finale'],['To Market',100,100]];
+ return pg('xls sched',logo()+'<br><b style="font-size:14px">PROJECT SCHEDULE</b><br><br>'+tbl([25,75],[['Builder',esc(builder())],['Project Address',esc(a.address)],['Permit date',esc(a.permit)],['Assumed start',date(0)]])+'<br>Projected dates assume permission to start at closing. Actual dates remain open.<br><br>'+
+ tbl([37,14,8,14,13,14],[head('Title','Start','Dur.','End','Actual Start','Actual End'),...parts.map(([t,l,r])=>{let f=n=>Math.round(n*days/100);return r?[t,date(f(l)),f(r)-f(l),date(f(r)),'','']:head(t,'','','','','')}),head('DURATION','Days',days,'','',''),head('MONTHS','Build',b,'Sale',a.sell,'')])+'<br>'+row('Modeled time to sale',b+a.sell+' months'),foot('Project Schedule',1,1))
+}
+
+
+function summaryPages(){
+ const x=current(),f=n=>foot(esc(a.entity)+' | Submission Summary',n,2),
+ deal=r=>tbl([22,78],r,'bold'),folder=rows=>tbl([21,79],[head('Folder','Documents'),...rows]),
+ one=`<div style="font-size:17px;font-weight:bold">Submission Summary</div><div style="font-size:11px;color:#435869">${esc(a.address)} &nbsp; | &nbsp; ${esc(a.entity)}</div>${dim('Spec construction loan &nbsp; | &nbsp; Prepared '+docDate+' &nbsp; | &nbsp; Michael Addison')}<br>`+dt('The deal')+
+ deal([['Borrower',esc(a.entity)+', '+esc(a.company)+'. '+esc(a.signer)+' ('+a.share+'%) and '+esc(a.owner)+' ('+a.other+'%). Managing member is '+esc(a.signer)+'.'],['Guarantors',guars()+'. '+(a.personal?'Sample financial statements and authorizations received.':'Private records pending.')],['Property',esc(a.address)+'. One single-family spec home for resale.'],['Lot purchase',esc(a.acq)+'. Basis of '+usd(a.lot)+' with '+usd(x.invested)+(owned()?' already invested.':' in earnest money.')],[owned()?'Loan to pay off':'Balance to seller',usd(a.lot-x.invested)+' before other charges.'],['Project',nf(a.area)+' sq ft with a '+usd(x.budget)+' construction budget. '+(a.pool?usd(a.pool)+' added for pool and amenities. ':'')+x.build+' months to build and '+a.sell+' to sell.'],['Builder',esc(builder())+'. '+(self()?'Sponsor also builds.':esc(a.contract)+' fee builder.')+' '+a.history+' comparable projects and '+a.jobs+' active jobs. Site lead is '+esc(a.super)+'.'],['Request','Construction loan of '+usd(x.s)+' at '+loanRate()+' for 12 months, including a '+usd(x.reserve)+' interest reserve. '+(x.m?'Mezzanine of '+usd(x.m)+'. ':'')+pct(x.s/a.sale)+' loan to value and '+pct(x.s/x.total)+' loan to cost.'],['Repayment','Sale of the completed home at '+usd(a.sale)+'. Projected profit after costs is '+usd(x.profit)+'.']])+
+ dt('The sponsors')+tbl([21,32,47],[head('Principal','Background','Financial position'),[esc(a.signer),'Managing member · '+a.share+'%','Illustrative personal net worth of $1,960,000. See the separate financial statement.'],[esc(a.owner),'Additional member · '+a.other+'%','Financial exhibits held separately. The entity reports '+usd(a.cash)+' in project funds.']])+
+ dt('What is in the folder')+folder([['Top level','Submission summary, revised loan calculation and snapshot. '+(a.signed?'Accepted sample term sheet.':'Term sheet pending.')]]),
+ two=folder([['1 Income','Business and guarantor returns, interim P&L and balance sheet.'],['2 Assets','Bank and investment records. Verify equity of '+usd(x.equity)+' including '+usd(x.due)+' due at closing.'],['3 Property Info',owned()?'Recorded deed, prior settlement and payoff evidence.':'Purchase contract, amendments and earnest money evidence.'],['4 Personal Info','Private guarantor financial statements and credit authorization records.'],['5 LLC Info','Company formation, operating agreement, tax ID evidence and signing authority.'],['6 Builder',esc(builder())+' validation, WIP, credentials, construction budget and project schedule.']])+
+ dt('To follow')+tbl([26,74],[head('Item','Status'),['Term sheet',a.signed?'Accepted in the simulation.':a.issued?'Awaiting simulated acceptance.':'Generate after management review.'],['Appraisal',a.appraisal?'Order recorded. Review valuation and comparable sales.':'Order and confirm value.'],['Insurance',esc(a.insurance)+' · Confirm coverage before closing.'],['Title',a.titleOk?'Received from '+esc(a.title)+'.':a.exception?'Approved to submit with title open. Follow up before closing.':'Request title from '+esc(a.title)+'.']])+
+ dt('Texas notes')+deal([['Site plan','Confirm the survey matches the plans and proposed footprint.'],['Permits',a.permit==='Pending'?'Pending. Track before draws and reserve disbursement.':'Issued. Verify against construction scope.'],['Closing',esc(a.keeper)+' · Target '+esc(a.close)+' · Source '+esc(a.channel)+'.']])+dt('Sales notes')+`<div style="white-space:pre-wrap">${esc(a.comment)}</div>`+dt('Review status')+reviews().map(([k,v])=>(a[k]?'☑ ':'☐ ')+esc(v)).join(' &nbsp; · &nbsp; ');
+ return pg('summ',one,f(1))+pg('summ',two,f(2))
+}
+const docs={
+ original:['Loan Snapshot',()=>snapPages()],revised:['Revised snapshot',()=>snapPages(true)],app:['Sponsor application',businessApp],pfs:['Personal financial statement',statement],builder:['Builder validation',validation],wip:['Work in progress',wip],budget:['Builder budget',budgetPages],schedule:['Project schedule',timeline],summary:['Submission summary',summaryPages],terms:['Term sheet',termPages]
+};
+let readerList=[],returnFocus,zoomed=false;
+function fitDocs(){
+ document.querySelectorAll('.sheets').forEach(box=>{
+ let w=box.clientWidth;
+ if(!w)return;
+ for(let sheet of box.children){
+ let leaf=sheet.firstElementChild,content=leaf.firstElementChild;
+ const available=leaf.lastElementChild.offsetTop-content.offsetTop-12;
+ content.style.transformOrigin='top left';
+ content.style.transform='scaleY('+Math.min(1,available/Math.max(content.scrollHeight,1))+')';
+ let z=zoomed&&box.closest('#reader')?1.65:Math.min(1.4,(w-(w<520?10:26))/leaf.offsetWidth);
+ sheet.style.width=leaf.offsetWidth*z+'px';sheet.style.height=leaf.offsetHeight*z+'px';leaf.style.transform='scale('+z+')'
+ }
+ })
+}
+window.addEventListener('resize',fitDocs);
+function readDoc(k,list){
+ if(list)readerList=list.split(' ');
+ if(!$('reader')){
+ returnFocus=document.activeElement;let el=document.createElement('div');el.id='reader';el.role='dialog';el.setAttribute('aria-modal','true');el.setAttribute('aria-label','Document preview');document.body.append(el);
+ document.querySelectorAll('body>header,body>.wrap').forEach(e=>e.inert=true);document.body.classList.add('reading')
+ }
+ zoomed=false;
+ $('reader').innerHTML=`<div class="topdoc"><div class="tools"><strong>${docs[k][0]} · Demo</strong>${btn('Zoom','toggleZoom(this)','secondary')+printBtn()+btn('Close','closeDoc()','primary')}</div><div class="switches">${readerList.map(t=>btn(docs[t][0],"readDoc('"+t+"')",'secondary '+(k===t?'sel':''))).join('')}</div></div><div class="sheets">${docs[k][1]()}</div>`;
+ $('reader').scrollTop=0;$('reader').querySelector('.primary').focus({preventScroll:true});fitDocs()
+}
+function toggleZoom(b){zoomed=!zoomed;b.textContent=zoomed?'Fit page':'Zoom';fitDocs()}
+function closeDoc(){$('reader')?.remove();document.body.classList.remove('reading');document.querySelectorAll('body>header,body>.wrap').forEach(e=>e.inert=false);returnFocus?.focus({preventScroll:true});zoomed=false;fitDocs()}
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&$('reader'))closeDoc()});
+function formPreview(which){if(which===1)readDoc('app','app pfs');else readDoc('builder','builder wip budget schedule')}
+function viewer(k,l){return `<div class="viewer"><div class="tools"><strong>${l}</strong>${btn('Enlarge',"readDoc('"+k+"','"+k+"')",'secondary')+printBtn()}</div><div class="sheets">${docs[k][1]()}</div></div>`}
+function indexBar(list){return '<div class="switches noprint"><strong>Generated documents</strong>'+list.split(' ').map(k=>btn(docs[k][0],"readDoc('"+k+"','"+list+"')",'secondary')).join('')+'</div><br class="noprint">'}
+function snapshot(){return intro('Show the sponsor the numbers','Review both pages of the preliminary estimate. Enlarge the pages for a closer look or save them as a PDF.')+viewer('original','Loan Snapshot · Preliminary · 2 pages')+(isTpo()?note('Starting applications routes this broker file to Michael and the assigned analyst with the scenario, source and fee intact.'):'')+actions(isTpo()?'Route & start applications →':'Start applications →','advance()',printBtn())}
+function terms(){let status=a.signed?'Accepted by '+esc(a.signer)+' in demo':a.issued?'Issued for signature':'Draft for review';return intro('Review and sign the term sheet','Review the proposed terms on page 1, representations on page 2 and simulated acceptance on page 3.')+viewer('terms',status+' · '+edition())+actions(a.signed?'Open processing file →':a.issued?'Simulate sponsor signature →':'Issue sample terms →','advance()',printBtn())+guide('Issue, sign and open processing in sequence. An earlier change reopens review and invalidates this version’s signature.')}
+function draw(){
+ nav();$('main').innerHTML=[profile,sizing,snapshot,sponsor,contractor,budget,preflight,terms,processing,underwriting][step]();
+ const lists={5:'budget schedule original revised',6:'summary revised app pfs builder wip budget schedule',8:'terms summary revised app pfs builder wip budget schedule',9:'summary terms original revised app pfs builder wip budget schedule'};
+ if(lists[step])$('main').querySelector('.intro').insertAdjacentHTML('afterend',indexBar(lists[step]));
+ fitDocs()
+}
 draw();
+
 </script></body></html>
